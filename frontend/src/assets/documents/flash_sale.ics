@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AnandChowdhary//calendar-link//EN
+BEGIN:VEVENT
+DTSTART:20260404
+DTEND:20260407
+DTSTAMP:20260310T034839Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:72 Hour FLASH SALE - The Get Down
+DESCRIPTION:Be part of the founding wave of The Get Down. For three days only, passes will be available at the lowest price they’ll ever be before standard pricing begins. So grab yours early and help us get this party started!
+LOCATION:www.thegetdown.dance
+UID:38373
+END:VEVENT
+END:VCALENDAR
