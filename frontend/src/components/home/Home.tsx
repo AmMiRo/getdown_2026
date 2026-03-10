@@ -1,5 +1,6 @@
 import styled from 'styled-components';
 import SocialsLinks from './socialsLinks';
+import CalendarButtons from './calendarButtons';
 import NeonText from '../NeonText';
 import Colors from '../../global/Colors';
 import Fonts from '../../global/Fonts';
@@ -20,6 +21,7 @@ function Home() {
             <CalendarLinksSection>
                 <TagLineText color={Colors.pink}>The "bring your party pants"</TagLineText>
                 <TagLineText color={Colors.pink}>blues dance weekend</TagLineText>
+                <CalendarButtons />
             </CalendarLinksSection>
         </HomeWrapper>
     );

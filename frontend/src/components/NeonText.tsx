@@ -18,8 +18,8 @@ const NeonText = styled.h2<{ color: string }>`
         0 0 5px #fff,
         0 0 10px #fff,
         0 0 15px ${(props) => props.color},
-        0 0 20px ${(props) => props.color},
-        0 0 25px ${(props) => props.color};
+        0 0 20px ${(props) => props.color};
+    // 0 0 25px ${(props) => props.color};
 `;
 
 export default NeonText;
