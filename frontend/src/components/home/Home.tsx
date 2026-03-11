@@ -1,11 +1,13 @@
 import styled from 'styled-components';
 import SocialsLinks from './socialsLinks';
 import CalendarButtons from './calendarButtons';
-import NeonText from '../NeonText';
-import Colors from '../../global/Colors';
-import Fonts from '../../global/Fonts';
-import backgroundImg from '../../assets/mountain_line_art.png';
-import tgdLogo from '../../assets/TGD_logo_full.png';
+import RemindersForm from './remindersForm';
+import NeonText from 'components/NeonText';
+import Colors from 'global/Colors';
+import Fonts from 'global/Fonts';
+import backgroundImg from 'assets/mountain_line_art.png';
+import tgdLogo from 'assets/TGD_logo_full.png';
+import recordLogo from 'assets/record_logo.png';
 
 function Home() {
     return (
@@ -22,7 +24,9 @@ function Home() {
                 <TagLineText color={Colors.pink}>The "bring your party pants"</TagLineText>
                 <TagLineText color={Colors.pink}>blues dance weekend</TagLineText>
                 <CalendarButtons />
+                <LogoDividerImg src={recordLogo} alt={'Neon Record'} />
             </CalendarLinksSection>
+            <RemindersForm />
         </HomeWrapper>
     );
 }
@@ -99,6 +103,12 @@ const TagLineText = styled(NeonText)`
     font-family: ${Fonts.comforter};
     font-size: 4rem;
     margin-top: 3rem;
+`;
+
+const LogoDividerImg = styled.img`
+    height: 4rem;
+    margin: 0;
+    transform: translateY(50%);
 `;
 
 export default Home;

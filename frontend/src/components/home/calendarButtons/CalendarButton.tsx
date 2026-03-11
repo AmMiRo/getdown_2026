@@ -1,7 +1,8 @@
 import styled from 'styled-components';
-import NeonText from '../../NeonText';
-import Fonts from '../../../global/Fonts';
-import Colors from '../../../global/Colors';
+import NeonText from 'components/NeonText';
+import Fonts from 'global/Fonts';
+import Colors from 'global/Colors';
+import { Button } from 'components/Button';
 
 interface Props {
     title: string;
@@ -25,7 +26,13 @@ function CalendarButton(props: Props) {
         <CalendarLinkWrapper>
             <EventText color={Colors.orange}>{title}</EventText>
             <EventDates>{date}</EventDates>
-            <NeonButton onClick={() => handleDownload(eventICS, `${title}.ics`)}>
+            <NeonButton
+                onClick={() => handleDownload(eventICS, `${title}.ics`)}
+                backgroundColor={Colors.navy}
+                textColor={Colors.white}
+                height={36}
+                width={150}
+            >
                 ADD TO CALENDAR
             </NeonButton>
         </CalendarLinkWrapper>
@@ -50,40 +57,21 @@ const EventDates = styled.p`
     margin-top: 1rem;
 `;
 
-const NeonButton = styled.button`
-    appearance: none;
-    -webkit-appearance: none;
-    background: transparent;
-    border: 2px solid ${Colors.white};
-    border-radius: 2.5rem;
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 1.2rem;
-    font-weight: 200;
-    padding: 1rem 1.5rem;
-    margin: 2rem 0;
-    cursor: pointer;
-    outline: none;
+const NeonButton = styled(Button)`
+    border: 1px solid ${Colors.white};
     box-shadow:
-        0 0 5px ${Colors.white},
-        0 0 10px ${Colors.white},
-        0 0 15px ${Colors.pink},
-        0 0 20px ${Colors.pink};
-    transition: box-shadow 0.2s ease-in-out;
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink},
+        0 0 15px ${Colors.pink};
+    font-size: 1.2rem;
+    margin-top: 2rem;
 
     &:hover {
         box-shadow:
             0 0 5px ${Colors.white},
-            0 0 10px ${Colors.white},
+            0 0 10px ${Colors.pink},
             0 0 15px ${Colors.pink},
-            0 0 20px ${Colors.pink},
-            0 0 25px ${Colors.pink},
-            0 0 30px ${Colors.pink};
-    }
-
-    &::-moz-focus-inner {
-        border: 0;
-        padding: 0;
+            0 0 20px ${Colors.pink};
     }
 `;
 
