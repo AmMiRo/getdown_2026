@@ -39,6 +39,7 @@ async function sendFormRequest(url: string) {
             alert(SEND_SUCCESS_ALERT_TEXT);
         }
     } catch (error) {
+        console.log(error);
         alert(SEND_ERROR_ALERT_TEXT);
     }
 }
