@@ -1,6 +1,5 @@
 import styled from 'styled-components';
-import { socialsList } from './fixtures';
-import type { SocialsData } from './fixtures';
+import { type SocialsData, socialsList } from './fixtures';
 import SocialsLink from './SocialsLink';
 
 function SocialsLinks() {

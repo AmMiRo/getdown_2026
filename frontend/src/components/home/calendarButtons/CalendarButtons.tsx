@@ -1,6 +1,5 @@
 import styled from 'styled-components';
-import type { CalEventData } from './fixtures';
-import { calEventsList } from './fixtures';
+import { type CalEventData, calEventsList } from './fixtures';
 import CalendarButton from './CalendarButton';
 
 function CalendarButtons() {
@@ -21,7 +20,7 @@ function CalendarButtons() {
 const CalendarButtonsWrapper = styled.div`
     display: flex;
     justify-content: space-around;
-    margin: 3rem 0;
+    margin-top: 3rem;
     width: 100%;
 `;
 

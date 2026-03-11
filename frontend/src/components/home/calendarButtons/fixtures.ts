@@ -1,5 +1,5 @@
-import theGetDownICS from '../../../assets/documents/the_get_down.ics';
-import flashSaleICS from '../../../assets/documents/flash_sale.ics';
+import theGetDownICS from 'assets/documents/the_get_down.ics';
+import flashSaleICS from 'assets/documents/flash_sale.ics';
 
 export interface CalEventData {
     title: string;
