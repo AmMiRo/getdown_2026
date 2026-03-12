@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import Colors from 'global/Colors';
+import Colors from 'global/colors';
 
 interface Props {
     backgroundColor: string;

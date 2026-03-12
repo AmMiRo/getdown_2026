@@ -21,6 +21,7 @@ const CalendarButtonsWrapper = styled.div`
     display: flex;
     justify-content: space-around;
     margin-top: 3rem;
+    max-width: 60rem;
     width: 100%;
 `;
 

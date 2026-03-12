@@ -6,11 +6,6 @@ import RemindersFormView from './RemindersFormView';
 function RemindersFormContainer() {
     const [form, setForm] = useState<FormData>(blankForm);
 
-    const hasName: boolean = form.name !== '';
-    const hasContact: boolean = form.email !== '' || form.phone !== '';
-
-    const formIsValid: boolean = hasName && hasContact;
-
     function handleChange(e: ChangeEvent<HTMLInputElement> | ChangeEvent<HTMLTextAreaElement>) {
         setForm({ ...form, [e.target.name]: e.target.value });
     }
@@ -30,7 +25,6 @@ function RemindersFormContainer() {
     return (
         <RemindersFormView
             form={form}
-            formIsValid={formIsValid}
             handleChange={handleChange}
             handleSubmit={handleSubmit}
             handleClear={handleClear}
