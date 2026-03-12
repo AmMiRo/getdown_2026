@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import NeonText from 'components/NeonText';
-import Fonts from 'global/Fonts';
-import Colors from 'global/Colors';
+import Fonts from 'global/fonts';
+import Colors from 'global/colors';
 import { Button } from 'components/Button';
 
 interface Props {

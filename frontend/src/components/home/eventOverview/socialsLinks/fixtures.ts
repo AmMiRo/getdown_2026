@@ -1,5 +1,5 @@
-import facebookLogo from 'assets/Facebook_logo.svg';
-import instagramLogo from 'assets/Instagram_logo.svg';
+import facebookLogo from 'assets/images/Facebook_logo.svg';
+import instagramLogo from 'assets/images/Instagram_logo.svg';
 
 export interface SocialsData {
     logo: string;

@@ -2,20 +2,20 @@ import { type ChangeEvent, type MouseEvent } from 'react';
 import styled from 'styled-components';
 import { type FormData } from './fixtures';
 import { Button } from 'components/Button';
-import Colors from 'global/Colors';
-import Fonts from 'global/Fonts';
+import Colors from 'global/colors';
+import Fonts from 'global/fonts';
 import NeonText from 'components/NeonText';
+import recordLogo from 'assets/images/record_logo.png';
 
 interface Props {
     form: FormData;
-    formIsValid: boolean;
     handleChange: (e: ChangeEvent<HTMLInputElement> | ChangeEvent<HTMLTextAreaElement>) => void;
     handleSubmit: (e: MouseEvent<HTMLButtonElement>) => void;
     handleClear: (e: MouseEvent<HTMLButtonElement>) => void;
 }
 
 function RemindersFormView(props: Props) {
-    const { form, formIsValid, handleChange, handleSubmit, handleClear } = props;
+    const { form, handleChange, handleSubmit, handleClear } = props;
 
     return (
         <RemindersWrapper>
@@ -79,26 +79,29 @@ function RemindersFormView(props: Props) {
                         height={36}
                         width={150}
                         onClick={handleSubmit}
-                        disabled={!formIsValid}
                     >
                         {'SUBMIT'}
                     </StyledFormButton>
                 </ReminderButtonWrapper>
             </ReminderForm>
+            <LogoDividerImg src={recordLogo} alt={RECORD_LOGO_ALT_TEXT} />
         </RemindersWrapper>
     );
 }
 
 const RemindersWrapper = styled.section`
     align-items: center;
+    background-color: ${Colors.white};
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 100%;
 `;
 
 const RemindersHeader = styled(NeonText)`
     font-family: ${Fonts.chivo};
-    font-weight: 200;
+    font-size: 4rem;
+    font-weight: 100;
     margin-top: 3.75rem;
 `;
 
@@ -108,6 +111,7 @@ const ReminderSubHeadingWrapper = styled.div`
     flex-direction: column;
     justify-content: center;
     margin-top: 0.5rem;
+    max-width: 50rem;
 `;
 
 const RemindersSubheader = styled.h2`
@@ -117,7 +121,6 @@ const RemindersSubheader = styled.h2`
     margin-top: 0.5rem;
     text-align: center;
     text-wrap: wrap;
-    width: 70%;
 `;
 
 const ReminderForm = styled.form`
@@ -125,7 +128,7 @@ const ReminderForm = styled.form`
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    margin: 1rem 0;
+    margin-top: 1rem;
 `;
 
 const ReminderLabel = styled.label`
@@ -167,6 +170,13 @@ const ReminderButtonWrapper = styled.div`
 const StyledFormButton = styled(Button)`
     font-size: 1.6rem;
     margin: 1.5rem;
+    margin-bottom: 0;
+`;
+
+const LogoDividerImg = styled.img`
+    height: 4rem;
+    margin: 0;
+    transform: translateY(50%);
 `;
 
 const HEADING_TEXT = 'GET REMINDERS';
@@ -175,5 +185,7 @@ const SUBHEADING_TEXT_1 =
     'JUST FOR THE BIG STUFF LIKE THE FLASH SALE, REGISTRATION DEADLINES, AND KNOW-BEFORE-YOU GO COMMS';
 
 const SUBHEADING_TEXT_2 = '(1-3 COMMS PER MONTH)';
+
+const RECORD_LOGO_ALT_TEXT = 'Neon Record';
 
 export default RemindersFormView;
