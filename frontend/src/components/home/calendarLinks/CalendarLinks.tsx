@@ -1,9 +1,9 @@
 import styled from 'styled-components';
 import CalendarButtons from './calendarButtons';
 import NeonText from 'components/NeonText';
+import RecordSectionDivider from 'components/RecordSectionDivider';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import recordLogo from 'assets/images/record_logo.png';
 import highlighterLeft from 'assets/images/highlighter_left.png';
 import highlighterRight from 'assets/images/highlighter_right.png';
 
@@ -21,7 +21,7 @@ function CalendarLinks() {
                 <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_4}</TagLineText>
             </TagLinesWrapperBottom>
             <CalendarButtons />
-            <LogoDividerImg src={recordLogo} alt={RECORD_LOGO_ALT_TEXT} />
+            <RecordSectionDivider />
         </CalendarLinksSection>
     );
 }
@@ -60,12 +60,6 @@ const TagLineText = styled(NeonText)`
     margin-top: 0.5rem;
 `;
 
-const LogoDividerImg = styled.img`
-    height: 4rem;
-    margin: 0;
-    transform: translateY(50%);
-`;
-
 const TAG_LINE_TEXT_1 = 'WE LOVE THE';
 
 const TAG_LINE_TEXT_2 = 'BLUES';
@@ -73,7 +67,5 @@ const TAG_LINE_TEXT_2 = 'BLUES';
 const TAG_LINE_TEXT_3 = 'AND WE WANT TO';
 
 const TAG_LINE_TEXT_4 = 'PARTY WITH YOU';
-
-const RECORD_LOGO_ALT_TEXT = 'Neon Record';
 
 export default CalendarLinks;

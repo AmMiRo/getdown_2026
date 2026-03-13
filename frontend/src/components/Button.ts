@@ -1,5 +1,6 @@
 import styled from 'styled-components';
 import Colors from 'global/colors';
+import Fonts from 'global/fonts';
 
 interface Props {
     backgroundColor: string;
@@ -22,6 +23,7 @@ export const Button = styled.button<{
     color: ${(props: Props) => props.textColor};
     cursor: pointer;
     display: flex;
+    font-family: ${Fonts.chivo};
     height: ${(props: Props) => props.height}px;
     justify-content: center;
     text-align: center;

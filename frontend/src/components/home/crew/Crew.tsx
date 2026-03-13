@@ -1,5 +1,6 @@
 import styled from 'styled-components';
 import NeonText from 'components/NeonText';
+import RecordSectionDivider from 'components/RecordSectionDivider';
 import { type CrewProfile, organizerProfiles, instructorProfiles } from './fixtures';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
@@ -7,21 +8,22 @@ import Colors from 'global/colors';
 function Crew() {
     return (
         <CrewSectionWrapper>
-            <CrewTitle color={Colors.pink}>{CREW_TITLE_TEXT}</CrewTitle>
-            <CrewSubtitle>{CREW_SUBTITLE_TEXT}</CrewSubtitle>
+            <Title color={Colors.pink}>{CREW_TITLE_TEXT}</Title>
+            <Subtitle>{CREW_SUBTITLE_TEXT}</Subtitle>
             <GroupHeading>{ORGANIZER_HEADING_TEXT}</GroupHeading>
             <GroupSubheading>{ORGANIZER_SUBHEADING_TEXT}</GroupSubheading>
             <ProfileGroupWrapper style={{ width: '32rem' }}>
-                {organizerProfiles.map((profile) => (
-                    <Profile profile={profile} />
+                {organizerProfiles.map((profile: CrewProfile, index) => (
+                    <Profile key={index} profile={profile} />
                 ))}
             </ProfileGroupWrapper>
             <GroupHeading>{INSTRUCTOR_HEADING_TEXT}</GroupHeading>
-            <ProfileGroupWrapper>
-                {instructorProfiles.map((profile) => (
-                    <Profile profile={profile} />
+            <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
+                {instructorProfiles.map((profile: CrewProfile, index) => (
+                    <Profile key={index} profile={profile} />
                 ))}
             </ProfileGroupWrapper>
+            <RecordSectionDivider />
         </CrewSectionWrapper>
     );
 }
@@ -47,15 +49,16 @@ const CrewSectionWrapper = styled.section`
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    padding: 4.5rem 0;
+    padding-top: 4rem;
 `;
 
-const CrewTitle = styled(NeonText)`
+const Title = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 4rem;
+    font-weight: 200;
 `;
 
-const CrewSubtitle = styled.h2`
+const Subtitle = styled.h2`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 2rem;
@@ -80,7 +83,7 @@ const ProfileGroupWrapper = styled.div`
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-    margin-top: 2rem;
+    margin-top: rem;
     max-width: 46rem;
 `;
 
@@ -89,6 +92,7 @@ const ProfileWrapper = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    margin-top: 1.6rem;
     width: 12rem;
 `;
 
@@ -99,7 +103,8 @@ const ProfileImg = styled.img`
 const ProfileName = styled.p`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.4rem;
+    font-size: 1rem;
+    text-transform: uppercase;
 `;
 
 const CREW_TITLE_TEXT = 'THE CREW';

@@ -5,8 +5,7 @@ import { Button } from 'components/Button';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import NeonText from 'components/NeonText';
-import recordLogo from 'assets/images/record_logo.png';
-
+import RecordSectionDivider from 'components/RecordSectionDivider';
 interface Props {
     form: FormData;
     handleChange: (e: ChangeEvent<HTMLInputElement> | ChangeEvent<HTMLTextAreaElement>) => void;
@@ -18,7 +17,7 @@ function RemindersFormView(props: Props) {
     const { form, handleChange, handleSubmit, handleClear } = props;
 
     return (
-        <RemindersWrapper>
+        <RemindersWrapper id="get-reminders-section">
             <RemindersHeader color={Colors.navy}>{HEADING_TEXT}</RemindersHeader>
 
             <ReminderSubHeadingWrapper>
@@ -84,7 +83,7 @@ function RemindersFormView(props: Props) {
                     </StyledFormButton>
                 </ReminderButtonWrapper>
             </ReminderForm>
-            <LogoDividerImg src={recordLogo} alt={RECORD_LOGO_ALT_TEXT} />
+            <RecordSectionDivider />
         </RemindersWrapper>
     );
 }
@@ -128,7 +127,7 @@ const ReminderForm = styled.form`
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    margin-top: 1rem;
+    margin: 1.5rem 0;
 `;
 
 const ReminderLabel = styled.label`
@@ -173,19 +172,11 @@ const StyledFormButton = styled(Button)`
     margin-bottom: 0;
 `;
 
-const LogoDividerImg = styled.img`
-    height: 4rem;
-    margin: 0;
-    transform: translateY(50%);
-`;
-
 const HEADING_TEXT = 'GET REMINDERS';
 
 const SUBHEADING_TEXT_1 =
     'JUST FOR THE BIG STUFF LIKE THE FLASH SALE, REGISTRATION DEADLINES, AND KNOW-BEFORE-YOU GO COMMS';
 
 const SUBHEADING_TEXT_2 = '(1-3 COMMS PER MONTH)';
-
-const RECORD_LOGO_ALT_TEXT = 'Neon Record';
 
 export default RemindersFormView;
