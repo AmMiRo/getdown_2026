@@ -3,6 +3,8 @@ import EventOverview from './eventOverview';
 import CalendarLinks from './calendarLinks';
 import RemindersForm from './remindersForm';
 import Crew from './crew';
+import Schedule from './schedule';
+import FAQs from './faqs';
 import Colors from 'global/colors';
 
 function Home() {
@@ -12,6 +14,8 @@ function Home() {
             <CalendarLinks />
             <RemindersForm />
             <Crew />
+            <Schedule />
+            <FAQs />
         </HomeWrapper>
     );
 }

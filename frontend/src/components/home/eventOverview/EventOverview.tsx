@@ -32,7 +32,7 @@ const EventOverviewSectionWrapper = styled.section`
     justify-content: flex-start;
     width: 100%;
 
-    @media (min-width: ${Breakpoints.large}) {
+    @media (min-width: ${Breakpoints.medium}) {
         background-image: url(${mtnLineArtFull});
     }
 `;
