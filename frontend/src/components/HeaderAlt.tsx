@@ -87,7 +87,7 @@ const FloatingButton = styled(Button)<{ $visible: boolean }>`
     right: 1rem;
     top: 1rem;
     transition: opacity 0.3s ease;
-    z-index: 1000;
+    z-index: 900;
 
     ${({ $visible }) =>
         $visible
