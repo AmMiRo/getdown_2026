@@ -6,6 +6,7 @@ import jennySowdenProfile from 'assets/images/profiles/Jenny_Sowden.png';
 import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
 import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
+import freemanBaconProfile from 'assets/images/profiles/Freeman_Bacon.png';
 
 export interface CrewProfile {
     name: string;
@@ -20,6 +21,10 @@ export const organizerProfiles: CrewProfile[] = [
     {
         name: 'Amos Rose',
         profileImg: amosRoseProfile,
+    },
+    {
+        name: 'Freeman Bacon',
+        profileImg: freemanBaconProfile,
     },
 ];
 
