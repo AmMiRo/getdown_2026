@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
-import { Menu, X } from 'lucide-react';
-import { NAV_LINKS } from './header-utils';
+import { Menu, X, ChevronDown } from 'lucide-react';
+import { NAV_LINKS, type DropdownLink } from './header-utils';
 import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
@@ -11,12 +11,13 @@ import Breakpoints from 'global/breakpoints';
 function Header() {
     const [visible, setVisible] = useState(true);
     const [menuOpen, setMenuOpen] = useState(false);
+    const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+    const [mobileOpenDropdown, setMobileOpenDropdown] = useState<string | null>(null);
     const lastScrollY = useRef(0);
     const menuRef = useRef<HTMLDivElement>(null);
     const navigate = useNavigate();
     const location = useLocation();
 
-    // Removes Header when user scrolls down and adds Header when user scrolls up
     useEffect(() => {
         const handleScroll = () => {
             const currentScrollY = window.scrollY;
@@ -37,7 +38,6 @@ function Header() {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-    // Closes mobile menue when user clicks or touches outside of the menu
     useEffect(() => {
         const handleClickOutside = (e: MouseEvent | TouchEvent) => {
             if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
@@ -56,12 +56,10 @@ function Header() {
         };
     }, [menuOpen]);
 
-    // Close mobile menu on route change
-    // setTimeout defers the sate update to the next event loop tick which moves it outside of the
-    // synchronous effect execution and prevents the cascading renders warning
     useEffect(() => {
         const timer = setTimeout(() => {
             setMenuOpen(false);
+            setMobileOpenDropdown(null);
         }, 0);
 
         return () => clearTimeout(timer);
@@ -70,6 +68,7 @@ function Header() {
     const handleNavigate = (path: string) => {
         navigate(path);
         setMenuOpen(false);
+        setMobileOpenDropdown(null);
     };
 
     return (
@@ -78,15 +77,53 @@ function Header() {
                 <Logo src={logo} alt="Logo" onClick={() => handleNavigate('/')} />
 
                 <DesktopNav>
-                    {NAV_LINKS.map((link) => (
-                        <NavLink
-                            key={link.label}
-                            $active={location.pathname === link.path}
-                            onClick={() => handleNavigate(link.path)}
-                        >
-                            {link.label}
-                        </NavLink>
-                    ))}
+                    {NAV_LINKS.map((link) =>
+                        link.dropdown ? (
+                            <DropdownWrapper
+                                key={link.label}
+                                onMouseEnter={() => setOpenDropdown(link.label)}
+                                onMouseLeave={() => setOpenDropdown(null)}
+                            >
+                                <DropdownTrigger
+                                    $active={link.dropdown.some(
+                                        (item: DropdownLink) => location.pathname === item.path
+                                    )}
+                                >
+                                    {link.label}
+                                    <ChevronIcon
+                                        size={16}
+                                        style={{
+                                            marginLeft: '0.35rem',
+                                            transition: 'transform 0.2s ease',
+                                            transform:
+                                                openDropdown === link.label
+                                                    ? 'rotate(180deg)'
+                                                    : 'rotate(0deg)',
+                                        }}
+                                    />
+                                </DropdownTrigger>
+                                <DropdownMenu $open={openDropdown === link.label}>
+                                    {link.dropdown.map((item: DropdownLink) => (
+                                        <DropdownItem
+                                            key={item.label}
+                                            $active={location.pathname === item.path}
+                                            onClick={() => handleNavigate(item.path)}
+                                        >
+                                            {item.label}
+                                        </DropdownItem>
+                                    ))}
+                                </DropdownMenu>
+                            </DropdownWrapper>
+                        ) : (
+                            <NavLink
+                                key={link.label}
+                                $active={location.pathname === link.path}
+                                onClick={() => handleNavigate(link.path!)}
+                            >
+                                {link.label}
+                            </NavLink>
+                        )
+                    )}
                 </DesktopNav>
 
                 <HamburgerButton onClick={() => setMenuOpen((prev) => !prev)}>
@@ -104,13 +141,56 @@ function Header() {
                     <MobileNavLinks>
                         {NAV_LINKS.map((link, index) => (
                             <>
-                                <NavLink
-                                    key={link.label}
-                                    $active={location.pathname === link.path}
-                                    onClick={() => handleNavigate(link.path)}
-                                >
-                                    {link.label}
-                                </NavLink>
+                                {link.dropdown ? (
+                                    <>
+                                        <MobileTalentTrigger
+                                            key={link.label}
+                                            $active={link.dropdown.some(
+                                                (item: DropdownLink) =>
+                                                    location.pathname === item.path
+                                            )}
+                                            onClick={() =>
+                                                setMobileOpenDropdown((prev) =>
+                                                    prev === link.label ? null : link.label
+                                                )
+                                            }
+                                        >
+                                            {link.label}
+                                            <ChevronIcon
+                                                size={16}
+                                                style={{
+                                                    marginLeft: '0.35rem',
+                                                    transition: 'transform 0.2s ease',
+                                                    transform:
+                                                        mobileOpenDropdown === link.label
+                                                            ? 'rotate(180deg)'
+                                                            : 'rotate(0deg)',
+                                                }}
+                                            />
+                                        </MobileTalentTrigger>
+                                        {mobileOpenDropdown === link.label && (
+                                            <MobileDropdownLinks>
+                                                {link.dropdown.map((item: DropdownLink) => (
+                                                    <MobileDropdownItem
+                                                        key={item.label}
+                                                        $active={location.pathname === item.path}
+                                                        onClick={() => handleNavigate(item.path)}
+                                                    >
+                                                        {item.label}
+                                                    </MobileDropdownItem>
+                                                ))}
+                                            </MobileDropdownLinks>
+                                        )}
+                                    </>
+                                ) : (
+                                    <NavLink
+                                        key={link.label}
+                                        $active={location.pathname === link.path}
+                                        onClick={() => handleNavigate(link.path!)}
+                                    >
+                                        {link.label}
+                                    </NavLink>
+                                )}
                                 {index < NAV_LINKS.length - 1 && (
                                     <MenuDivider key={`divider-${index}`} />
                                 )}
@@ -123,6 +203,8 @@ function Header() {
     );
 }
 
+// ─── Animations ───────────────────────────────────────────────────────────────
+
 const slideDown = keyframes`
   from {
     opacity: 0;
@@ -134,13 +216,15 @@ const slideDown = keyframes`
   }
 `;
 
+// ─── Styled Components ────────────────────────────────────────────────────────
+
 const HeaderWrapper = styled.header<{ $visible: boolean }>`
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
     z-index: 1000;
-    background: transparent;
+    background: ${Colors.navy};
     transition:
         transform 0.35s ease,
         opacity 0.35s ease;
@@ -173,13 +257,14 @@ const Logo = styled.img`
 const DesktopNav = styled.nav`
     display: flex;
     gap: 2.5rem;
+    align-items: center;
 
     @media (max-width: ${Breakpoints.large}) {
         display: none;
     }
 `;
 
-const NavLink = styled.a<{ $active: boolean }>`
+const navTextStyles = css<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 1.5rem;
@@ -214,6 +299,106 @@ const NavLink = styled.a<{ $active: boolean }>`
             0 0 15px ${Colors.pink},
             0 0 20px ${Colors.pink},
             0 0 25px ${Colors.pink};
+    }
+`;
+
+const NavLink = styled.a<{ $active: boolean }>`
+    ${navTextStyles}
+`;
+
+const DropdownWrapper = styled.div`
+    position: relative;
+    display: flex;
+    align-items: center;
+`;
+
+const DropdownTrigger = styled.span<{ $active: boolean }>`
+    display: flex;
+    align-items: center;
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: default;
+    padding: 1.25rem 0;
+    text-shadow:
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink},
+        0 0 15px ${Colors.pink};
+    transition: text-shadow 0.2s ease;
+
+    ${({ $active }) =>
+        $active &&
+        css`
+            text-shadow:
+                0 0 5px ${Colors.pink},
+                0 0 10px ${Colors.pink},
+                0 0 15px ${Colors.pink},
+                0 0 20px ${Colors.pink},
+                0 0 25px ${Colors.pink};
+        `}
+`;
+
+const DropdownMenu = styled.div<{ $open: boolean }>`
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: ${Colors.navy};
+    padding: 0.5rem 0;
+    min-width: 12rem;
+    z-index: 1001;
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+
+    ${({ $open }) =>
+        $open
+            ? css`
+                  opacity: 1;
+                  transform: translateY(0);
+                  pointer-events: all;
+              `
+            : css`
+                  opacity: 0;
+                  transform: translateY(-8px);
+                  pointer-events: none;
+              `}
+`;
+
+const DropdownItem = styled.a<{ $active: boolean }>`
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    text-shadow:
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink};
+    transition: text-shadow 0.2s ease;
+
+    ${({ $active }) =>
+        $active &&
+        css`
+            text-shadow:
+                0 0 5px ${Colors.pink},
+                0 0 10px ${Colors.pink},
+                0 0 15px ${Colors.pink},
+                0 0 20px ${Colors.pink};
+        `}
+
+    &:hover {
+        text-shadow:
+            0 0 5px ${Colors.pink},
+            0 0 10px ${Colors.pink},
+            0 0 15px ${Colors.pink},
+            0 0 20px ${Colors.pink};
     }
 `;
 
@@ -265,6 +450,78 @@ const MobileNavLinks = styled.nav`
     padding-bottom: 1.5rem;
 `;
 
+const MobileTalentTrigger = styled.span<{ $active: boolean }>`
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 1.25rem 0;
+    text-shadow:
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink},
+        0 0 15px ${Colors.pink};
+    transition: text-shadow 0.2s ease;
+
+    ${({ $active }) =>
+        $active &&
+        css`
+            text-shadow:
+                0 0 5px ${Colors.pink},
+                0 0 10px ${Colors.pink},
+                0 0 15px ${Colors.pink},
+                0 0 20px ${Colors.pink},
+                0 0 25px ${Colors.pink};
+        `}
+`;
+
+const MobileDropdownLinks = styled.div`
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 0.5rem;
+    gap: 0.75rem;
+    animation: ${slideDown} 0.2s ease forwards;
+`;
+
+const MobileDropdownItem = styled.a<{ $active: boolean }>`
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    text-shadow:
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink};
+    transition: text-shadow 0.2s ease;
+
+    ${({ $active }) =>
+        $active &&
+        css`
+            text-shadow:
+                0 0 5px ${Colors.pink},
+                0 0 10px ${Colors.pink},
+                0 0 15px ${Colors.pink},
+                0 0 20px ${Colors.pink};
+        `}
+
+    &:hover {
+        text-shadow:
+            0 0 5px ${Colors.pink},
+            0 0 10px ${Colors.pink},
+            0 0 15px ${Colors.pink},
+            0 0 20px ${Colors.pink};
+    }
+`;
+
 const MenuDivider = styled.hr`
     border: none;
     border-top: 1px solid ${Colors.orange};
@@ -273,6 +530,11 @@ const MenuDivider = styled.hr`
         0 0 12px ${Colors.orange};
     margin: 0;
     width: 100%;
+`;
+
+const ChevronIcon = styled(ChevronDown)`
+    filter: drop-shadow(0 0 5px ${Colors.pink}) drop-shadow(0 0 10px ${Colors.pink})
+        drop-shadow(0 0 15px ${Colors.pink});
 `;
 
 export default Header;
