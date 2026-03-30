@@ -1,15 +1,17 @@
-export interface Day {
+// ******************** Types ********************
+export interface DayOverview {
     title: string;
-    texts: (string | Link)[];
+    texts: (string | TextLink)[];
     subtext?: string;
 }
 
-export interface Link {
+export interface TextLink {
     text: string;
     link: string;
 }
 
-export const schedule: Day[] = [
+// ******************** Constants ********************
+export const EVENT_SCHEDULE: DayOverview[] = [
     {
         title: 'THURSDAY 7/23',
         texts: [

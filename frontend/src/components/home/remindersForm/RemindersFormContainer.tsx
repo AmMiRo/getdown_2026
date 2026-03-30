@@ -1,10 +1,9 @@
 import { useState, type ChangeEvent, type MouseEvent } from 'react';
-import { type FormData, blankForm } from './fixtures';
-import { validateAndSendForm } from './utils';
+import { type FormData, BLANK_FORM, validateAndSendForm } from './reminders-form-utils';
 import RemindersFormView from './RemindersFormView';
 
 function RemindersFormContainer() {
-    const [form, setForm] = useState<FormData>(blankForm);
+    const [form, setForm] = useState<FormData>(BLANK_FORM);
 
     function handleChange(e: ChangeEvent<HTMLInputElement> | ChangeEvent<HTMLTextAreaElement>) {
         setForm({ ...form, [e.target.name]: e.target.value });
@@ -19,7 +18,7 @@ function RemindersFormContainer() {
     function handleClear(e: MouseEvent<HTMLButtonElement>) {
         e.preventDefault();
 
-        setForm(blankForm);
+        setForm(BLANK_FORM);
     }
 
     return (

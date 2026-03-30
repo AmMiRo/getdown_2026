@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import styled, { css } from 'styled-components';
-import { Button } from './Button';
+import { Button } from '../Button';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import Breakpoints from 'global/breakpoints';

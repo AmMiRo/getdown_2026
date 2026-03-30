@@ -2,7 +2,7 @@ import type { ReactElement } from 'react';
 import styled from 'styled-components';
 import NeonText from 'components/NeonText';
 import RecordSectionDivider from 'components/RecordSectionDivider';
-import { type Day, type Link, schedule } from './fixtures';
+import { type DayOverview, type TextLink, EVENT_SCHEDULE } from './schedule-utils';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 
@@ -12,7 +12,7 @@ function Schedule() {
             <Title color={Colors.navy}>{SCHEDULE_TITLE_TEXT}</Title>
             <Subtitle>{SCHEDULE_SUBTITLE_TEXT}</Subtitle>
             <DaysWrapper>
-                {schedule.map((day: Day, index) => (
+                {EVENT_SCHEDULE.map((day: DayOverview, index) => (
                     <ScheduleDay key={index} day={day} />
                 ))}
             </DaysWrapper>
@@ -22,7 +22,7 @@ function Schedule() {
 }
 
 interface Props {
-    day: Day;
+    day: DayOverview;
 }
 
 function ScheduleDay(props: Props) {
@@ -35,7 +35,7 @@ function ScheduleDay(props: Props) {
                 {/* This uses reduce instead of map to build the elements, and when a Link is encountered 
                 it pops the last DayContent off the accumulator and re-renders it with the ContentAnchor 
                 appended inline inside the same <p> tag. */}
-                {day.texts.reduce((acc: ReactElement[], text: string | Link, index) => {
+                {day.texts.reduce((acc: ReactElement[], text: string | TextLink, index) => {
                     if (typeof text === 'string') {
                         acc.push(<DayContent key={index}>{text}</DayContent>);
                     } else {

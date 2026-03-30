@@ -2,18 +2,11 @@ import { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
 import { Menu, X } from 'lucide-react';
+import { NAV_LINKS } from './header-utils';
 import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 import Breakpoints from 'global/breakpoints';
-
-const NAV_LINKS = [
-    { label: 'Home', path: '/' },
-    { label: 'Pricing', path: '/pricing' },
-    { label: 'Schedule', path: '/schedule' },
-    { label: 'Staff', path: '/staff' },
-    { label: 'Talent', path: '/talent' },
-];
 
 function Header() {
     const [visible, setVisible] = useState(true);

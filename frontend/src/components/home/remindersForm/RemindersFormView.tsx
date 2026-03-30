@@ -1,6 +1,6 @@
 import { type ChangeEvent, type MouseEvent } from 'react';
 import styled from 'styled-components';
-import { type FormData } from './fixtures';
+import { type FormData } from './reminders-form-utils';
 import { Button } from 'components/Button';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';

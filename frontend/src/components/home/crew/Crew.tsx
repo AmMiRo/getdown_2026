@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import NeonText from 'components/NeonText';
 import RecordSectionDivider from 'components/RecordSectionDivider';
-import { type CrewProfile, organizerProfiles, instructorProfiles } from './fixtures';
+import { type CrewProfile, ORGANIZER_PROFILES, INSTRUCTOR_PROFILES } from './crew-utils';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 
@@ -13,13 +13,13 @@ function Crew() {
             <GroupHeading>{ORGANIZER_HEADING_TEXT}</GroupHeading>
             <GroupSubheading>{ORGANIZER_SUBHEADING_TEXT}</GroupSubheading>
             <ProfileGroupWrapper style={{ width: '32rem' }}>
-                {organizerProfiles.map((profile: CrewProfile, index) => (
+                {ORGANIZER_PROFILES.map((profile: CrewProfile, index) => (
                     <Profile key={index} profile={profile} />
                 ))}
             </ProfileGroupWrapper>
             <GroupHeading>{INSTRUCTOR_HEADING_TEXT}</GroupHeading>
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
-                {instructorProfiles.map((profile: CrewProfile, index) => (
+                {INSTRUCTOR_PROFILES.map((profile: CrewProfile, index) => (
                     <Profile key={index} profile={profile} />
                 ))}
             </ProfileGroupWrapper>

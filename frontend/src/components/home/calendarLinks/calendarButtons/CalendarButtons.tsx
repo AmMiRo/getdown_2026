@@ -1,11 +1,11 @@
 import styled from 'styled-components';
-import { type CalEventData, calEventsList } from './fixtures';
+import { type CalEvent, CAL_EVENTS } from './cal-link-utils';
 import CalendarButton from './CalendarButton';
 
 function CalendarButtons() {
     return (
         <CalendarButtonsWrapper>
-            {calEventsList.map((eventData: CalEventData) => (
+            {CAL_EVENTS.map((eventData: CalEvent) => (
                 <CalendarButton
                     key={eventData.title}
                     title={eventData.title}

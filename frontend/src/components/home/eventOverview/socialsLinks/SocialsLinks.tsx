@@ -1,11 +1,11 @@
 import styled from 'styled-components';
-import { type SocialsData, socialsList } from './fixtures';
+import { type SocialIcon, SOCIAL_ICONS } from './socials-utils';
 import SocialsLink from './SocialsLink';
 
 function SocialsLinks() {
     return (
         <SocialsLinksWrapper>
-            {socialsList.map((linkData: SocialsData) => (
+            {SOCIAL_ICONS.map((linkData: SocialIcon) => (
                 <SocialsLink
                     key={linkData.url}
                     logo={linkData.logo}

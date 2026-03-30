@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import NeonText from 'components/NeonText';
-import { faqs } from './fixtures';
+import { FAQS } from './faq-utils';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 
@@ -10,7 +10,7 @@ function FAQs() {
             <Title color={Colors.pink}>{SCHEDULE_TITLE_TEXT}</Title>
             <Subtitle>{SCHEDULE_SUBTITLE_TEXT}</Subtitle>
             <FAQsWrapper>
-                {faqs.map((qAndA: string[]) => (
+                {FAQS.map((qAndA: string[]) => (
                     <QAndAWrapper>
                         {qAndA.map((text: string) => (
                             <FAQContent>{text}</FAQContent>

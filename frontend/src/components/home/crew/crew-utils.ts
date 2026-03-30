@@ -7,12 +7,14 @@ import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
 import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
 
+// ******************** Types ********************
 export interface CrewProfile {
     name: string;
     profileImg: string;
 }
 
-export const organizerProfiles: CrewProfile[] = [
+// ******************** Constants ********************
+export const ORGANIZER_PROFILES: CrewProfile[] = [
     {
         name: 'Kat Rose',
         profileImg: katRoseProfile,
@@ -23,7 +25,7 @@ export const organizerProfiles: CrewProfile[] = [
     },
 ];
 
-export const instructorProfiles: CrewProfile[] = [
+export const INSTRUCTOR_PROFILES: CrewProfile[] = [
     {
         name: 'Krystal Wilkerson',
         profileImg: krystalWilkersonProfile,
