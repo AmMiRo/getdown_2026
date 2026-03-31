@@ -8,6 +8,7 @@ import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 import Breakpoints from 'global/breakpoints';
+import { registrationURL } from 'global/constants';
 
 function Header() {
     const [visible, setVisible] = useState(true);
@@ -93,7 +94,7 @@ function Header() {
                                     >
                                         {link.label}
                                         <ChevronIcon
-                                            size={16}
+                                            size={20}
                                             style={{
                                                 marginLeft: '0.35rem',
                                                 transition: 'transform 0.2s ease',
@@ -129,7 +130,7 @@ function Header() {
                     </DesktopNav>
 
                     <HamburgerButton onClick={() => setMenuOpen((prev) => !prev)}>
-                        {!menuOpen && <Menu size={30} />}
+                        {!menuOpen && <Menu size={36} />}
                     </HamburgerButton>
                 </HeaderInner>
 
@@ -137,7 +138,7 @@ function Header() {
                     <MobileMenu ref={menuRef}>
                         <MobileMenuTop>
                             <HamburgerButton onClick={() => setMenuOpen(false)}>
-                                <X size={30} />
+                                <X size={36} />
                             </HamburgerButton>
                         </MobileMenuTop>
                         <MobileNavLinks>
@@ -159,7 +160,7 @@ function Header() {
                                             >
                                                 {link.label}
                                                 <ChevronIcon
-                                                    size={16}
+                                                    size={20}
                                                     style={{
                                                         marginLeft: '0.35rem',
                                                         transition: 'transform 0.2s ease',
@@ -207,12 +208,16 @@ function Header() {
                 )}
             </HeaderWrapper>
             <FloatingActionButton
+                as={'a'}
+                href={registrationURL}
+                target="_blank"
+                rel="noopener noreferrer"
                 $visible={!visible}
                 onClick={() => {}}
                 backgroundColor={Colors.darkMagenta}
                 textColor={Colors.white}
-                height={40}
-                width={150}
+                height={50}
+                width={175}
             >
                 {/* Your content and onClick here */}
             </FloatingActionButton>
@@ -266,7 +271,7 @@ const HeaderInner = styled.div`
 `;
 
 const Logo = styled.img`
-    height: 3rem;
+    height: 4rem;
     width: auto;
     cursor: pointer;
 `;
@@ -284,7 +289,7 @@ const DesktopNav = styled.nav`
 const navTextStyles = css<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: 400;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -334,7 +339,7 @@ const DropdownTrigger = styled.span<{ $active: boolean }>`
     align-items: center;
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: 400;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -386,10 +391,10 @@ const DropdownMenu = styled.div<{ $open: boolean }>`
 
 const DropdownItem = styled.a<{ $active: boolean }>`
     display: block;
-    padding: 0.75rem 1.5rem;
+    padding: 1rem 1.5rem;
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.1rem;
+    font-size: 1.6rem;
     font-weight: 400;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -473,7 +478,7 @@ const MobileTalentTrigger = styled.span<{ $active: boolean }>`
     justify-content: center;
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: 400;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -509,7 +514,7 @@ const MobileDropdownLinks = styled.div`
 const MobileDropdownItem = styled.a<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.1rem;
+    font-size: 1.6rem;
     font-weight: 400;
     letter-spacing: 0.1em;
     text-transform: uppercase;

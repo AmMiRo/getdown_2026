@@ -32,6 +32,6 @@ export const PageWrapper = styled.div`
     justify-content: flex-start;
     margin: 0;
     min-height: 100vh;
-    padding: 7.5rem 0;
+    padding: 8rem 0;
     width: 100%;
 `;

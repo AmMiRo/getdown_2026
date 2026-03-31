@@ -99,6 +99,7 @@ const CTALink = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 4rem;
     font-weight: 200;
+    text-decoration: underline;
 `;
 
 const CTANoteWrapper = styled.div`
@@ -122,7 +123,6 @@ const CTANote = styled.h2`
 `;
 
 const Heading = styled(PageHeading)`
-    font-size: 3.6rem;
     margin-top: 4.5rem;
 `;
 
@@ -139,7 +139,6 @@ const PassListWrapper = styled.div`
 const PassListTitle = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 2.4rem;
-    font-weight: 200;
     margin-top: 4.5rem;
 `;
 
@@ -168,18 +167,19 @@ const PassTypeContent = styled.div`
 const PassTopContentText = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 1.8rem;
-    font-weight: 200;
+    line-height: 2rem;
 `;
 
 const PassDescription = styled.p`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.4rem;
+    font-size: 1.6rem;
     font-weight: 200;
+    line-height: 1.8rem;
     margin-top: 1rem;
-    width: 90%;
     text-align: center;
     text-wrap: wrap;
+    width: 90%;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
