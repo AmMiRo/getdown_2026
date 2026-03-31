@@ -3,6 +3,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { NAV_LINKS, type DropdownLink } from './header-utils';
+import { Button } from 'components/Button';
 import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
@@ -72,134 +73,150 @@ function Header() {
     };
 
     return (
-        <HeaderWrapper $visible={visible}>
-            <HeaderInner>
-                <Logo src={logo} alt="Logo" onClick={() => handleNavigate('/')} />
+        <>
+            <HeaderWrapper $visible={visible}>
+                <HeaderInner>
+                    <Logo src={logo} alt="Logo" onClick={() => handleNavigate('/')} />
 
-                <DesktopNav>
-                    {NAV_LINKS.map((link) =>
-                        link.dropdown ? (
-                            <DropdownWrapper
-                                key={link.label}
-                                onMouseEnter={() => setOpenDropdown(link.label)}
-                                onMouseLeave={() => setOpenDropdown(null)}
-                            >
-                                <DropdownTrigger
-                                    $active={link.dropdown.some(
-                                        (item: DropdownLink) => location.pathname === item.path
-                                    )}
+                    <DesktopNav>
+                        {NAV_LINKS.map((link) =>
+                            link.dropdown ? (
+                                <DropdownWrapper
+                                    key={link.label}
+                                    onMouseEnter={() => setOpenDropdown(link.label)}
+                                    onMouseLeave={() => setOpenDropdown(null)}
                                 >
-                                    {link.label}
-                                    <ChevronIcon
-                                        size={16}
-                                        style={{
-                                            marginLeft: '0.35rem',
-                                            transition: 'transform 0.2s ease',
-                                            transform:
-                                                openDropdown === link.label
-                                                    ? 'rotate(180deg)'
-                                                    : 'rotate(0deg)',
-                                        }}
-                                    />
-                                </DropdownTrigger>
-                                <DropdownMenu $open={openDropdown === link.label}>
-                                    {link.dropdown.map((item: DropdownLink) => (
-                                        <DropdownItem
-                                            key={item.label}
-                                            $active={location.pathname === item.path}
-                                            onClick={() => handleNavigate(item.path)}
-                                        >
-                                            {item.label}
-                                        </DropdownItem>
-                                    ))}
-                                </DropdownMenu>
-                            </DropdownWrapper>
-                        ) : (
-                            <NavLink
-                                key={link.label}
-                                $active={location.pathname === link.path}
-                                onClick={() => handleNavigate(link.path!)}
-                            >
-                                {link.label}
-                            </NavLink>
-                        )
-                    )}
-                </DesktopNav>
-
-                <HamburgerButton onClick={() => setMenuOpen((prev) => !prev)}>
-                    {!menuOpen && <Menu size={30} />}
-                </HamburgerButton>
-            </HeaderInner>
-
-            {menuOpen && (
-                <MobileMenu ref={menuRef}>
-                    <MobileMenuTop>
-                        <HamburgerButton onClick={() => setMenuOpen(false)}>
-                            <X size={30} />
-                        </HamburgerButton>
-                    </MobileMenuTop>
-                    <MobileNavLinks>
-                        {NAV_LINKS.map((link, index) => (
-                            <>
-                                {link.dropdown ? (
-                                    <>
-                                        <MobileTalentTrigger
-                                            key={link.label}
-                                            $active={link.dropdown.some(
-                                                (item: DropdownLink) =>
-                                                    location.pathname === item.path
-                                            )}
-                                            onClick={() =>
-                                                setMobileOpenDropdown((prev) =>
-                                                    prev === link.label ? null : link.label
-                                                )
-                                            }
-                                        >
-                                            {link.label}
-                                            <ChevronIcon
-                                                size={16}
-                                                style={{
-                                                    marginLeft: '0.35rem',
-                                                    transition: 'transform 0.2s ease',
-                                                    transform:
-                                                        mobileOpenDropdown === link.label
-                                                            ? 'rotate(180deg)'
-                                                            : 'rotate(0deg)',
-                                                }}
-                                            />
-                                        </MobileTalentTrigger>
-                                        {mobileOpenDropdown === link.label && (
-                                            <MobileDropdownLinks>
-                                                {link.dropdown.map((item: DropdownLink) => (
-                                                    <MobileDropdownItem
-                                                        key={item.label}
-                                                        $active={location.pathname === item.path}
-                                                        onClick={() => handleNavigate(item.path)}
-                                                    >
-                                                        {item.label}
-                                                    </MobileDropdownItem>
-                                                ))}
-                                            </MobileDropdownLinks>
+                                    <DropdownTrigger
+                                        $active={link.dropdown.some(
+                                            (item: DropdownLink) => location.pathname === item.path
                                         )}
-                                    </>
-                                ) : (
-                                    <NavLink
-                                        key={link.label}
-                                        $active={location.pathname === link.path}
-                                        onClick={() => handleNavigate(link.path!)}
                                     >
                                         {link.label}
-                                    </NavLink>
-                                )}
-                                {index < NAV_LINKS.length - 1 && (
-                                    <MenuDivider key={`divider-${index}`} />
-                                )}
-                            </>
-                        ))}
-                    </MobileNavLinks>
-                </MobileMenu>
-            )}
-        </HeaderWrapper>
+                                        <ChevronIcon
+                                            size={16}
+                                            style={{
+                                                marginLeft: '0.35rem',
+                                                transition: 'transform 0.2s ease',
+                                                transform:
+                                                    openDropdown === link.label
+                                                        ? 'rotate(180deg)'
+                                                        : 'rotate(0deg)',
+                                            }}
+                                        />
+                                    </DropdownTrigger>
+                                    <DropdownMenu $open={openDropdown === link.label}>
+                                        {link.dropdown.map((item: DropdownLink) => (
+                                            <DropdownItem
+                                                key={item.label}
+                                                $active={location.pathname === item.path}
+                                                onClick={() => handleNavigate(item.path)}
+                                            >
+                                                {item.label}
+                                            </DropdownItem>
+                                        ))}
+                                    </DropdownMenu>
+                                </DropdownWrapper>
+                            ) : (
+                                <NavLink
+                                    key={link.label}
+                                    $active={location.pathname === link.path}
+                                    onClick={() => handleNavigate(link.path!)}
+                                >
+                                    {link.label}
+                                </NavLink>
+                            )
+                        )}
+                    </DesktopNav>
+
+                    <HamburgerButton onClick={() => setMenuOpen((prev) => !prev)}>
+                        {!menuOpen && <Menu size={30} />}
+                    </HamburgerButton>
+                </HeaderInner>
+
+                {menuOpen && (
+                    <MobileMenu ref={menuRef}>
+                        <MobileMenuTop>
+                            <HamburgerButton onClick={() => setMenuOpen(false)}>
+                                <X size={30} />
+                            </HamburgerButton>
+                        </MobileMenuTop>
+                        <MobileNavLinks>
+                            {NAV_LINKS.map((link, index) => (
+                                <>
+                                    {link.dropdown ? (
+                                        <>
+                                            <MobileTalentTrigger
+                                                key={link.label}
+                                                $active={link.dropdown.some(
+                                                    (item: DropdownLink) =>
+                                                        location.pathname === item.path
+                                                )}
+                                                onClick={() =>
+                                                    setMobileOpenDropdown((prev) =>
+                                                        prev === link.label ? null : link.label
+                                                    )
+                                                }
+                                            >
+                                                {link.label}
+                                                <ChevronIcon
+                                                    size={16}
+                                                    style={{
+                                                        marginLeft: '0.35rem',
+                                                        transition: 'transform 0.2s ease',
+                                                        transform:
+                                                            mobileOpenDropdown === link.label
+                                                                ? 'rotate(180deg)'
+                                                                : 'rotate(0deg)',
+                                                    }}
+                                                />
+                                            </MobileTalentTrigger>
+                                            {mobileOpenDropdown === link.label && (
+                                                <MobileDropdownLinks>
+                                                    {link.dropdown.map((item: DropdownLink) => (
+                                                        <MobileDropdownItem
+                                                            key={item.label}
+                                                            $active={
+                                                                location.pathname === item.path
+                                                            }
+                                                            onClick={() =>
+                                                                handleNavigate(item.path)
+                                                            }
+                                                        >
+                                                            {item.label}
+                                                        </MobileDropdownItem>
+                                                    ))}
+                                                </MobileDropdownLinks>
+                                            )}
+                                        </>
+                                    ) : (
+                                        <NavLink
+                                            key={link.label}
+                                            $active={location.pathname === link.path}
+                                            onClick={() => handleNavigate(link.path!)}
+                                        >
+                                            {link.label}
+                                        </NavLink>
+                                    )}
+                                    {index < NAV_LINKS.length - 1 && (
+                                        <MenuDivider key={`divider-${index}`} />
+                                    )}
+                                </>
+                            ))}
+                        </MobileNavLinks>
+                    </MobileMenu>
+                )}
+            </HeaderWrapper>
+            <FloatingActionButton
+                $visible={!visible}
+                onClick={() => {}}
+                backgroundColor={Colors.darkMagenta}
+                textColor={Colors.white}
+                height={40}
+                width={150}
+            >
+                {/* Your content and onClick here */}
+            </FloatingActionButton>
+        </>
     );
 }
 
@@ -535,6 +552,17 @@ const MenuDivider = styled.hr`
 const ChevronIcon = styled(ChevronDown)`
     filter: drop-shadow(0 0 5px ${Colors.pink}) drop-shadow(0 0 10px ${Colors.pink})
         drop-shadow(0 0 15px ${Colors.pink});
+`;
+
+const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
+    border: none;
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 999;
+    opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+    pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
+    transition: opacity 0.35s ease;
 `;
 
 export default Header;
