@@ -2,6 +2,7 @@ import theGetDownICS from 'assets/documents/the_get_down.ics';
 import flashSaleICS from 'assets/documents/flash_sale.ics';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
+
 export interface CalEvent {
     title: string;
     date: string;
@@ -9,6 +10,7 @@ export interface CalEvent {
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
+
 export const CAL_EVENTS: CalEvent[] = [
     {
         title: 'THE GET DOWN',

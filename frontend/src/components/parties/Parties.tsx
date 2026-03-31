@@ -1,20 +1,19 @@
-import styled from 'styled-components';
+import ComingSoon from 'components/ComingSoon';
+import { PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 
 function Parties() {
-    return <PartiesWrapper></PartiesWrapper>;
+    return (
+        <PageWrapper>
+            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+
+            <ComingSoon />
+        </PageWrapper>
+    );
 }
 
-const PartiesWrapper = styled.div`
-    align-items: center;
-    background-color: ${Colors.navy};
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    margin: 0;
-    min-height: 100vh;
-    padding-top: 5rem;
-    width: 100%;
-`;
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const HEADING_TEXT = 'PARTIES';
 
 export default Parties;

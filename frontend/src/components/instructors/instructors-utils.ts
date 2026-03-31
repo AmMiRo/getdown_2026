@@ -2,16 +2,20 @@ import krystalWilkersonProfile from 'assets/images/profiles/Krystal_Wilkerson.pn
 import adamWilkersonProfile from 'assets/images/profiles/Adam_Wilkerson.png';
 import jennySowdenProfile from 'assets/images/profiles/Jenny_Sowden.png';
 import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
-import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
+// Qwens profile img goes here
+import amosRoseProfile from 'assets/images/profiles/Amos_Rose.png';
+import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 
-// ******************** Types ********************
+// ─── Types ───────────────────────────────────────────────────────────────────
+
 export interface InstructorProfile {
     name: string;
     profileImg: string;
 }
 
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
+
 export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
     {
         name: 'Krystal Wilkerson',
@@ -30,11 +34,16 @@ export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
         profileImg: timOneilProfile,
     },
     {
-        name: 'Cyle Dixon',
-        profileImg: cyleDixonProfile,
-    },
-    {
         name: 'Jae Wilson',
         profileImg: jaeWilsonProfile,
+    },
+    // Gwen's instructor profile goes here
+    {
+        name: 'Amos Rose',
+        profileImg: amosRoseProfile,
+    },
+    {
+        name: 'Cyle Dixon',
+        profileImg: cyleDixonProfile,
     },
 ];

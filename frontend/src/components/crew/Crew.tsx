@@ -1,20 +1,76 @@
 import styled from 'styled-components';
+import { type CrewProfile, ORGANIZER_PROFILES } from './crew-utils';
+import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
 import Colors from 'global/colors';
+import Fonts from 'global/fonts';
 
 function Crew() {
-    return <CrewWrapper></CrewWrapper>;
+    return (
+        <PageWrapper>
+            <PageHeading color={Colors.pink}>{CREW_HEADING_TEXT}</PageHeading>
+            <PageSubHeading>{CREW_SUBHEADING_TEXT}</PageSubHeading>
+
+            <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
+                {ORGANIZER_PROFILES.map((profile: CrewProfile, index) => (
+                    <Profile key={index} profile={profile} />
+                ))}
+            </ProfileGroupWrapper>
+        </PageWrapper>
+    );
 }
 
-const CrewWrapper = styled.div`
+interface ProfileProps {
+    profile: CrewProfile;
+}
+
+function Profile(props: ProfileProps) {
+    const { profile } = props;
+
+    return (
+        <ProfileWrapper>
+            <ProfileImg src={profile.profileImg} alt={`Picture of ${profile.name}`} />
+            <ProfileName>{profile.name}</ProfileName>
+        </ProfileWrapper>
+    );
+}
+
+// ─── Styled Components ───────────────────────────────────────────────────────
+
+const ProfileGroupWrapper = styled.div`
     align-items: center;
-    background-color: ${Colors.navy};
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 1rem;
+    max-width: 46rem;
+    width: 100%;
+`;
+
+const ProfileWrapper = styled.div`
+    align-items: center;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin: 0;
-    min-height: 100vh;
-    padding-top: 5rem;
+    margin-top: 2rem;
+    width: 16rem;
+`;
+
+const ProfileImg = styled.img`
     width: 100%;
 `;
+
+const ProfileName = styled.p`
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1.25rem;
+    text-transform: uppercase;
+`;
+
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const CREW_HEADING_TEXT = 'THE CREW';
+
+const CREW_SUBHEADING_TEXT = '(SO FAR...)';
 
 export default Crew;

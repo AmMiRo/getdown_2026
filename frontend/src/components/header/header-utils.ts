@@ -1,4 +1,5 @@
 // ─── Types ───────────────────────────────────────────────────────────────────
+
 export interface NavLink {
     label: string;
     path?: string;
@@ -11,6 +12,7 @@ export interface DropdownLink {
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
+
 export const NAV_LINKS: NavLink[] = [
     { label: 'Home', path: '/' },
     { label: 'Register', path: '/register' },

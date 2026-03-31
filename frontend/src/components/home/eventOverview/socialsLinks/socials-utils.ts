@@ -2,6 +2,7 @@ import facebookLogo from 'assets/images/Facebook_logo.svg';
 import instagramLogo from 'assets/images/Instagram_logo.svg';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
+
 export interface SocialIcon {
     logo: string;
     url: string;
@@ -9,6 +10,7 @@ export interface SocialIcon {
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
+
 export const SOCIAL_ICONS: SocialIcon[] = [
     {
         logo: facebookLogo,

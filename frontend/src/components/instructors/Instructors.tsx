@@ -1,20 +1,75 @@
 import styled from 'styled-components';
+import { type InstructorProfile, INSTRUCTOR_PROFILES } from './instructors-utils';
+import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
 import Colors from 'global/colors';
+import Fonts from 'global/fonts';
 
 function Instructors() {
-    return <InstructorsWrapper></InstructorsWrapper>;
+    return (
+        <PageWrapper>
+            <PageHeading color={Colors.pink}>{INSTRUCTOR_HEADING_TEXT}</PageHeading>
+            <PageSubHeading>{INSTRUCTOR_SUBHEADING_TEXT}</PageSubHeading>
+
+            <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
+                {INSTRUCTOR_PROFILES.map((profile: InstructorProfile, index) => (
+                    <Profile key={index} profile={profile} />
+                ))}
+            </ProfileGroupWrapper>
+        </PageWrapper>
+    );
 }
 
-const InstructorsWrapper = styled.div`
+interface ProfileProps {
+    profile: InstructorProfile;
+}
+
+function Profile(props: ProfileProps) {
+    const { profile } = props;
+
+    return (
+        <ProfileWrapper>
+            <ProfileImg src={profile.profileImg} alt={`Picture of ${profile.name}`} />
+            <ProfileName>{profile.name}</ProfileName>
+        </ProfileWrapper>
+    );
+}
+
+// ─── Styled Components ───────────────────────────────────────────────────────
+
+const ProfileGroupWrapper = styled.div`
     align-items: center;
-    background-color: ${Colors.navy};
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 1rem;
+    max-width: 46rem;
+    width: 100%;
+`;
+
+const ProfileWrapper = styled.div`
+    align-items: center;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin: 0;
-    min-height: 100vh;
-    padding-top: 5rem;
+    margin-top: 1.6rem;
+    width: 12rem;
+`;
+
+const ProfileImg = styled.img`
     width: 100%;
 `;
+
+const ProfileName = styled.p`
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 1rem;
+    text-transform: uppercase;
+`;
+
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const INSTRUCTOR_HEADING_TEXT = 'INSTRUCTORS';
+
+const INSTRUCTOR_SUBHEADING_TEXT = '(SO FAR...)';
 
 export default Instructors;

@@ -13,7 +13,7 @@ const ContactViewWrapper = styled.div`
     justify-content: flex-start;
     margin: 0;
     min-height: 100vh;
-    padding-top: 5rem;
+    padding-top: 7.5rem;
     width: 100%;
 `;
 

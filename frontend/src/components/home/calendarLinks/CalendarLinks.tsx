@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import CalendarButtons from './calendarButtons';
-import NeonText from 'components/NeonText';
 import RecordSectionDivider from 'components/RecordSectionDivider';
+import { NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import highlighterLeft from 'assets/images/highlighter_left.png';
@@ -25,6 +25,8 @@ function CalendarLinks() {
         </CalendarLinksSection>
     );
 }
+
+// ─── Styled Components ───────────────────────────────────────────────────────
 
 const CalendarLinksSection = styled.section`
     align-items: center;
@@ -59,6 +61,8 @@ const TagLineText = styled(NeonText)`
     font-weight: 500;
     margin-top: 0.5rem;
 `;
+
+// ─── Constants ───────────────────────────────────────────────────────────────
 
 const TAG_LINE_TEXT_1 = 'WE LOVE THE';
 

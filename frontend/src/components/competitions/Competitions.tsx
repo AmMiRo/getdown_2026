@@ -1,20 +1,19 @@
-import styled from 'styled-components';
+import { PageHeading, PageWrapper } from 'global/Styles';
 import Colors from 'global/colors';
+import ComingSoon from 'components/ComingSoon';
 
 function Competitions() {
-    return <CompetitionsWrapper></CompetitionsWrapper>;
+    return (
+        <PageWrapper>
+            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+
+            <ComingSoon />
+        </PageWrapper>
+    );
 }
 
-const CompetitionsWrapper = styled.div`
-    align-items: center;
-    background-color: ${Colors.navy};
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    margin: 0;
-    min-height: 100vh;
-    padding-top: 5rem;
-    width: 100%;
-`;
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const HEADING_TEXT = 'COMPETITIONS';
 
 export default Competitions;
