@@ -11,8 +11,7 @@ function Crew() {
             <Title color={Colors.pink}>{CREW_TITLE_TEXT}</Title>
             <Subtitle>{CREW_SUBTITLE_TEXT}</Subtitle>
             <GroupHeading>{ORGANIZER_HEADING_TEXT}</GroupHeading>
-            <GroupSubheading>{ORGANIZER_SUBHEADING_TEXT}</GroupSubheading>
-            <ProfileGroupWrapper style={{ width: '32rem' }}>
+            <ProfileGroupWrapper>
                 {ORGANIZER_PROFILES.map((profile: CrewProfile, index) => (
                     <Profile key={index} profile={profile} />
                 ))}
@@ -71,20 +70,14 @@ const GroupHeading = styled.h2`
     margin-top: 3.4rem;
 `;
 
-const GroupSubheading = styled.h3`
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 2rem;
-    margin-top: 0.5rem;
-`;
-
 const ProfileGroupWrapper = styled.div`
     align-items: center;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-    margin-top: rem;
+    margin-top: 1rem;
     max-width: 46rem;
+    width: 100%;
 `;
 
 const ProfileWrapper = styled.div`
@@ -112,8 +105,6 @@ const CREW_TITLE_TEXT = 'THE CREW';
 const CREW_SUBTITLE_TEXT = '(SO FAR...)';
 
 const ORGANIZER_HEADING_TEXT = 'ORGANIZER TEAM';
-
-const ORGANIZER_SUBHEADING_TEXT = '~THE TRIPLESTEP~';
 
 const INSTRUCTOR_HEADING_TEXT = 'WORKSHOP INSTRUCTORS';
 
