@@ -3,7 +3,7 @@ import adamWilkersonProfile from 'assets/images/profiles/Adam_Wilkerson.png';
 import jennySowdenProfile from 'assets/images/profiles/Jenny_Sowden.png';
 import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
-// Qwens profile img goes here
+import gwenBoneProfile from 'assets/images/profiles/Gwen_Bone.png';
 import amosRoseProfile from 'assets/images/profiles/Amos_Rose.png';
 import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 
@@ -37,7 +37,10 @@ export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
         name: 'Jae Wilson',
         profileImg: jaeWilsonProfile,
     },
-    // Gwen's instructor profile goes here
+    {
+        name: 'Gwen Bone',
+        profileImg: gwenBoneProfile,
+    },
     {
         name: 'Amos Rose',
         profileImg: amosRoseProfile,
