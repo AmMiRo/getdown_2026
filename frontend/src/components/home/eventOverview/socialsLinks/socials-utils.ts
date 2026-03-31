@@ -1,14 +1,14 @@
 import facebookLogo from 'assets/images/Facebook_logo.svg';
 import instagramLogo from 'assets/images/Instagram_logo.svg';
 
-// ******************** Types ********************
+// ─── Types ───────────────────────────────────────────────────────────────────
 export interface SocialIcon {
     logo: string;
     url: string;
     altText: string;
 }
 
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
 export const SOCIAL_ICONS: SocialIcon[] = [
     {
         logo: facebookLogo,

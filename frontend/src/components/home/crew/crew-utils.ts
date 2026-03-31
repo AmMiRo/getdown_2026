@@ -7,13 +7,13 @@ import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
 import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
 
-// ******************** Types ********************
+// ─── Types ───────────────────────────────────────────────────────────────────
 export interface CrewProfile {
     name: string;
     profileImg: string;
 }
 
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
 export const ORGANIZER_PROFILES: CrewProfile[] = [
     {
         name: 'Kat Rose',

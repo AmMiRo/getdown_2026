@@ -1,4 +1,4 @@
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
 export const FAQS: string[][] = [
     ['Will there be comps?', 'YES - a strictly and a mix-n-match.'],
     ['Will we be dressing up?', "ALSO YES - keep your eyes open for each night's theme."],

@@ -1,4 +1,4 @@
-// ******************** Types ********************
+// ─── Types ───────────────────────────────────────────────────────────────────
 export interface DayOverview {
     title: string;
     texts: (string | TextLink)[];
@@ -10,7 +10,7 @@ export interface TextLink {
     link: string;
 }
 
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
 export const EVENT_SCHEDULE: DayOverview[] = [
     {
         title: 'THURSDAY 7/23',

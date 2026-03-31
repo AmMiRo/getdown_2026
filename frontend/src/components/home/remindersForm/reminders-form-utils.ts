@@ -1,4 +1,4 @@
-// ******************** Types ********************
+// ─── Types ───────────────────────────────────────────────────────────────────
 export type FormData = {
     name: string;
     email: string;
@@ -13,7 +13,7 @@ const Errors = {
 
 type Errors = (typeof Errors)[keyof typeof Errors];
 
-// ******************** Constants ********************
+// ─── Constants ───────────────────────────────────────────────────────────────
 export const BLANK_FORM: FormData = {
     name: '',
     email: '',
@@ -31,7 +31,7 @@ const SEND_SUCCESS_ALERT_TEXT = "Thanks! We'll keep you up to date for The Get D
 const SEND_ERROR_ALERT_TEXT =
     'Opps. Something went wrong. Please try again or reach out to us on Facebook, Instagram, or at thetriplestep@gmail.com.';
 
-// ******************** Functions ********************
+// ─── Functions ───────────────────────────────────────────────────────────────
 function validateForm(formData: FormData) {
     const emailRegex =
         /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
