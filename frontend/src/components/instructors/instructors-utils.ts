@@ -1,0 +1,40 @@
+import krystalWilkersonProfile from 'assets/images/profiles/Krystal_Wilkerson.png';
+import adamWilkersonProfile from 'assets/images/profiles/Adam_Wilkerson.png';
+import jennySowdenProfile from 'assets/images/profiles/Jenny_Sowden.png';
+import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
+import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
+import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
+
+// ******************** Types ********************
+export interface InstructorProfile {
+    name: string;
+    profileImg: string;
+}
+
+// ******************** Constants ********************
+export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
+    {
+        name: 'Krystal Wilkerson',
+        profileImg: krystalWilkersonProfile,
+    },
+    {
+        name: 'Adam Wilkerson',
+        profileImg: adamWilkersonProfile,
+    },
+    {
+        name: 'Jenny Sowden',
+        profileImg: jennySowdenProfile,
+    },
+    {
+        name: "Tim O'Neil",
+        profileImg: timOneilProfile,
+    },
+    {
+        name: 'Cyle Dixon',
+        profileImg: cyleDixonProfile,
+    },
+    {
+        name: 'Jae Wilson',
+        profileImg: jaeWilsonProfile,
+    },
+];
