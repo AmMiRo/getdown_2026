@@ -95,14 +95,7 @@ function Header() {
                                         {link.label}
                                         <ChevronIcon
                                             size={20}
-                                            style={{
-                                                marginLeft: '0.35rem',
-                                                transition: 'transform 0.2s ease',
-                                                transform:
-                                                    openDropdown === link.label
-                                                        ? 'rotate(180deg)'
-                                                        : 'rotate(0deg)',
-                                            }}
+                                            $isOpen={openDropdown === link.label}
                                         />
                                     </DropdownTrigger>
                                     <DropdownMenu $open={openDropdown === link.label}>
@@ -161,14 +154,7 @@ function Header() {
                                                 {link.label}
                                                 <ChevronIcon
                                                     size={20}
-                                                    style={{
-                                                        marginLeft: '0.35rem',
-                                                        transition: 'transform 0.2s ease',
-                                                        transform:
-                                                            mobileOpenDropdown === link.label
-                                                                ? 'rotate(180deg)'
-                                                                : 'rotate(0deg)',
-                                                    }}
+                                                    $isOpen={mobileOpenDropdown === link.label}
                                                 />
                                             </MobileTalentTrigger>
                                             {mobileOpenDropdown === link.label && (
@@ -219,7 +205,7 @@ function Header() {
                 height={50}
                 width={175}
             >
-                {/* Your content and onClick here */}
+                {REGISTER_NOW_TEXT}
             </FloatingActionButton>
         </>
     );
@@ -554,9 +540,14 @@ const MenuDivider = styled.hr`
     width: 100%;
 `;
 
-const ChevronIcon = styled(ChevronDown)`
+const ChevronIcon = styled(ChevronDown)<{ $isOpen: boolean }>`
+    color: ${Colors.white};
     filter: drop-shadow(0 0 5px ${Colors.pink}) drop-shadow(0 0 10px ${Colors.pink})
         drop-shadow(0 0 15px ${Colors.pink});
+    transition: transform 0.3s ease;
+    transform: ${({ $isOpen }) => ($isOpen ? 'rotate(180deg)' : 'rotate(0deg)')};
+    margin-left: 0.35rem;
+    flex-shrink: 0;
 `;
 
 const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
@@ -568,6 +559,15 @@ const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
     opacity: ${({ $visible }) => ($visible ? 1 : 0)};
     pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
     transition: opacity 0.35s ease;
+
+    @media (min-width: ${Breakpoints.wide}) {
+        bottom: 5rem;
+        right: 5rem;
+    }
 `;
+
+// ─── Constants ───────────────────────────────────────────────────────────────
+
+const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 export default Header;
