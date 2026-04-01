@@ -23,10 +23,16 @@ function AccordionItem(props: AccordionItemProps) {
     const contentRef = useRef<HTMLDivElement>(null);
     const [height, setHeight] = useState(0);
 
+    // The setState functions are wrapped in a setTimeout to defer them to the
+    // next event loop tick and avoid cascading renders
     useEffect(() => {
-        if (contentRef.current) {
-            setHeight(isOpen ? contentRef.current.scrollHeight : 0);
-        }
+        const timer = setTimeout(() => {
+            if (contentRef.current) {
+                setHeight(isOpen ? contentRef.current.scrollHeight : 0);
+            }
+        }, 0);
+
+        return () => clearTimeout(timer);
     }, [isOpen]);
 
     return (

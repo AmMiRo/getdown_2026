@@ -58,6 +58,8 @@ function Header() {
         };
     }, [menuOpen]);
 
+    // The setState functions are wrapped in a setTimeout to defer them to the
+    // next event loop tick and avoid cascading renders
     useEffect(() => {
         const timer = setTimeout(() => {
             setMenuOpen(false);
