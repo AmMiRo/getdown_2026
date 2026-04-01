@@ -15,6 +15,8 @@ interface AccordionItemProps {
     body: ReactNode;
 }
 
+// ─── Components ──────────────────────────────────────────────────────────────
+
 function AccordionItem(props: AccordionItemProps) {
     const { title, isOpen, onToggle, body } = props;
 
@@ -55,6 +57,7 @@ function Policies() {
 
             {POLICIES_AND_RELEASES.map((policy: Policy, index) => (
                 <AccordionItem
+                    key={index}
                     title={policy.title}
                     isOpen={openIndex === index}
                     onToggle={() => handleToggle(index)}

@@ -10,10 +10,10 @@ function FAQ() {
             <PageHeading color={Colors.pink}>{SCHEDULE_TITLE_TEXT}</PageHeading>
             <PageSubHeading>{SCHEDULE_SUBTITLE_TEXT}</PageSubHeading>
             <FAQsWrapper>
-                {FAQS.map((qAndA: string[]) => (
-                    <QAndAWrapper>
-                        {qAndA.map((text: string) => (
-                            <FAQContent>{text}</FAQContent>
+                {FAQS.map((qAndA: string[], index) => (
+                    <QAndAWrapper key={index}>
+                        {qAndA.map((text: string, i) => (
+                            <FAQContent key={i}>{text}</FAQContent>
                         ))}
                     </QAndAWrapper>
                 ))}

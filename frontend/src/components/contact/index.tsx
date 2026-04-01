@@ -1,3 +1,3 @@
-import ContactContainer from './ContactContainer';
+import ContactTemp from './ContactTemp';
 
-export default ContactContainer;
+export default ContactTemp;
