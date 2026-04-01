@@ -1,5 +1,7 @@
 import styled from 'styled-components';
 
+// ─── Types ───────────────────────────────────────────────────────────────────
+
 interface Props {
     logo: string;
     url: string;
@@ -15,6 +17,8 @@ function SocialsLink(props: Props) {
         </a>
     );
 }
+
+// ─── Styled Components ───────────────────────────────────────────────────────
 
 const LogoImg = styled.img`
     height: 4rem;

@@ -2,12 +2,15 @@ import styled from 'styled-components';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
+// ─── Types ───────────────────────────────────────────────────────────────────
 interface Props {
     backgroundColor: string;
     textColor: string;
     height: number;
     width: number;
 }
+
+// ─── Styled Components ───────────────────────────────────────────────────────
 
 export const Button = styled.button<{
     backgroundColor: string;

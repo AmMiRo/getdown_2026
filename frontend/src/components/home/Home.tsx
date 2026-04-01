@@ -2,9 +2,6 @@ import styled from 'styled-components';
 import EventOverview from './eventOverview';
 import CalendarLinks from './calendarLinks';
 import RemindersForm from './remindersForm';
-import Crew from './crew';
-import Schedule from './schedule';
-import FAQs from './faqs';
 import Colors from 'global/colors';
 
 function Home() {
@@ -13,12 +10,11 @@ function Home() {
             <EventOverview />
             <CalendarLinks />
             <RemindersForm />
-            <Crew />
-            <Schedule />
-            <FAQs />
         </HomeWrapper>
     );
 }
+
+// ─── Styled Components ───────────────────────────────────────────────────────
 
 const HomeWrapper = styled.div`
     align-items: center;
@@ -28,8 +24,7 @@ const HomeWrapper = styled.div`
     justify-content: flex-start;
     margin: 0;
     min-height: 100vh;
-    padding-top: 1rem;
-    // padding-top: 3.5rem; (spacing for header)
+    padding-top: 7.5rem;
     width: 100%;
 `;
 
