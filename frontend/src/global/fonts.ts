@@ -1,6 +1,6 @@
 const chivo = 'Chivo';
-const comforter = 'Comforter';
+const yellowtail = 'Yellowtail';
 
-const Fonts = { chivo, comforter };
+const Fonts = { chivo, yellowtail };
 
 export default Fonts;

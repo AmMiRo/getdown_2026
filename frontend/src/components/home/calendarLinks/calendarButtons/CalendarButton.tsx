@@ -1,8 +1,10 @@
 import styled from 'styled-components';
-import NeonText from 'components/NeonText';
+import { NeonText } from 'global/Styles';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 import { Button } from 'components/Button';
+
+// ─── Types ───────────────────────────────────────────────────────────────────
 
 interface Props {
     title: string;
@@ -38,6 +40,8 @@ function CalendarButton(props: Props) {
         </CalendarLinkWrapper>
     );
 }
+
+// ─── Styled Components ───────────────────────────────────────────────────────
 
 const CalendarLinkWrapper = styled.div`
     align-items: center;

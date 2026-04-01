@@ -20,6 +20,8 @@ function EventOverview() {
     );
 }
 
+// ─── Styled Components ───────────────────────────────────────────────────────
+
 const EventOverviewSectionWrapper = styled.section`
     align-items: center;
     background-color: ${Colors.navy};
@@ -42,7 +44,6 @@ const TriplestepPresentsText = styled.h1`
     font-family: ${Fonts.chivo};
     font-size: 2.2rem;
     font-weight: 100;
-    margin-top: 2.5rem;
 `;
 
 const TGDLogoImg = styled.img`
@@ -72,6 +73,8 @@ const VenueText = styled.h3`
     font-weight: 300;
     margin-top: 0.6rem;
 `;
+
+// ─── Constants ───────────────────────────────────────────────────────────────
 
 const TRIPLE_STEP_PRESENTS_TEXT = 'THE TRIPLESTEP PRESENTS';
 
