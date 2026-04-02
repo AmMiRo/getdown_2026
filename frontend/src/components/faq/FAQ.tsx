@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { FAQS } from './faq-utils';
-import { PageHeading, PageSubHeading, PageWrapper } from 'global/Styles';
+import { PageHeading, PageSubHeading, PageWrapper, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
@@ -13,7 +13,15 @@ function FAQ() {
                 {FAQS.map((qAndA: string[], index) => (
                     <QAndAWrapper key={index}>
                         {qAndA.map((text: string, i) => (
-                            <FAQContent key={i}>{text}</FAQContent>
+                            <>
+                                {i === 0 ? (
+                                    <QuestionText key={i} color={Colors.orange}>
+                                        {text}
+                                    </QuestionText>
+                                ) : (
+                                    <AnswerText key={i}>{text}</AnswerText>
+                                )}{' '}
+                            </>
                         ))}
                     </QAndAWrapper>
                 ))}
@@ -30,7 +38,7 @@ const FAQsWrapper = styled.div`
     flex-direction: column;
     justify-content: flex-start;
     margin: 0 1rem;
-    max-width: 100rem;
+    max-width: 80rem;
 `;
 
 const QAndAWrapper = styled.div`
@@ -38,15 +46,21 @@ const QAndAWrapper = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin-top: 3.2rem;
+    margin-top: 3.5rem;
     width: 100%;
 `;
 
-const FAQContent = styled.p`
+const QuestionText = styled(NeonText)`
+    font-family: ${Fonts.chivo};
+    font-size: 2.2rem;
+    text-align: center;
+`;
+
+const AnswerText = styled.p`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 2rem;
-    margin-top: 0.5rem;
+    margin-top: 0.75rem;
     text-align: center;
 `;
 

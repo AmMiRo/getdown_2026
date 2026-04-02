@@ -3,12 +3,12 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { NAV_LINKS, type DropdownLink } from './header-utils';
-import { Button } from 'components/Button';
+// import { Button } from 'components/Button';
 import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 import Breakpoints from 'global/breakpoints';
-import { registrationURL } from 'global/constants';
+// import { registrationURL } from 'global/constants';
 
 function Header() {
     const [visible, setVisible] = useState(true);
@@ -141,7 +141,7 @@ function Header() {
                                 <>
                                     {link.dropdown ? (
                                         <>
-                                            <MobileTalentTrigger
+                                            <MobileDropdownTrigger
                                                 key={link.label}
                                                 $active={link.dropdown.some(
                                                     (item: DropdownLink) =>
@@ -158,7 +158,7 @@ function Header() {
                                                     size={20}
                                                     $isOpen={mobileOpenDropdown === link.label}
                                                 />
-                                            </MobileTalentTrigger>
+                                            </MobileDropdownTrigger>
                                             {mobileOpenDropdown === link.label && (
                                                 <MobileDropdownLinks>
                                                     {link.dropdown.map((item: DropdownLink) => (
@@ -195,7 +195,7 @@ function Header() {
                     </MobileMenu>
                 )}
             </HeaderWrapper>
-            <FloatingActionButton
+            {/* <FloatingActionButton
                 as={'a'}
                 href={registrationURL}
                 target="_blank"
@@ -208,7 +208,7 @@ function Header() {
                 width={175}
             >
                 {REGISTER_NOW_TEXT}
-            </FloatingActionButton>
+            </FloatingActionButton> */}
         </>
     );
 }
@@ -277,7 +277,7 @@ const DesktopNav = styled.nav`
 const navTextStyles = css<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.8rem;
+    font-size: 2rem;
     font-weight: 400;
     letter-spacing: 0.15em;
     text-transform: uppercase;
@@ -354,9 +354,9 @@ const DropdownTrigger = styled.span<{ $active: boolean }>`
 const DropdownMenu = styled.div<{ $open: boolean }>`
     position: absolute;
     top: 100%;
-    left: 0;
+    left: -1rem;
     background: ${Colors.navy};
-    padding: 0.5rem 0;
+    padding: 0.75rem 0;
     min-width: 12rem;
     z-index: 1001;
     transition:
@@ -379,7 +379,7 @@ const DropdownMenu = styled.div<{ $open: boolean }>`
 
 const DropdownItem = styled.a<{ $active: boolean }>`
     display: block;
-    padding: 1rem 1.5rem;
+    padding: 1.2rem 1.5rem;
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 1.6rem;
@@ -460,7 +460,7 @@ const MobileNavLinks = styled.nav`
     padding-bottom: 1.5rem;
 `;
 
-const MobileTalentTrigger = styled.span<{ $active: boolean }>`
+const MobileDropdownTrigger = styled.span<{ $active: boolean }>`
     display: flex;
     align-items: center;
     justify-content: center;
@@ -494,7 +494,7 @@ const MobileDropdownLinks = styled.div`
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-bottom: 0.5rem;
+    padding-bottom: 1rem;
     gap: 0.75rem;
     animation: ${slideDown} 0.2s ease forwards;
 `;
@@ -502,12 +502,13 @@ const MobileDropdownLinks = styled.div`
 const MobileDropdownItem = styled.a<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.6rem;
+    font-size: 1.8rem;
     font-weight: 400;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     text-decoration: none;
     cursor: pointer;
+    padding: 0.5rem 0;
     text-shadow:
         0 0 5px ${Colors.pink},
         0 0 10px ${Colors.pink};
@@ -552,24 +553,24 @@ const ChevronIcon = styled(ChevronDown)<{ $isOpen: boolean }>`
     flex-shrink: 0;
 `;
 
-const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
-    border: none;
-    position: fixed;
-    bottom: 2rem;
-    right: 2rem;
-    z-index: 999;
-    opacity: ${({ $visible }) => ($visible ? 1 : 0)};
-    pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
-    transition: opacity 0.35s ease;
+// const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
+//     border: none;
+//     position: fixed;
+//     bottom: 2rem;
+//     right: 2rem;
+//     z-index: 999;
+//     opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+//     pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
+//     transition: opacity 0.35s ease;
 
-    @media (min-width: ${Breakpoints.wide}) {
-        bottom: 5rem;
-        right: 5rem;
-    }
-`;
+//     @media (min-width: ${Breakpoints.wide}) {
+//         bottom: 5rem;
+//         right: 5rem;
+//     }
+// `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const REGISTER_NOW_TEXT = 'REGISTER NOW';
+// const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 export default Header;
