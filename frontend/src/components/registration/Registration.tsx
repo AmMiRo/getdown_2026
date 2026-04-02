@@ -25,10 +25,10 @@ function Registration() {
             </CTALink> */}
 
             <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
-                {'FLASH SALE STARTS'}
+                {'FLASH SALE'}
             </CTALink>
             <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
-                {'APRIL 3!'}
+                {'APRIL 3 - 5!'}
             </CTALink>
 
             <CTANoteWrapper>
