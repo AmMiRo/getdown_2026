@@ -106,6 +106,8 @@ const RemindersHeader = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 4rem;
     font-weight: 100;
+    text-align: center;
+    width: 90%;
 `;
 
 const ReminderSubHeadingWrapper = styled.div`
@@ -115,6 +117,7 @@ const ReminderSubHeadingWrapper = styled.div`
     justify-content: center;
     margin-top: 0.5rem;
     max-width: 50rem;
+    width: 90%;
 `;
 
 const RemindersSubheader = styled.h2`

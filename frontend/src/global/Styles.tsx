@@ -17,6 +17,9 @@ export const PageHeading = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 4rem;
     font-weight: 200;
+    text-align: center;
+    text-wrap: wrap;
+    width: 90%;
 `;
 
 export const PageSubHeading = styled.h2`
@@ -33,6 +36,6 @@ export const PageWrapper = styled.div`
     justify-content: flex-start;
     margin: 0;
     min-height: 100vh;
-    padding: 8rem 0;
+    padding: 9rem 0;
     width: 100%;
 `;
