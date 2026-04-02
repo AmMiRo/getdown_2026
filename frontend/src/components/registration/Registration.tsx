@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
-import { registrationURL } from 'global/constants';
+// import { registrationURL } from 'global/constants';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import {
@@ -14,7 +14,7 @@ import {
 function Registration() {
     return (
         <PageWrapper>
-            <CTALink
+            {/* <CTALink
                 as="a"
                 href={registrationURL}
                 target="_blank"
@@ -22,6 +22,13 @@ function Registration() {
                 color={Colors.pink}
             >
                 {REGISTER_NOW_TEXT}
+            </CTALink> */}
+
+            <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
+                {'FLASH SALE STARTS'}
+            </CTALink>
+            <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
+                {'APRIL 3!'}
             </CTALink>
 
             <CTANoteWrapper>
@@ -85,7 +92,9 @@ function PassItem(props: Pass) {
                         })}
                     </>
                 </PassTypeContent>
-                <PassTopContentText color={Colors.orange}>{price}</PassTopContentText>
+                <PassTopContentText style={{ marginLeft: '2rem' }} color={Colors.orange}>
+                    {price}
+                </PassTopContentText>
             </PassTopContentWrapper>
 
             <PassDescription>{description}</PassDescription>
@@ -184,7 +193,7 @@ const PassDescription = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const REGISTER_NOW_TEXT = 'REGISTER NOW';
+// const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 const NOTE_TEXT_1 = 'Note:';
 

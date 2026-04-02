@@ -41,8 +41,9 @@ const ProfileGroupWrapper = styled.div`
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-    margin-top: 1rem;
+    margin-top: 3rem;
     max-width: 46rem;
+    padding: 0 1rem;
     width: 100%;
 `;
 
@@ -51,8 +52,8 @@ const ProfileWrapper = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin-top: 1.6rem;
-    width: 12rem;
+    margin: 2rem 0rem;
+    width: 14rem;
 `;
 
 const ProfileImg = styled.img`
