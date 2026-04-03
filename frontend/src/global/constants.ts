@@ -1,3 +1,18 @@
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-export const registrationURL = 'https://www.tickettailor.com/events/thetriplestep/2102975';
+export const TICKET_TAILOR_REGISTRATION_URL = 'https://www.tickettailor.com/events/thetriplestep/2102975';
+
+export const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61586599690010';
+
+export const INSTAGRAM_URL = 'https://www.instagram.com/thegetdown.blues';
+
+export const AVALON_BALLROOM_URL = 'https://boulderdance.org/';
+
+export const AVALON_BALLROOM_MAP_URL = 'https://maps.app.goo.gl/1ffuFj8Q3Fo3vSUD9';
+
+export const HOTEL_BLOCK_BOOKING_URL =
+    'https://www.hyatt.com/hyatt-place/en-US/denzb-hyatt-place-boulder-pearl-street?corp_id=G-AVBR';
+
+export const HOTEL_BLOCK_RATE_CODE = 'G-AVBR';
+
+export const HOTEL_MAP_URL = 'https://maps.app.goo.gl/N6ahDPPvdP9cLFpN9';

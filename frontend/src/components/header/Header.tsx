@@ -3,12 +3,12 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { NAV_LINKS, type DropdownLink } from './header-utils';
-// import { Button } from 'components/Button';
+import { Button } from 'components/Button';
 import logo from 'assets/images/record_logo.png';
 import Fonts from 'global/fonts';
 import Colors from 'global/colors';
 import Breakpoints from 'global/breakpoints';
-// import { registrationURL } from 'global/constants';
+import { TICKET_TAILOR_REGISTRATION_URL } from 'global/constants';
 
 function Header() {
     const [visible, setVisible] = useState(true);
@@ -195,9 +195,9 @@ function Header() {
                     </MobileMenu>
                 )}
             </HeaderWrapper>
-            {/* <FloatingActionButton
+            <FloatingActionButton
                 as={'a'}
-                href={registrationURL}
+                href={TICKET_TAILOR_REGISTRATION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 $visible={!visible}
@@ -208,7 +208,7 @@ function Header() {
                 width={175}
             >
                 {REGISTER_NOW_TEXT}
-            </FloatingActionButton> */}
+            </FloatingActionButton>
         </>
     );
 }
@@ -553,24 +553,24 @@ const ChevronIcon = styled(ChevronDown)<{ $isOpen: boolean }>`
     flex-shrink: 0;
 `;
 
-// const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
-//     border: none;
-//     position: fixed;
-//     bottom: 2rem;
-//     right: 2rem;
-//     z-index: 999;
-//     opacity: ${({ $visible }) => ($visible ? 1 : 0)};
-//     pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
-//     transition: opacity 0.35s ease;
+const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
+    border: none;
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 999;
+    opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+    pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
+    transition: opacity 0.35s ease;
 
-//     @media (min-width: ${Breakpoints.wide}) {
-//         bottom: 5rem;
-//         right: 5rem;
-//     }
-// `;
+    @media (min-width: ${Breakpoints.wide}) {
+        bottom: 5rem;
+        right: 5rem;
+    }
+`;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-// const REGISTER_NOW_TEXT = 'REGISTER NOW';
+const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 export default Header;
