@@ -33,7 +33,7 @@ const ContentText = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const CODE_OF_CONDUCT = {
+const CODE_OF_CONDUCT: Policy = {
     title: 'CODE OF CONDUCT',
     body: (
         <Content>
@@ -95,7 +95,7 @@ const CODE_OF_CONDUCT = {
     ),
 };
 
-const GENERAL_RELEASES = {
+const GENERAL_RELEASES: Policy = {
     title: 'GENERAL RELEASES',
     body: (
         <Content>
@@ -161,11 +161,11 @@ const GENERAL_RELEASES = {
     ),
 };
 
-const ILLNESS_AND_SAFETY = {
+const ILLNESS_AND_SAFETY: Policy = {
     title: 'ILLNESS SAFETY POLICY',
     body: (
         <Content>
-            <ContentText style={{ fontStyle: 'bold' }}>
+            <ContentText style={{ fontWeight: '800' }}>
                 All social dance events carry an inherent amount of risk for the transmission of
                 respiratory and other illnesses, including COVID-19. The Triplestep's events no
                 longer require masking or testing prior to attendance on the premise that current
@@ -201,8 +201,34 @@ const ILLNESS_AND_SAFETY = {
     ),
 };
 
+const REFUNDS: Policy = {
+    title: 'REFUND POLICY',
+    body: (
+        <Content>
+            <ContentText>
+                All sales are final. The Get Down does not issue refunds for any reason, including
+                cancellations due to illness, scheduling conflicts, travel disruptions, or personal
+                circumstances.
+            </ContentText>
+            <ContentText>
+                We understand that plans can change. In the event you are unable to attend, pass
+                transfers to another individual may be considered on a case-by-case basis. Please
+                contact us directly if you find yourself in this situation.
+            </ContentText>
+            <ContentText>
+                If there is any chance you may not be able to attend, we strongly encourage you to
+                purchase event protection at the time of registration. Ticket Tailor, our ticketing
+                platform, offers coverage through XCover, a simple way to protect your investment
+                against unexpected circumstances that prevent you from attending. This option is
+                available during checkout.
+            </ContentText>
+        </Content>
+    ),
+};
+
 export const POLICIES_AND_RELEASES: Policy[] = [
     GENERAL_RELEASES,
     CODE_OF_CONDUCT,
     ILLNESS_AND_SAFETY,
+    REFUNDS,
 ];
