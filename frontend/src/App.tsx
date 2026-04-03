@@ -14,7 +14,7 @@ import Organization from 'components/organization';
 import Crew from 'components/crew';
 import Policies from 'components/policies';
 import FAQ from 'components/faq';
-import Contact from 'components/contact';
+import Connect from 'components/connect';
 import './App.css';
 
 function App() {
@@ -36,7 +36,7 @@ function App() {
                 <Route path="/about/crew" element={<Crew />} />
                 <Route path="/about/policies" element={<Policies />} />
                 <Route path="/about/faq" element={<FAQ />} />
-                <Route path="/about/contact" element={<Contact />} />
+                <Route path="/about/connect" element={<Connect />} />
             </Routes>
         </div>
     );

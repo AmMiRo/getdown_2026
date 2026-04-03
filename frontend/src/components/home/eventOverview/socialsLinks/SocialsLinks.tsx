@@ -1,6 +1,14 @@
 import styled from 'styled-components';
-import { type SocialIcon, SOCIAL_ICONS } from './socials-utils';
-import SocialsLink from './SocialsLink';
+import { type SocialIcon, SOCIAL_ICONS } from 'global/socials';
+// ─── Types ───────────────────────────────────────────────────────────────────
+
+interface SocialsLinkProps {
+    logo: string;
+    url: string;
+    altText: string;
+}
+
+// ─── Components ──────────────────────────────────────────────────────────────
 
 function SocialsLinks() {
     return (
@@ -17,6 +25,16 @@ function SocialsLinks() {
     );
 }
 
+function SocialsLink(props: SocialsLinkProps) {
+    const { logo, url, altText } = props;
+
+    return (
+        <a href={url} target="_blank" rel="noopener noreferrer">
+            <LogoImg src={logo} alt={altText} />
+        </a>
+    );
+}
+
 // ─── Styled Components ───────────────────────────────────────────────────────
 
 const SocialsLinksWrapper = styled.div`
@@ -24,6 +42,11 @@ const SocialsLinksWrapper = styled.div`
     justify-content: space-between;
     width: 9.5rem;
     transform: translateY(50%);
+`;
+
+const LogoImg = styled.img`
+    height: 4rem;
+    margin: 0;
 `;
 
 export default SocialsLinks;

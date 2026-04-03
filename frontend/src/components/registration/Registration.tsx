@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
-// import { registrationURL } from 'global/constants';
+import { TICKET_TAILOR_REGISTRATION_URL } from 'global/constants';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import {
@@ -11,24 +11,19 @@ import {
     PASS_WORKSHOPS_A_LA_CARTE,
 } from './registration-utils';
 
+// ─── Components ──────────────────────────────────────────────────────────────
+
 function Registration() {
     return (
         <PageWrapper>
-            {/* <CTALink
+            <CTALink
                 as="a"
-                href={registrationURL}
+                href={TICKET_TAILOR_REGISTRATION_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 color={Colors.pink}
             >
                 {REGISTER_NOW_TEXT}
-            </CTALink> */}
-
-            <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
-                {'FLASH SALE'}
-            </CTALink>
-            <CTALink style={{ width: '90%', textAlign: 'center' }} color={Colors.pink}>
-                {'APRIL 3 - 5!'}
             </CTALink>
 
             <CTANoteWrapper>
@@ -193,7 +188,7 @@ const PassDescription = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-// const REGISTER_NOW_TEXT = 'REGISTER NOW';
+const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 const NOTE_TEXT_1 = 'Note:';
 
