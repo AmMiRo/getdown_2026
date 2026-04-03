@@ -1,13 +1,27 @@
+import { useState } from 'react';
 import styled from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { type Pass, type PassList, ALL_PASSES_LISTS } from './registration-utils';
+import {
+    type Pass,
+    type PassList,
+    type SpecialtyPassInfo,
+    SPECIALTY_PASSES,
+    ALL_PASSES_LISTS,
+} from './registration-utils';
 import RegistrationCTA from 'components/RegisterCTA';
+import AccordionItem from 'components/AccordionItem';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
 function Registration() {
+    const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+    const handleToggle = (index: number) => {
+        setOpenIndex((prev) => (prev === index ? null : index));
+    };
+
     return (
         <PageWrapper>
             <RegistrationCTA />
@@ -22,6 +36,18 @@ function Registration() {
             </CTANoteWrapper>
 
             <Heading color={Colors.pink}>{HEADING_TEXT}</Heading>
+
+            <AccordionsWrapper>
+                {SPECIALTY_PASSES.map((specialtyPassInfo: SpecialtyPassInfo, index) => (
+                    <AccordionItem
+                        key={index}
+                        title={specialtyPassInfo.title}
+                        isOpen={openIndex === index}
+                        onToggle={() => handleToggle(index)}
+                        body={specialtyPassInfo.body}
+                    />
+                ))}
+            </AccordionsWrapper>
 
             <>
                 {ALL_PASSES_LISTS.map((passList: PassList, index) => (
@@ -101,6 +127,16 @@ const CTANote = styled.h2`
 
 const Heading = styled(PageHeading)`
     margin-top: 4.5rem;
+`;
+
+const AccordionsWrapper = styled.div`
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 2rem;
+    max-width: 60rem;
+    width: 90%;
 `;
 
 const PassListWrapper = styled.div`
