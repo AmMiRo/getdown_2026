@@ -1,6 +1,7 @@
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-export const TICKET_TAILOR_REGISTRATION_URL = 'https://www.tickettailor.com/events/thetriplestep/2102975';
+export const TICKET_TAILOR_REGISTRATION_URL =
+    'https://www.tickettailor.com/events/thetriplestep/2102975';
 
 export const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61586599690010';
 
