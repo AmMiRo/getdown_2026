@@ -23,9 +23,14 @@ export const NAV_LINKS: NavLink[] = [
             { label: 'Music', path: '/talent/music' },
         ],
     },
-    { label: 'Parties', path: '/parties' },
-    { label: 'Workshops', path: '/workshops' },
-    { label: 'Comps', path: '/comps' },
+    {
+        label: 'Dancing',
+        dropdown: [
+            { label: 'Parties', path: '/dancing/parties' },
+            { label: 'Workshops', path: '/dancing/workshops' },
+            { label: 'Comps', path: '/dancing/comps' },
+        ],
+    },
     { label: 'Schedule', path: '/schedule' },
     { label: 'Venues', path: '/venues' },
     { label: 'Sponsors', path: '/sponsors' },
