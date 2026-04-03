@@ -74,13 +74,13 @@ export const PASS_WORKSHOPS_A_LA_CARTE: PassList = {
             type: ['Saturday Day', '~ Git Gud Workshops ~'],
             price: '$100',
             description:
-                '4 levels of classes to choose from over 6 hours of workshops, with rockstar instructors right here from Colorado as well as across the country.',
+                '3 levels of classes to choose from over 6 hours of workshops, with rockstar instructors from right here in Colorado as well as across the country.',
         },
         {
             type: ['Sunday Day', '~ Git Gud Workshops ~'],
             price: '$80',
             description:
-                '4 levels of classes to choose from during 5 hours of workshops, with rockstar instructors right here from Colorado as well as across the country.',
+                '3 levels of classes to choose from during 5 hours of workshops, with rockstar instructors from right here in Colorado as well as across the country.',
         },
     ],
 };
