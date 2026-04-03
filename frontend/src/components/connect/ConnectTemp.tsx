@@ -5,7 +5,7 @@ import Fonts from 'global/fonts';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
-function ContactTemp() {
+function ConnectTemp() {
     return (
         <PageWrapper>
             <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
@@ -28,10 +28,10 @@ const TempMessage = styled(NeonText)`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const HEADING_TEXT = 'CONTACT US';
+const HEADING_TEXT = 'CONNECT';
 
 const TEMP_MESSAGE_TEXT = 'Hit us up at:';
 
 const EMAIL = 'thetriplestep@gmail.com';
 
-export default ContactTemp;
+export default ConnectTemp;
