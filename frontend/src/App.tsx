@@ -26,9 +26,9 @@ function App() {
                 <Route path="/register" element={<Registration />} />
                 <Route path="/talent/instructors" element={<Instructors />} />
                 <Route path="/talent/music" element={<Music />} />
-                <Route path="/parties" element={<Parties />} />
-                <Route path="/workshops" element={<Workshops />} />
-                <Route path="/comps" element={<Competitions />} />
+                <Route path="/dancing/parties" element={<Parties />} />
+                <Route path="/dancing/workshops" element={<Workshops />} />
+                <Route path="/dancing/comps" element={<Competitions />} />
                 <Route path="/schedule" element={<Schedule />} />
                 <Route path="/venues" element={<Venues />} />
                 <Route path="/sponsors" element={<Sponsors />} />

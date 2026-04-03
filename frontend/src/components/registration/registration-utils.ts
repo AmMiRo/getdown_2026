@@ -13,7 +13,7 @@ export interface PassList {
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-export const PASS_BUNDLES: PassList = {
+const PASS_BUNDLES: PassList = {
     title: 'FULL PASSES + BUNDLES',
     passes: [
         {
@@ -43,7 +43,7 @@ export const PASS_BUNDLES: PassList = {
     ],
 };
 
-export const PASS_PARTIES_A_LA_CARTE: PassList = {
+const PASS_PARTIES_A_LA_CARTE: PassList = {
     title: 'A LA CARTE - PARTIES',
     passes: [
         {
@@ -67,7 +67,7 @@ export const PASS_PARTIES_A_LA_CARTE: PassList = {
     ],
 };
 
-export const PASS_WORKSHOPS_A_LA_CARTE: PassList = {
+const PASS_WORKSHOPS_A_LA_CARTE: PassList = {
     title: 'A LA CARTE - WORKSHOPS',
     passes: [
         {
@@ -84,3 +84,9 @@ export const PASS_WORKSHOPS_A_LA_CARTE: PassList = {
         },
     ],
 };
+
+export const ALL_PASSES_LISTS: PassList[] = [
+    PASS_BUNDLES,
+    PASS_PARTIES_A_LA_CARTE,
+    PASS_WORKSHOPS_A_LA_CARTE,
+];
