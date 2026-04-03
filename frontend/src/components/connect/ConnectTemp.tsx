@@ -23,7 +23,7 @@ function ConnectTemp() {
                 ))}
             </SocialLinksWrapper>
 
-            <PlainText style={{marginTop: '5rem'}}>Or</PlainText>
+            <PlainText style={{ marginTop: '5rem' }}>Or</PlainText>
 
             <ContextText color={Colors.orange}>{MESSAGE_US_TEXT}</ContextText>
             <PlainText>{EMAIL}</PlainText>
