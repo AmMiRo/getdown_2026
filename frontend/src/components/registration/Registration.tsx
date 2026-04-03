@@ -1,30 +1,16 @@
 import styled from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
-import { TICKET_TAILOR_REGISTRATION_URL } from 'global/constants';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import {
-    type Pass,
-    type PassList,
-    PASS_BUNDLES,
-    PASS_PARTIES_A_LA_CARTE,
-    PASS_WORKSHOPS_A_LA_CARTE,
-} from './registration-utils';
+import { type Pass, type PassList, ALL_PASSES_LISTS } from './registration-utils';
+import RegistrationCTA from 'components/RegisterCTA';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
 function Registration() {
     return (
         <PageWrapper>
-            <CTALink
-                as="a"
-                href={TICKET_TAILOR_REGISTRATION_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                color={Colors.pink}
-            >
-                {REGISTER_NOW_TEXT}
-            </CTALink>
+            <RegistrationCTA />
 
             <CTANoteWrapper>
                 <CTANote>
@@ -37,17 +23,11 @@ function Registration() {
 
             <Heading color={Colors.pink}>{HEADING_TEXT}</Heading>
 
-            <PassListSection title={PASS_BUNDLES.title} passes={PASS_BUNDLES.passes} />
-
-            <PassListSection
-                title={PASS_PARTIES_A_LA_CARTE.title}
-                passes={PASS_PARTIES_A_LA_CARTE.passes}
-            />
-
-            <PassListSection
-                title={PASS_WORKSHOPS_A_LA_CARTE.title}
-                passes={PASS_WORKSHOPS_A_LA_CARTE.passes}
-            />
+            <>
+                {ALL_PASSES_LISTS.map((passList: PassList, index) => (
+                    <PassListSection key={index} title={passList.title} passes={passList.passes} />
+                ))}
+            </>
         </PageWrapper>
     );
 }
@@ -98,13 +78,6 @@ function PassItem(props: Pass) {
 }
 
 // ─── Styled Components ───────────────────────────────────────────────────────
-
-const CTALink = styled(NeonText)`
-    font-family: ${Fonts.chivo};
-    font-size: 4rem;
-    font-weight: 200;
-    text-decoration: underline;
-`;
 
 const CTANoteWrapper = styled.div`
     align-items: center;
@@ -188,12 +161,11 @@ const PassDescription = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const REGISTER_NOW_TEXT = 'REGISTER NOW';
-
 const NOTE_TEXT_1 = 'Note:';
 
 const NOTE_TEXT_2 =
     ' each attendee should process their transaction individually. EG: you cannot purchase 2 Full Weekend passes for you and your bestie in the same transaction.';
 
 const HEADING_TEXT = 'PASSES + PRICING';
+
 export default Registration;

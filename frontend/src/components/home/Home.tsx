@@ -1,6 +1,6 @@
 import styled from 'styled-components';
-import EventOverview from './eventOverview';
-import CalendarLinks from './calendarLinks';
+import EventOverview from './EventOverview';
+import CalendarLinks from './CalendarLinks';
 import RemindersForm from './remindersForm';
 import Colors from 'global/colors';
 
