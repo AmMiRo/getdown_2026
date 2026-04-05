@@ -16,6 +16,7 @@ export interface DropdownLink {
 export const NAV_LINKS: NavLink[] = [
     { label: 'Home', path: '/' },
     { label: 'Register', path: '/register' },
+    { label: 'MHB Farewell', path: '/milehighbluesfarewell' },
     {
         label: 'Talent',
         dropdown: [

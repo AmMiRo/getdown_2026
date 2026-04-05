@@ -5,7 +5,7 @@ import Fonts from 'global/fonts';
 // ─── Styled Components ───────────────────────────────────────────────────────
 
 export const NeonText = styled.h2<{ color: string }>`
-    color: #ffffff;
+    color: ${Colors.white};
     letter-spacing: 0.1em;
     text-shadow:
         0 0 5px ${(props) => props.color},

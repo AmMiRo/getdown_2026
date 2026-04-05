@@ -19,3 +19,5 @@ export const HOTEL_BLOCK_BOOKING_URL =
 export const HOTEL_BLOCK_RATE_CODE = 'G-AVBR';
 
 export const HOTEL_MAP_URL = 'https://maps.app.goo.gl/N6ahDPPvdP9cLFpN9';
+
+export const MHB_FB_EVENT_URL = 'https://www.facebook.com/events/790700500387894';
