@@ -15,7 +15,7 @@ export const PARTIES: PartyData[] = [
         theme: 'Mile High Blues Farewell',
         time: '8:30pm - 2am (ish)',
         description:
-            'Mile High has been a hugely impactful event in the Colorado Blues dancing community for over 15 years. Help us celebrate the close to one chapter as we launch into the inaugural weekend of The Get Down.',
+            'Mile High Blues has been a hugely impactful event in the Colorado Blues dancing community for over 15 years. Help us celebrate the close to one chapter as we launch into the inaugural weekend of The Get Down.',
     },
     {
         day: 'SATURDAY',

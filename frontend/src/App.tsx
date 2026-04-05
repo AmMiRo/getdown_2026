@@ -15,6 +15,7 @@ import Crew from 'components/crew';
 import Policies from 'components/policies';
 import FAQ from 'components/faq';
 import Connect from 'components/connect';
+import MHBLanding from 'components/MHBLanding';
 import './App.css';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/register" element={<Registration />} />
+                <Route path="/milehighbluesfarewell" element={<MHBLanding />} />
                 <Route path="/talent/instructors" element={<Instructors />} />
                 <Route path="/talent/music" element={<Music />} />
                 <Route path="/dancing/parties" element={<Parties />} />

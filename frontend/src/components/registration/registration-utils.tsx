@@ -85,8 +85,9 @@ const VOLUNTEERING: SpecialtyPassInfo = {
             <ContentText>
                 The Get Down is made possible by the passion and energy of our community, and we
                 would love to have you be a part of making it happen. Volunteer opportunities will
-                be available for this event, and we are working on putting together the details.
-                Stay tuned for more information on how you can get involved!
+                be available for this event, and all volunteer positions will be compensated. We are
+                working on putting together the details, so stay tuned for more information on how
+                you can get involved!
             </ContentText>
         </Content>
     ),
