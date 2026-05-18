@@ -170,7 +170,7 @@ const FINANCIAL_AID: SpecialtyPassInfo = {
                 color={Colors.pink}
                 style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
             >
-                APPLY
+                APPLY HERE
             </ContentHeading>
             <ContentText style={{ textAlign: 'center' }}>
                 If attending The Get Down feels just out of reach financially, we encourage you to

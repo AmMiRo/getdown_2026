@@ -23,7 +23,7 @@ function Competition(props: Comp) {
     return (
         <CompWrapper>
             <CompName color={Colors.orange}>{name}</CompName>
-            <CompDescription>{description}</CompDescription>
+            {description}
         </CompWrapper>
     );
 }
@@ -43,16 +43,6 @@ const CompWrapper = styled.div`
 const CompName = styled(NeonText)`
     font-family: ${Fonts.yellowtail};
     font-size: 6rem;
-    // font-style: italic;
-    // font-weight: 800;
-`;
-
-const CompDescription = styled.p`
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 2rem;
-    line-height: 2.25rem;
-    text-align: center;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
