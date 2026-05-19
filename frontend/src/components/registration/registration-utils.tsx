@@ -11,6 +11,7 @@ export interface Pass {
     type: string[];
     price: string;
     description: string;
+    isDiscontinued: boolean;
 }
 
 export interface PassList {
@@ -170,7 +171,7 @@ const FINANCIAL_AID: SpecialtyPassInfo = {
                 color={Colors.pink}
                 style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
             >
-                APPLY
+                APPLY HERE
             </ContentHeading>
             <ContentText style={{ textAlign: 'center' }}>
                 If attending The Get Down feels just out of reach financially, we encourage you to
@@ -190,24 +191,28 @@ const PASS_BUNDLES: PassList = {
             price: '$205',
             description:
                 "Get the whole weekend, workshops, parties, and all in one pass. (Shimmy Shakin' Blues pre-party and Mojo Monday afterparty not included)",
+            isDiscontinued: true,
         },
         {
             type: ['The Whole Shabang', '~ EARLY BIRD ~', 'Available through July 6'],
             price: '$265',
             description:
                 "Get the whole weekend, workshops, parties, and all in one pass. (Shimmy Shakin' Blues pre-party and Mojo Monday afterparty not included)",
+            isDiscontinued: false,
         },
         {
             type: ['The Whole Shabang', '~ Standard Price ~'],
             price: '$295',
             description:
                 "Get the whole weekend, workshops, parties, and all in one pass. (Shimmy Shakin' Blues pre-party and Mojo Monday afterparty not included)",
+            isDiscontinued: false,
         },
         {
             type: ['Party Animal', '(parties only)'],
             price: '$125',
             description:
                 'For the latest nighters and laziest brunchers - this pass gets you in to the Friday, Saturday, and Sunday night parties. See details for individual parties below.',
+            isDiscontinued: false,
         },
     ],
 };
@@ -220,18 +225,22 @@ const PASS_PARTIES_A_LA_CARTE: PassList = {
             price: '$45',
             description:
                 'Mile High has been a hugely impactful event in the Colorado Blues dancing community for over 15 years. Help us celebrate the close to one chapter as we launch into the inaugural weekend of The Get Down.',
+
+            isDiscontinued: false,
         },
         {
             type: ['Saturday Evening Party', '~ The Shindig ~'],
             price: '$60',
             description:
                 'Show up with your funky formal fits, your grooviest moves, and join us for the biggest blowout of the weekend.',
+            isDiscontinued: false,
         },
         {
             type: ['Sunday Evening Party', '~ Club Juke ~'],
             price: '$40',
             description:
                 "Sunday night we'll be winding down the weekend in our best juke joint vibe. Take an outfit hint from Sinners(the movie) and we'll see you at the juke.",
+            isDiscontinued: false,
         },
     ],
 };
@@ -244,12 +253,14 @@ const PASS_WORKSHOPS_A_LA_CARTE: PassList = {
             price: '$100',
             description:
                 '3 levels of classes to choose from over 6 hours of workshops, with rockstar instructors from right here in Colorado as well as across the country.',
+            isDiscontinued: false,
         },
         {
             type: ['Sunday Day', '~ Git Gud Workshops ~'],
             price: '$80',
             description:
                 '3 levels of classes to choose from during 5 hours of workshops, with rockstar instructors from right here in Colorado as well as across the country.',
+            isDiscontinued: false,
         },
     ],
 };

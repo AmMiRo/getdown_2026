@@ -5,6 +5,14 @@ import { NeonText, PageWrapper, PageHeading, PageSubHeading } from 'global/Style
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
+// ─── Types ───────────────────────────────────────────────────────────────────
+
+interface ScheduleDayProps {
+    day: DayOverview;
+}
+
+// ─── Components ──────────────────────────────────────────────────────────────
+
 function Schedule() {
     return (
         <PageWrapper>
@@ -20,11 +28,7 @@ function Schedule() {
     );
 }
 
-interface Props {
-    day: DayOverview;
-}
-
-function ScheduleDay(props: Props) {
+function ScheduleDay(props: ScheduleDayProps) {
     const { day } = props;
 
     return (
@@ -84,7 +88,6 @@ const DayWrapper = styled.div`
 const DayTitle = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 2.6rem;
-    text-decoration: underline;
 `;
 
 const DayContent = styled.p`
