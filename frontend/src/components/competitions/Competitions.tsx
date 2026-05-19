@@ -1,5 +1,6 @@
 import styled from 'styled-components';
-import { PageHeading, PageSubHeading, PageWrapper, NeonText } from 'global/Styles';
+import { PageHeading, PageWrapper, NeonText } from 'global/Styles';
+import RegistrationCTA from 'components/RegisterCTA';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import { type Comp, COMPS } from './competitions-utils';
@@ -7,8 +8,11 @@ import { type Comp, COMPS } from './competitions-utils';
 function Competitions() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
-            <PageSubHeading>{SUBHEADING_TEXT}</PageSubHeading>
+            <PageHeading color={Colors.pink} style={{ marginBottom: '6rem' }}>
+                {HEADING_TEXT}
+            </PageHeading>
+
+            <RegistrationCTA />
 
             {COMPS.map((comp: Comp, index) => (
                 <Competition key={index} name={comp.name} description={comp.description} />
@@ -23,7 +27,7 @@ function Competition(props: Comp) {
     return (
         <CompWrapper>
             <CompName color={Colors.orange}>{name}</CompName>
-            <CompDescription>{description}</CompDescription>
+            {description}
         </CompWrapper>
     );
 }
@@ -43,22 +47,10 @@ const CompWrapper = styled.div`
 const CompName = styled(NeonText)`
     font-family: ${Fonts.yellowtail};
     font-size: 6rem;
-    // font-style: italic;
-    // font-weight: 800;
-`;
-
-const CompDescription = styled.p`
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 2rem;
-    line-height: 2.25rem;
-    text-align: center;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
 const HEADING_TEXT = 'COMPETITIONS';
-
-const SUBHEADING_TEXT = '(SO FAR...)';
 
 export default Competitions;

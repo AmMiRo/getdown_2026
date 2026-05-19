@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import styled from 'styled-components';
+import styled, { css } from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
@@ -70,6 +70,7 @@ function PassListSection(props: PassList) {
                     type={pass.type}
                     price={pass.price}
                     description={pass.description}
+                    isDiscontinued={pass.isDiscontinued}
                 />
             ))}
         </PassListWrapper>
@@ -77,7 +78,7 @@ function PassListSection(props: PassList) {
 }
 
 function PassItem(props: Pass) {
-    const { type, price, description } = props;
+    const { type, price, description, isDiscontinued } = props;
 
     return (
         <PassWrapper>
@@ -86,19 +87,27 @@ function PassItem(props: Pass) {
                     <>
                         {type.map((typeText, index) => {
                             return (
-                                <PassTopContentText key={index} color={Colors.orange}>
+                                <PassTopContentText
+                                    key={index}
+                                    color={Colors.orange}
+                                    $isDiscontinued={isDiscontinued}
+                                >
                                     {typeText}
                                 </PassTopContentText>
                             );
                         })}
                     </>
                 </PassTypeContent>
-                <PassTopContentText style={{ marginLeft: '2rem' }} color={Colors.orange}>
+                <PassTopContentText
+                    style={{ marginLeft: '2rem' }}
+                    color={Colors.orange}
+                    $isDiscontinued={isDiscontinued}
+                >
                     {price}
                 </PassTopContentText>
             </PassTopContentWrapper>
 
-            <PassDescription>{description}</PassDescription>
+            <PassDescription $isDiscontinued={isDiscontinued}>{description}</PassDescription>
         </PassWrapper>
     );
 }
@@ -177,13 +186,19 @@ const PassTypeContent = styled.div`
     flex-direction: column;
 `;
 
-const PassTopContentText = styled(NeonText)`
+const PassTopContentText = styled(NeonText)<{ $isDiscontinued: boolean }>`
     font-family: ${Fonts.chivo};
     font-size: 1.8rem;
     line-height: 2rem;
+
+    ${({ $isDiscontinued }) =>
+        $isDiscontinued &&
+        css`
+            text-decoration: line-through;
+        `}
 `;
 
-const PassDescription = styled.p`
+const PassDescription = styled.p<{ $isDiscontinued: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 1.6rem;
@@ -193,6 +208,12 @@ const PassDescription = styled.p`
     text-align: center;
     text-wrap: wrap;
     width: 90%;
+
+    ${({ $isDiscontinued }) =>
+        $isDiscontinued &&
+        css`
+            text-decoration: line-through;
+        `}
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────

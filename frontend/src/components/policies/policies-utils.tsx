@@ -147,6 +147,25 @@ const GENERAL_RELEASES: Policy = {
                 understand no financial compensation will be for use of these photos/videos.
             </ContentText>
 
+            <ContentHeading color={Colors.pink}>SCENT</ContentHeading>
+
+            <ContentText>
+                I recognize that events run by The Triplestep are scent-free events, implemented out
+                of genuine care for attendees who experience extreme chemical allergies and
+                sensitivities. I understand that this policy exists to ensure these events remain
+                healthy, safe, and accessible for our entire community.
+            </ContentText>
+
+            <ContentText>
+                As part of this commitment, I agree to arrive free of perfume, cologne, scented
+                lotions, scented body spray, hairspray, and similar scented products. I also
+                acknowledge that outside sanitizers are not permitted at the event, as many common
+                sanitizer formulas contain ingredients that can be debilitating for sensitive
+                attendees. (Scent-free sanitizer will be provided on-site for those who wish to use
+                it.) I understand that everyday products such as deodorant, shampoo, and laundry
+                detergent do not need to be changed.
+            </ContentText>
+
             <ContentHeading color={Colors.pink}>OTHER POLICIES</ContentHeading>
 
             <ContentText>

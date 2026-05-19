@@ -9,6 +9,8 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/thegetdown.blues';
 
 export const FINANCIAL_AID_FORM_URL = 'https://forms.gle/dqrzU54xabh9PP1z9';
 
+export const DJ_APPLICATION_FORM_URL = 'https://forms.gle/zxWDTKvjGv6BYVDi8';
+
 export const AVALON_BALLROOM_URL = 'https://boulderdance.org/';
 
 export const AVALON_BALLROOM_MAP_URL = 'https://maps.app.goo.gl/1ffuFj8Q3Fo3vSUD9';
