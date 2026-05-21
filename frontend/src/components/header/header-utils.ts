@@ -17,6 +17,7 @@ export const NAV_LINKS: NavLink[] = [
     { label: 'Home', path: '/' },
     { label: 'Register', path: '/register' },
     { label: 'MHB Farewell', path: '/milehighbluesfarewell' },
+    { label: 'Merch', path: '/merch' },
     {
         label: 'Talent',
         dropdown: [

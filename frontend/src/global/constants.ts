@@ -3,6 +3,8 @@
 export const TICKET_TAILOR_REGISTRATION_URL =
     'https://www.tickettailor.com/events/thetriplestep/2102975';
 
+export const MERCH_STORE_URL = 'https://www.tickettailor.com/events/thetriplestep/store';
+
 export const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61586599690010';
 
 export const INSTAGRAM_URL = 'https://www.instagram.com/thegetdown.blues';

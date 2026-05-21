@@ -4,6 +4,14 @@ import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
+// ─── Types ───────────────────────────────────────────────────────────────────
+
+interface ProfileProps {
+    profile: InstructorProfile;
+}
+
+// ─── Components ──────────────────────────────────────────────────────────────
+
 function Instructors() {
     return (
         <PageWrapper>
@@ -17,10 +25,6 @@ function Instructors() {
             </ProfileGroupWrapper>
         </PageWrapper>
     );
-}
-
-interface ProfileProps {
-    profile: InstructorProfile;
 }
 
 function Profile(props: ProfileProps) {
