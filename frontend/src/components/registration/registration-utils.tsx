@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import styled from 'styled-components';
 import { NeonText } from 'global/Styles';
-import { FINANCIAL_AID_FORM_URL } from 'global/constants';
+import { FINANCIAL_AID_FORM_URL, VOLUNTEER_APPLICATION_FORM_URL } from 'global/constants';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
@@ -83,6 +83,20 @@ const VOLUNTEERING: SpecialtyPassInfo = {
     title: 'Volunteers',
     body: (
         <Content>
+            <ContentHeading
+                as="a"
+                href={VOLUNTEER_APPLICATION_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                color={Colors.pink}
+                style={{
+                    alignItems: 'center',
+                    display: 'flex',
+                    justifyContent: 'center',
+                }}
+            >
+                APPLY HERE
+            </ContentHeading>
             <ContentText>
                 The Get Down is made possible by the passion and energy of our community, and we
                 would love to have you be a part of making it happen. Volunteer opportunities will
@@ -98,13 +112,29 @@ const FINANCIAL_AID: SpecialtyPassInfo = {
     title: 'Financial Aid',
     body: (
         <Content>
+            <ContentHeading
+                as="a"
+                href={FINANCIAL_AID_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                color={Colors.pink}
+                style={{
+                    alignItems: 'center',
+                    display: 'flex',
+                    justifyContent: 'center',
+                    marginBottom: '2rem',
+                }}
+            >
+                APPLY HERE
+            </ContentHeading>
+
             <ContentHeading color={Colors.pink}>Financial Aid & Accessibility</ContentHeading>
             <ContentText>
                 We believe The Get Down is strongest when more people can be in the room. We're
                 committed to reducing financial barriers while also ensuring we can sustainably
                 produce the event.
             </ContentText>
-            <ContentText>Application Deadline: June 30</ContentText>
+            <ContentText>Application Deadline: June 23rd</ContentText>
 
             <ContentHeading color={Colors.pink}>How it Works</ContentHeading>
             <ContentText>

@@ -147,15 +147,6 @@ const GENERAL_RELEASES: Policy = {
                 understand no financial compensation will be for use of these photos/videos.
             </ContentText>
 
-            <ContentHeading color={Colors.pink}>SCENT</ContentHeading>
-
-            <ContentText>
-                I recognize that events run by The Triplestep are scent-free events, implemented out
-                of genuine care for attendees who experience extreme chemical allergies and
-                sensitivities. I understand that this policy exists to ensure these events remain
-                healthy, safe, and accessible for our entire community.
-            </ContentText>
-
             <ContentText>
                 As part of this commitment, I agree to arrive free of perfume, cologne, scented
                 lotions, scented body spray, hairspray, and similar scented products. I also
@@ -220,6 +211,20 @@ const ILLNESS_AND_SAFETY: Policy = {
     ),
 };
 
+const SCENT: Policy = {
+    title: 'SCENT POLICY',
+    body: (
+        <Content>
+            <ContentText>
+                I recognize that events run by The Triplestep are scent-free events, implemented out
+                of genuine care for attendees who experience extreme chemical allergies and
+                sensitivities. I understand that this policy exists to ensure these events remain
+                healthy, safe, and accessible for our entire community.
+            </ContentText>
+        </Content>
+    ),
+};
+
 const REFUNDS: Policy = {
     title: 'REFUND POLICY',
     body: (
@@ -249,5 +254,6 @@ export const POLICIES_AND_RELEASES: Policy[] = [
     GENERAL_RELEASES,
     CODE_OF_CONDUCT,
     ILLNESS_AND_SAFETY,
+    SCENT,
     REFUNDS,
 ];
