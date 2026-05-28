@@ -17,6 +17,7 @@ import FAQ from 'components/faq';
 import Connect from 'components/connect';
 import MHBLanding from 'components/MHBLanding';
 import Merch from 'components/merch';
+import Housing from 'components/housing';
 import './App.css';
 
 function App() {
@@ -35,6 +36,7 @@ function App() {
                 <Route path="/dancing/comps" element={<Competitions />} />
                 <Route path="/schedule" element={<Schedule />} />
                 <Route path="/venues" element={<Venues />} />
+                <Route path="/housing" element={<Housing />} />
                 <Route path="/sponsors" element={<Sponsors />} />
                 <Route path="/about/org" element={<Organization />} />
                 <Route path="/about/crew" element={<Crew />} />

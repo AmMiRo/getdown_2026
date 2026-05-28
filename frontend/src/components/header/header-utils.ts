@@ -35,11 +35,12 @@ export const NAV_LINKS: NavLink[] = [
     },
     { label: 'Schedule', path: '/schedule' },
     { label: 'Venues', path: '/venues' },
-    { label: 'Sponsors', path: '/sponsors' },
+    { label: 'Housing', path: '/housing' },
+    // { label: 'Sponsors', path: '/sponsors' },
     {
         label: 'About',
         dropdown: [
-            { label: 'Org', path: '/about/org' },
+            // { label: 'Org', path: '/about/org' },
             { label: 'Crew', path: '/about/crew' },
             { label: 'Policies', path: '/about/policies' },
             { label: 'FAQ', path: '/about/faq' },

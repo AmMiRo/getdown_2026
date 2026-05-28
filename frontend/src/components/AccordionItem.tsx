@@ -57,19 +57,19 @@ const AccordionItemWrapper = styled.div`
 `;
 
 const Trigger = styled.button`
-    display: flex;
     align-items: center;
-    justify-content: space-between;
-    width: 100%;
+    appearance: none;
+    display: flex;
     background: transparent;
     border: none;
-    outline: none;
+    border-radius: 0;
     cursor: pointer;
+    justify-content: space-between;
+    outline: none;
     padding: 1.5rem 0;
-    appearance: none;
+    width: 100%;
     -webkit-appearance: none;
     -moz-appearance: none;
-    border-radius: 0;
 
     &:focus {
         outline: none;

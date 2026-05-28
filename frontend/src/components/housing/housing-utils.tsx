@@ -8,7 +8,7 @@ import hotelBlockCodeExample from 'assets/images/hotelBlockCodeExample.png';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
-export interface Policy {
+export interface Lodging {
     title: string;
     body: ReactNode;
 }
@@ -49,7 +49,7 @@ const ContentImg = styled.img`
 
 const HOTEL_CODE_IMG_ALT_TEXT = 'Image of hotel booking website using the room block rate code';
 
-export const HOTEL_BLOCK_DETAILS = {
+export const HOTEL_BLOCK_DETAILS: Lodging = {
     title: 'Hotel Block Details',
     body: (
         <Content>
