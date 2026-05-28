@@ -5,6 +5,7 @@ import timOneilProfile from 'assets/images/profiles/Tim_ONeill.png';
 import jaeWilsonProfile from 'assets/images/profiles/Jae_Wilson.png';
 import gwenBoneProfile from 'assets/images/profiles/Gwen_Bone.png';
 import amosRoseProfile from 'assets/images/profiles/Amos_Rose.png';
+import constanceHarrisProfile from 'assets/images/profiles/Constance_Harris.png';
 import cyleDixonProfile from 'assets/images/profiles/Cyle_Dixon.png';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
@@ -44,6 +45,10 @@ export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
     {
         name: 'Amos Rose',
         profileImg: amosRoseProfile,
+    },
+    {
+        name: 'Constance Harris',
+        profileImg: constanceHarrisProfile,
     },
     {
         name: 'Cyle Dixon',

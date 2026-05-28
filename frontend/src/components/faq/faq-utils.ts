@@ -5,7 +5,7 @@ export const FAQS: string[][] = [
     ['Will we be dressing up?', "ALSO YES - keep your eyes open for each night's theme."],
     [
         'What about housing/lodging?',
-        'We will have a room block with a hotel near The Avalon Ballroom. Check the "VENUES" page for more details.',
+        'We will have a room block with a hotel near The Avalon Ballroom. Check the "HOUSING" page for more details.',
     ],
     ['Why are you throwing this event?', 'We love the blues, and we wanna party with you!'],
 ];

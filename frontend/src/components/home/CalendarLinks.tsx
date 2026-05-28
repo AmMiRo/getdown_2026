@@ -31,7 +31,9 @@ function CalendarLinks() {
                 <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_3}</TagLineText>
                 <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_4}</TagLineText>
             </TagLinesWrapperBottom>
+
             <RegistrationCTA />
+
             <NeonButton
                 onClick={() => handleDownload(theGetDownICS, `THE_GET_DOWN.ics`)}
                 backgroundColor={Colors.navy}
@@ -41,6 +43,7 @@ function CalendarLinks() {
             >
                 {CAL_LINK_BUTTON_TEXT}
             </NeonButton>
+
             <RecordSectionDivider />
         </CalendarLinksSection>
     );

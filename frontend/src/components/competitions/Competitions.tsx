@@ -47,6 +47,7 @@ const CompWrapper = styled.div`
 const CompName = styled(NeonText)`
     font-family: ${Fonts.yellowtail};
     font-size: 6rem;
+    text-align: center;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
