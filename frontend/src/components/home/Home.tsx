@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import EventOverview from './EventOverview';
 import CalendarLinks from './CalendarLinks';
-import RemindersForm from './remindersForm';
+import RemindersForm from './remindersForm-mailchimp';
 import Colors from 'global/colors';
 
 function Home() {
