@@ -5,8 +5,7 @@ import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import highlighterLeft from 'assets/images/highlighter_left.png';
 import highlighterRight from 'assets/images/highlighter_right.png';
-import RegistrationCTA from 'components/RegisterCTA';
-import { Button } from 'components/Button';
+import { NeonButton } from 'components/Button';
 import theGetDownICS from 'assets/documents/the_get_down.ics';
 
 function CalendarLinks() {
@@ -27,12 +26,10 @@ function CalendarLinks() {
                     {TAG_LINE_TEXT_2}
                 </TagLineText>
             </TagLinesWrapperTop>
-            <TagLinesWrapperBottom style={{ marginBottom: '5rem' }}>
+            <TagLinesWrapperBottom>
                 <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_3}</TagLineText>
                 <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_4}</TagLineText>
             </TagLinesWrapperBottom>
-
-            <RegistrationCTA />
 
             <NeonButton
                 onClick={() => handleDownload(theGetDownICS, `THE_GET_DOWN.ics`)}
@@ -83,24 +80,6 @@ const TagLineText = styled(NeonText)`
     font-style: italic;
     font-weight: 500;
     margin-top: 0.5rem;
-`;
-
-const NeonButton = styled(Button)`
-    border: 1px solid ${Colors.white};
-    box-shadow:
-        0 0 5px ${Colors.pink},
-        0 0 10px ${Colors.pink},
-        0 0 15px ${Colors.pink};
-    font-size: 2rem;
-    margin: 5.5rem 0;
-
-    &:hover {
-        box-shadow:
-            0 0 5px ${Colors.white},
-            0 0 10px ${Colors.pink},
-            0 0 15px ${Colors.pink},
-            0 0 20px ${Colors.pink};
-    }
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────

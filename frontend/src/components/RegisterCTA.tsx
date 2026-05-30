@@ -1,34 +1,32 @@
 import styled from 'styled-components';
-import { NeonText } from 'global/Styles';
+import { NeonButton } from './Button';
 import { TICKET_TAILOR_REGISTRATION_URL } from 'global/constants';
 import Colors from 'global/colors';
-import Fonts from 'global/fonts';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
 function RegistrationCTA() {
     return (
-        <CTALink
+        <CTAButton
             as="a"
             href={TICKET_TAILOR_REGISTRATION_URL}
             target="_blank"
             rel="noopener noreferrer"
-            color={Colors.pink}
+            backgroundColor={Colors.navy}
+            textColor={Colors.white}
+            height={80}
+            width={400}
         >
             {REGISTER_NOW_TEXT}
-        </CTALink>
+        </CTAButton>
     );
 }
 
 // ─── Styled Components ───────────────────────────────────────────────────────
 
-const CTALink = styled(NeonText)`
-    font-family: ${Fonts.chivo};
+const CTAButton = styled(NeonButton)`
+    border-radius: 4rem;
     font-size: 4rem;
-    font-weight: 200;
-    text-align: center;
-    text-decoration: underline;
-    width: 95%;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────

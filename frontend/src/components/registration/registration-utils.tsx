@@ -252,7 +252,7 @@ const PASS_PARTIES_A_LA_CARTE: PassList = {
     passes: [
         {
             type: ['Friday Evening Party', '~ Mile High Blues Farewell ~'],
-            price: '$45',
+            price: '$50',
             description:
                 'Mile High has been a hugely impactful event in the Colorado Blues dancing community for over 15 years. Help us celebrate the close to one chapter as we launch into the inaugural weekend of The Get Down.',
 
@@ -260,14 +260,14 @@ const PASS_PARTIES_A_LA_CARTE: PassList = {
         },
         {
             type: ['Saturday Evening Party', '~ The Shindig ~'],
-            price: '$60',
+            price: '$50',
             description:
                 'Show up with your funky formal fits, your grooviest moves, and join us for the biggest blowout of the weekend.',
             isDiscontinued: false,
         },
         {
             type: ['Sunday Evening Party', '~ Club Juke ~'],
-            price: '$40',
+            price: '$50',
             description:
                 "Sunday night we'll be winding down the weekend in our best juke joint vibe. Take an outfit hint from Sinners(the movie) and we'll see you at the juke.",
             isDiscontinued: false,
