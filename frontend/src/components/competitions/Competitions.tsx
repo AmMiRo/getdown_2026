@@ -8,9 +8,7 @@ import { type Comp, COMPS } from './competitions-utils';
 function Competitions() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink} style={{ marginBottom: '6rem' }}>
-                {HEADING_TEXT}
-            </PageHeading>
+            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
 
             <RegistrationCTA />
 
