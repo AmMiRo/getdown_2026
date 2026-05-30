@@ -54,6 +54,17 @@ function Registration() {
                     <PassListSection key={index} title={passList.title} passes={passList.passes} />
                 ))}
             </>
+
+            <RegistrationCTA />
+
+            <CTANoteWrapper>
+                <CTANote>
+                    <CTANote as="span" style={{ fontWeight: 600 }}>
+                        {NOTE_TEXT_1}
+                    </CTANote>
+                    {NOTE_TEXT_2}
+                </CTANote>
+            </CTANoteWrapper>
         </PageWrapper>
     );
 }

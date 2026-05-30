@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import styled, { keyframes, css } from 'styled-components';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { NAV_LINKS, type DropdownLink } from './header-utils';
@@ -17,7 +17,6 @@ function Header() {
     const [mobileOpenDropdown, setMobileOpenDropdown] = useState<string | null>(null);
     const lastScrollY = useRef(0);
     const menuRef = useRef<HTMLDivElement>(null);
-    const navigate = useNavigate();
     const location = useLocation();
 
     useEffect(() => {
@@ -69,17 +68,13 @@ function Header() {
         return () => clearTimeout(timer);
     }, [location.pathname]);
 
-    const handleNavigate = (path: string) => {
-        navigate(path);
-        setMenuOpen(false);
-        setMobileOpenDropdown(null);
-    };
-
     return (
         <>
             <HeaderWrapper $visible={visible}>
                 <HeaderInner>
-                    <Logo src={logo} alt="Logo" onClick={() => handleNavigate('/')} />
+                    <Link to={'/'}>
+                        <Logo src={logo} alt="Neon spinning record logo" />
+                    </Link>
 
                     <DesktopNav>
                         {NAV_LINKS.map((link) =>
@@ -104,8 +99,8 @@ function Header() {
                                         {link.dropdown.map((item: DropdownLink) => (
                                             <DropdownItem
                                                 key={item.label}
+                                                to={item.path}
                                                 $active={location.pathname === item.path}
-                                                onClick={() => handleNavigate(item.path)}
                                             >
                                                 {item.label}
                                             </DropdownItem>
@@ -115,8 +110,8 @@ function Header() {
                             ) : (
                                 <NavLink
                                     key={link.label}
+                                    to={link.path!}
                                     $active={location.pathname === link.path}
-                                    onClick={() => handleNavigate(link.path!)}
                                 >
                                     {link.label}
                                 </NavLink>
@@ -164,11 +159,9 @@ function Header() {
                                                     {link.dropdown.map((item: DropdownLink) => (
                                                         <MobileDropdownItem
                                                             key={item.label}
+                                                            to={item.path}
                                                             $active={
                                                                 location.pathname === item.path
-                                                            }
-                                                            onClick={() =>
-                                                                handleNavigate(item.path)
                                                             }
                                                         >
                                                             {item.label}
@@ -180,8 +173,8 @@ function Header() {
                                     ) : (
                                         <NavLink
                                             key={link.label}
+                                            to={link.path!}
                                             $active={location.pathname === link.path}
-                                            onClick={() => handleNavigate(link.path!)}
                                         >
                                             {link.label}
                                         </NavLink>
@@ -195,20 +188,27 @@ function Header() {
                     </MobileMenu>
                 )}
             </HeaderWrapper>
-            <FloatingActionButton
-                as={'a'}
-                href={TICKET_TAILOR_REGISTRATION_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                $visible={!visible}
-                onClick={() => {}}
-                backgroundColor={Colors.darkMagenta}
-                textColor={Colors.white}
-                height={50}
-                width={175}
-            >
-                {REGISTER_NOW_TEXT}
-            </FloatingActionButton>
+
+            {location.pathname === '/register' ? (
+                <FloatingActionButtonExternal
+                    as={'a'}
+                    href={TICKET_TAILOR_REGISTRATION_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    $visible={!visible}
+                    onClick={() => {}}
+                    backgroundColor={Colors.darkMagenta}
+                    textColor={Colors.white}
+                    height={50}
+                    width={175}
+                >
+                    {REGISTER_NOW_TEXT}
+                </FloatingActionButtonExternal>
+            ) : (
+                <FloatingActionButtonRoute to={'/register'} $visible={!visible}>
+                    {REGISTRATION_TEXT}
+                </FloatingActionButtonRoute>
+            )}
         </>
     );
 }
@@ -312,7 +312,7 @@ const navTextStyles = css<{ $active: boolean }>`
     }
 `;
 
-const NavLink = styled.a<{ $active: boolean }>`
+const NavLink = styled(Link)<{ $active: boolean }>`
     ${navTextStyles}
 `;
 
@@ -377,7 +377,7 @@ const DropdownMenu = styled.div<{ $open: boolean }>`
               `}
 `;
 
-const DropdownItem = styled.a<{ $active: boolean }>`
+const DropdownItem = styled(Link)<{ $active: boolean }>`
     display: block;
     padding: 1.2rem 1.5rem;
     color: ${Colors.white};
@@ -499,7 +499,7 @@ const MobileDropdownLinks = styled.div`
     animation: ${slideDown} 0.2s ease forwards;
 `;
 
-const MobileDropdownItem = styled.a<{ $active: boolean }>`
+const MobileDropdownItem = styled(Link)<{ $active: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 1.8rem;
@@ -553,7 +553,44 @@ const ChevronIcon = styled(ChevronDown)<{ $isOpen: boolean }>`
     flex-shrink: 0;
 `;
 
-const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
+const FloatingActionButtonRoute = styled(Link)<{ $visible: boolean }>`
+    align-items: center;
+    background-color: ${Colors.darkMagenta};
+    border: none;
+    border-radius: 2.5rem;
+    bottom: 2rem;
+    box-shadow: none;
+    color: ${Colors.white};
+    cursor: pointer;
+    display: flex;
+    font-family: ${Fonts.chivo};
+    height: 5rem;
+    justify-content: center;
+    opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+    pointer-events: ${({ $visible }) => ($visible ? 'all' : 'none')};
+    position: fixed;
+    right: 2rem;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+    width: 17.5rem;
+    z-index: 999;
+
+    &:hover {
+        opacity: 0.9;
+    }
+
+    &:active {
+        opacity: 1;
+    }
+
+    @media (min-width: ${Breakpoints.wide}) {
+        bottom: 5rem;
+        right: 5rem;
+    }
+`;
+
+const FloatingActionButtonExternal = styled(Button)<{ $visible: boolean }>`
     border: none;
     position: fixed;
     bottom: 2rem;
@@ -570,6 +607,8 @@ const FloatingActionButton = styled(Button)<{ $visible: boolean }>`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
+
+const REGISTRATION_TEXT = 'REGISTRATION';
 
 const REGISTER_NOW_TEXT = 'REGISTER NOW';
 

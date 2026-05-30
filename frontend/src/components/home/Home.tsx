@@ -24,7 +24,7 @@ const HomeWrapper = styled.div`
     justify-content: flex-start;
     margin: 0;
     min-height: 100vh;
-    padding-top: 7.5rem;
+    padding-top: 9rem;
     width: 100%;
 `;
 

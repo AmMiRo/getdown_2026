@@ -42,3 +42,21 @@ export const Button = styled.button<{
         opacity: 1;
     }
 `;
+
+export const NeonButton = styled(Button)`
+    border: 1px solid ${Colors.white};
+    box-shadow:
+        0 0 5px ${Colors.pink},
+        0 0 10px ${Colors.pink},
+        0 0 15px ${Colors.pink};
+    font-size: 2rem;
+    margin: 5.5rem 0;
+
+    &:hover {
+        box-shadow:
+            0 0 5px ${Colors.white},
+            0 0 10px ${Colors.pink},
+            0 0 15px ${Colors.pink},
+            0 0 20px ${Colors.pink};
+    }
+`;
