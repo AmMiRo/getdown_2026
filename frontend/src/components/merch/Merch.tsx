@@ -2,7 +2,7 @@ import styled from 'styled-components';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { MERCH_STORE_URL } from 'global/constants';
+// import { MERCH_STORE_URL } from 'global/constants';
 import { type MerchItemData, MERCH_LIST } from './merch-utils';
 import sizeChartJacket from 'assets/images/merch/size_chart_jacket.jpg';
 
@@ -13,7 +13,10 @@ function Merch() {
         <PageWrapper>
             <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
 
-            <MerchLink />
+            {/* <MerchLink /> */}
+
+            <MerchInfoText color={Colors.pink}>{MERCH_INFO_TEXT_1}</MerchInfoText>
+            <MerchInfoSubtext>{MERCH_INFO_TEXT_2}</MerchInfoSubtext>
 
             <MerchListWrapper>
                 {MERCH_LIST.map((merchItem: MerchItemData, index) => (
@@ -29,7 +32,7 @@ function Merch() {
                 ))}
             </MerchListWrapper>
 
-            <MerchLink />
+            {/* <MerchLink /> */}
 
             <MerchTitleText
                 id="sizing_chart"
@@ -66,29 +69,43 @@ function MerchItem(props: MerchItemData) {
     );
 }
 
-function MerchLink() {
-    return (
-        <LinkText
-            as="a"
-            href={MERCH_STORE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            color={Colors.pink}
-            style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
-        >
-            {MERCH_STORE_LINK_TEXT}
-        </LinkText>
-    );
-}
+// function MerchLink() {
+//     return (
+//         <LinkText
+//             as="a"
+//             href={MERCH_STORE_URL}
+//             target="_blank"
+//             rel="noopener noreferrer"
+//             color={Colors.pink}
+//             style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
+//         >
+//             {MERCH_STORE_LINK_TEXT}
+//         </LinkText>
+//     );
+// }
 
 // ─── Styled Components ───────────────────────────────────────────────────────
 
-const LinkText = styled(NeonText)`
+// const LinkText = styled(NeonText)`
+//     font-family: ${Fonts.chivo};
+//     font-size: 3.2rem;
+//     margin: 0 0.5rem;
+//     margin-top: 3.6rem;
+//     text-align: center;
+// `;
+
+const MerchInfoText = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 3.2rem;
     margin: 0 0.5rem;
     margin-top: 3.6rem;
     text-align: center;
+`;
+
+export const MerchInfoSubtext = styled.h2`
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 2rem;
 `;
 
 const MerchListWrapper = styled.div`
@@ -164,7 +181,11 @@ const SizeChartImg = styled.img`
 
 const HEADING_TEXT = 'MERCH';
 
-const MERCH_STORE_LINK_TEXT = 'GET OUR MERCH';
+// const MERCH_STORE_LINK_TEXT = 'GET OUR MERCH';
+
+const MERCH_INFO_TEXT_1 = 'MERCH ORDERS HAVE CLOSED';
+
+const MERCH_INFO_TEXT_2 = 'A limited inventory will be available at the event.';
 
 const SIZE_CHART_TITLE = 'SIZING CHART FOR BOMBER JACKETS';
 

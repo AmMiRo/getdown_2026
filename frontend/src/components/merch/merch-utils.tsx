@@ -43,7 +43,7 @@ export const MERCH_LIST: MerchItemData[] = [
     },
     {
         title: 'Patch: The Get Down Logo - ',
-        subtitle: 'Bomber jackeets come with a logo patch included.',
+        subtitle: 'Bomber jackets come with a logo patch included.',
         imgs: [patchLogo],
         imgDescription: "an embroidered patch featuring The Get Down's logo",
         price: '$9',
