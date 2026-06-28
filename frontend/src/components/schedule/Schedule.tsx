@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import AccordionItem from 'components/AccordionItem';
-import { type DaySection, DAYSECTIONS } from './schedule-utils';
-import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
+import { type DaySection, DAYSECTIONS } from './schedule-content';
+import { PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 
 // ─── Components ──────────────────────────────────────────────────────────────
@@ -16,7 +16,6 @@ function Schedule() {
     return (
         <PageWrapper>
             <PageHeading color={Colors.pink}>{SCHEDULE_TITLE_TEXT}</PageHeading>
-            <PageSubHeading>{SCHEDULE_SUBTITLE_TEXT}</PageSubHeading>
 
             {DAYSECTIONS.map((day: DaySection, index) => (
                 <AccordionItem
@@ -34,7 +33,5 @@ function Schedule() {
 // ─── Constants ───────────────────────────────────────────────────────────────
 
 const SCHEDULE_TITLE_TEXT = 'THE SCHEDULE';
-
-const SCHEDULE_SUBTITLE_TEXT = '(SO FAR...)';
 
 export default Schedule;
