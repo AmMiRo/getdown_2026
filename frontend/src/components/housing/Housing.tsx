@@ -82,6 +82,7 @@ const VenueHeading = styled(NeonText)`
     margin-top: 7rem;
     max-width: 70rem;
     text-align: center;
+    width: 90%;
 `;
 
 const DiscordButton = styled(NeonButton)`
