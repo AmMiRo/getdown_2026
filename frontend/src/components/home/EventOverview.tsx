@@ -103,7 +103,7 @@ const VenueText = styled.h3`
 const SocialsLinksWrapper = styled.div`
     display: flex;
     justify-content: space-between;
-    width: 9.5rem;
+    width: 18rem;
     transform: translateY(50%);
 `;
 

@@ -2,7 +2,6 @@ import styled from 'styled-components';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-// import { MERCH_STORE_URL } from 'global/constants';
 import { type MerchItemData, MERCH_LIST } from './merch-utils';
 import sizeChartJacket from 'assets/images/merch/size_chart_jacket.jpg';
 
@@ -100,12 +99,15 @@ const MerchInfoText = styled(NeonText)`
     margin: 0 0.5rem;
     margin-top: 3.6rem;
     text-align: center;
+    width: 90%;
 `;
 
 export const MerchInfoSubtext = styled.h2`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 2rem;
+    text-align: center;
+    width: 90%;
 `;
 
 const MerchListWrapper = styled.div`
@@ -182,6 +184,8 @@ const SizeChartImg = styled.img`
 const HEADING_TEXT = 'MERCH';
 
 // const MERCH_STORE_LINK_TEXT = 'GET OUR MERCH';
+
+// const MERCH_STORE_URL = 'https://www.tickettailor.com/events/thetriplestep/store';
 
 const MERCH_INFO_TEXT_1 = 'MERCH ORDERS HAVE CLOSED';
 

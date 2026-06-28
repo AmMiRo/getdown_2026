@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 import styled from 'styled-components';
 import { NeonText } from 'global/Styles';
-import { FINANCIAL_AID_FORM_URL, VOLUNTEER_APPLICATION_FORM_URL } from 'global/constants';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
@@ -54,6 +53,9 @@ const BulletTextWrapper = styled.div`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
+
+const FINANCIAL_AID_FORM_URL = 'https://forms.gle/dqrzU54xabh9PP1z9';
+const VOLUNTEER_APPLICATION_FORM_URL = 'https://forms.gle/EsgdTzmuTeXAUmHMA';
 
 const BULLET_POINT: ReactNode = <BulletText style={{ marginRight: '1rem' }}>●</BulletText>;
 

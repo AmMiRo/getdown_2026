@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { type InstructorProfile, INSTRUCTOR_PROFILES } from './instructors-utils';
-import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
+import { PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
@@ -16,7 +16,6 @@ function Instructors() {
     return (
         <PageWrapper>
             <PageHeading color={Colors.pink}>{INSTRUCTOR_HEADING_TEXT}</PageHeading>
-            <PageSubHeading>{INSTRUCTOR_SUBHEADING_TEXT}</PageSubHeading>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
                 {INSTRUCTOR_PROFILES.map((profile: InstructorProfile, index) => (
@@ -74,7 +73,5 @@ const ProfileName = styled.p`
 // ─── Constants ───────────────────────────────────────────────────────────────
 
 const INSTRUCTOR_HEADING_TEXT = 'INSTRUCTORS';
-
-const INSTRUCTOR_SUBHEADING_TEXT = '(SO FAR...)';
 
 export default Instructors;
