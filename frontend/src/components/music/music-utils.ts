@@ -1,6 +1,13 @@
 import rexPeoples from 'assets/images/musicians/rex_peoples.jpg';
 import nicClark from 'assets/images/musicians/nic_clark.jpg';
 
+import vartanKhachaturovProfile from 'assets/images/profiles/Vartan_Khachaturov.png';
+import rossBlytheProfile from 'assets/images/profiles/Ross_Blythe.png';
+import marleeProfile from 'assets/images/profiles/Marlee.png';
+import jeffSegalProfile from 'assets/images/profiles/Jeff_Segal.png';
+import mirandaProfile from 'assets/images/profiles/Miranda.png';
+import chrisWolfesmithProfile from 'assets/images/profiles/Chris_Wolfesmith.png';
+
 // ─── Types ───────────────────────────────────────────────────────────────────
 
 export interface MusicianProfile {
@@ -8,6 +15,11 @@ export interface MusicianProfile {
     img: string;
     altText: string;
     bio: string;
+}
+
+export interface DJProfile {
+    name: string;
+    profileImg: string;
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
@@ -25,4 +37,13 @@ export const MUSICIAN_PROFILES: MusicianProfile[] = [
         altText: 'Image of Nic Clark holding a guitar and harmonica, smiling at the camera',
         bio: 'Nic Clark is a singer/songwriter and multi-instrumentalist from Denver, CO. First gaining recognition as a world class harmonica player while in his early teens, Nic has since developed his own presence as a guitarist as well as a vocalist. His early influences included artists like Taj Mahal, Jimmy Reed, Anders Osborne, and Billy Bragg.',
     },
+];
+
+export const DJ_PROFILES: DJProfile[] = [
+    { name: 'Vartan Khachaturov', profileImg: vartanKhachaturovProfile },
+    { name: 'Ross "2 Drinks" Blythe', profileImg: rossBlytheProfile },
+    { name: 'Marlee', profileImg: marleeProfile },
+    { name: 'Jeff Segal', profileImg: jeffSegalProfile },
+    { name: 'Miranda', profileImg: mirandaProfile },
+    { name: 'Chris Wolfesmith', profileImg: chrisWolfesmithProfile },
 ];

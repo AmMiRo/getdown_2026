@@ -2,8 +2,12 @@ import styled from 'styled-components';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { type MusicianProfile, MUSICIAN_PROFILES } from './music-utils';
-import { DJ_APPLICATION_FORM_URL } from 'global/constants';
+import {
+    type MusicianProfile,
+    MUSICIAN_PROFILES,
+    type DJProfile,
+    DJ_PROFILES,
+} from './music-utils';
 
 function Music() {
     return (
@@ -24,18 +28,12 @@ function Music() {
             </MusicianListWrapper>
 
             <TitleText color={Colors.orange}>{DJS_TEXT}</TitleText>
-            <SubTitleText color={Colors.pink}>{NOW_ACCEPTING_TEXT}</SubTitleText>
-            <InfoText>{DJ_APPLICTION_INFO_TEXT}</InfoText>
-            <LinkText
-                as="a"
-                href={DJ_APPLICATION_FORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                color={Colors.pink}
-                style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
-            >
-                {APPLY_NOW_TEXT}
-            </LinkText>
+
+            <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
+                {DJ_PROFILES.map((profile: DJProfile, index) => (
+                    <DJ key={index} name={profile.name} profileImg={profile.profileImg} />
+                ))}
+            </ProfileGroupWrapper>
         </PageWrapper>
     );
 }
@@ -49,6 +47,17 @@ function Musician(props: MusicianProfile) {
             <MusicianImg src={img} alt={altText} />
             <MusicianBio>{bio}</MusicianBio>
         </MusicianWrapper>
+    );
+}
+
+function DJ(props: DJProfile) {
+    const { name, profileImg } = props;
+
+    return (
+        <ProfileWrapper>
+            <ProfileName>{name}</ProfileName>
+            <ProfileImg src={profileImg} alt={`Picture of ${name}`} />
+        </ProfileWrapper>
     );
 }
 
@@ -78,6 +87,7 @@ const MusicianWrapper = styled.div`
 const MusicianName = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 3.8rem;
+    margin-bottom: 1rem;
     margin-top: 3rem;
     text-align: center;
     width: 90%;
@@ -99,27 +109,35 @@ const MusicianBio = styled.p`
     width: 90%;
 `;
 
-const SubTitleText = styled(NeonText)`
-    font-family: ${Fonts.chivo};
-    font-size: 2.6rem;
-    margin-top: 2.8rem;
-    text-align: center;
+const ProfileGroupWrapper = styled.div`
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 3rem;
+    max-width: 46rem;
+    padding: 0 1rem;
+    width: 100%;
 `;
 
-const InfoText = styled.p`
+const ProfileWrapper = styled.div`
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin: 2rem 0rem;
+    width: 14rem;
+`;
+
+const ProfileImg = styled.img`
+    width: 100%;
+`;
+
+const ProfileName = styled.p`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 2rem;
-    margin-top: 1.4rem;
-    max-width: 80rem;
-    text-align: center;
-    width: 90%;
-`;
-
-const LinkText = styled(NeonText)`
-    font-family: ${Fonts.chivo};
-    font-size: 3.2rem;
-    margin-top: 2.2rem;
+    font-size: 1rem;
+    text-transform: uppercase;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
@@ -129,12 +147,5 @@ const HEADING_TEXT = 'MUSIC';
 const LIVE_MUSIC_TEXT = 'LIVE MUSIC';
 
 const DJS_TEXT = 'DJs';
-
-const NOW_ACCEPTING_TEXT = 'NOW ACCEPTING DJ APPLICATIONS!';
-
-const DJ_APPLICTION_INFO_TEXT =
-    'Are you a DJ who loves blues music and wants to be a part of something special? We would love to hear from you! The Get Down is currently accepting DJ applications through June 7th. This is your chance to bring your sound and your energy to one of the best parties around. Do not wait too long, we cannot wait to see what you bring to the floor!';
-
-const APPLY_NOW_TEXT = 'APPLY NOW';
 
 export default Music;

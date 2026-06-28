@@ -14,8 +14,8 @@ function RegistrationCTA() {
             rel="noopener noreferrer"
             backgroundColor={Colors.navy}
             textColor={Colors.white}
-            height={80}
-            width={400}
+            height={70}
+            width={350}
         >
             {REGISTER_NOW_TEXT}
         </CTAButton>
@@ -25,8 +25,8 @@ function RegistrationCTA() {
 // ─── Styled Components ───────────────────────────────────────────────────────
 
 const CTAButton = styled(NeonButton)`
-    border-radius: 4rem;
-    font-size: 4rem;
+    border-radius: 3.5rem;
+    font-size: 3.5rem;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
