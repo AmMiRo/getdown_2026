@@ -62,6 +62,7 @@ const VenueHeading = styled(NeonText)`
     margin-bottom: 2rem;
     margin-top: 7rem;
     text-align: center;
+    width: 90%;
 `;
 
 const NeonInfoText = styled(NeonText)`
