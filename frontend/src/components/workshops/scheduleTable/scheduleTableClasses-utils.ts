@@ -45,7 +45,7 @@ export const SUNDAY_CLASSES = [
         ballroom: { level: 'All Levels', instructors: 'Jenny & Tim' },
         sodalHall: { level: 'Level 1', instructors: 'Gwen & Amos' },
         bts: { level: 'NO CLASS', instructors: 'ROOM UNAVAILABLE' },
-        northHall: { level: 'Level 1', instructors: 'Krystal & Adam' },
+        northHall: { level: 'Level 2', instructors: 'Krystal & Adam' },
     },
     {
         time: '3:00 pm - 4:15 pm',
