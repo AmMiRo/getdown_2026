@@ -12,8 +12,6 @@ function Merch() {
         <PageWrapper>
             <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
 
-            {/* <MerchLink /> */}
-
             <MerchInfoText color={Colors.pink}>{MERCH_INFO_TEXT_1}</MerchInfoText>
             <MerchInfoSubtext>{MERCH_INFO_TEXT_2}</MerchInfoSubtext>
 
@@ -30,8 +28,6 @@ function Merch() {
                     />
                 ))}
             </MerchListWrapper>
-
-            {/* <MerchLink /> */}
 
             <MerchTitleText
                 id="sizing_chart"
@@ -68,30 +64,7 @@ function MerchItem(props: MerchItemData) {
     );
 }
 
-// function MerchLink() {
-//     return (
-//         <LinkText
-//             as="a"
-//             href={MERCH_STORE_URL}
-//             target="_blank"
-//             rel="noopener noreferrer"
-//             color={Colors.pink}
-//             style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
-//         >
-//             {MERCH_STORE_LINK_TEXT}
-//         </LinkText>
-//     );
-// }
-
 // ─── Styled Components ───────────────────────────────────────────────────────
-
-// const LinkText = styled(NeonText)`
-//     font-family: ${Fonts.chivo};
-//     font-size: 3.2rem;
-//     margin: 0 0.5rem;
-//     margin-top: 3.6rem;
-//     text-align: center;
-// `;
 
 const MerchInfoText = styled(NeonText)`
     font-family: ${Fonts.chivo};
@@ -182,10 +155,6 @@ const SizeChartImg = styled.img`
 // ─── Constants ───────────────────────────────────────────────────────────────
 
 const HEADING_TEXT = 'MERCH';
-
-// const MERCH_STORE_LINK_TEXT = 'GET OUR MERCH';
-
-// const MERCH_STORE_URL = 'https://www.tickettailor.com/events/thetriplestep/store';
 
 const MERCH_INFO_TEXT_1 = 'MERCH ORDERS HAVE CLOSED';
 
