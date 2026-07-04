@@ -37,6 +37,9 @@ function ScheduleTable({ rows }: Props) {
 const TableWrapper = styled.div`
     width: 100%;
     overflow-x: auto;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
 `;
 
 const StyledTable = styled.table`

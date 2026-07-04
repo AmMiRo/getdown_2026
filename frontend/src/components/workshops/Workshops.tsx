@@ -1,8 +1,9 @@
 import { type ReactNode, useState } from 'react';
 import styled from 'styled-components';
 import AccordionItem from 'components/AccordionItem';
-import ClassScheduleTable from './scheduleTable/ScheduleTableClasses';
-import { SATURDAY_CLASSES, SUNDAY_CLASSES } from './scheduleTable/scheduleTableClasses-utils';
+import ClassScheduleTable from './ScheduleTableClasses';
+import ClassDescriptions from './ClassDescriptions';
+import { SATURDAY_CLASSES, SUNDAY_CLASSES } from './workshop-utils';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
@@ -47,6 +48,10 @@ function Workshops() {
             <DayText color={Colors.orange}>SUNDAY</DayText>
 
             <ClassScheduleTable rows={SUNDAY_CLASSES} />
+
+            <Heading color={Colors.pink}>Class Descriptions</Heading>
+
+            <ClassDescriptions />
         </PageWrapper>
     );
 }
@@ -102,7 +107,7 @@ const WORKSHOPS_DESCRIPTION_TEXT_2 =
     'Come to the Git Gud workshops ready to learn, connect, and dance straight into the party.';
 
 const AUDITIONS_INFO_TEXT =
-    'Auditions for Levels 1 & 2 will be at 10:00 am on Saturday in the Main Ballroom of The Avalon Ballroom.';
+    'Placement into Level 1 and Level 2 classes requires an in-person audition on Saturday morning. Auditions will consist of dancing with instructors, who will use that time to determine class placements. Auditions will begin at 10:00 AM, and we ask that everyone planning to audition arrive on time so that everyone can participate. Final placements will be relative to the overall range of dancers in attendance.';
 
 const CLASS_LEVELS_INFO: AccordionInfo = {
     title: 'Class Level Descriptions',

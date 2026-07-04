@@ -7,6 +7,8 @@ import Fonts from 'global/fonts';
 
 export interface Comp {
     name: string;
+    prelims: string;
+    finals: string;
     description: ReactNode;
 }
 
@@ -25,6 +27,8 @@ const CompDescription = styled.p`
 
 const THE_SHOWDOWN: Comp = {
     name: 'The Showdown',
+    prelims: 'Saturday 5:00 pm - 6:30 pm',
+    finals: 'Saturday 11:30(ish) pm',
     description: (
         <>
             <CompDescription>
@@ -42,6 +46,8 @@ const THE_SHOWDOWN: Comp = {
 
 const THE_MIXER: Comp = {
     name: 'The Mixer',
+    prelims: 'Saturday 5:00 pm - 6:30 pm',
+    finals: 'Saturday 9:45(ish) pm',
     description: (
         <>
             <CompDescription>
