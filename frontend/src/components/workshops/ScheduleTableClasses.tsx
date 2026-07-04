@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { type ScheduleRow, type ClassInfo } from './scheduleTableClasses-utils';
+import { type ScheduleRow, type ClassInfo } from './workshop-utils';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
@@ -55,11 +55,17 @@ function ClassScheduleTable(props: TableProps) {
 }
 
 function CellContent({ classInfo }: CellProps) {
-    const { level, instructors } = classInfo;
+    const { level, instructors, title } = classInfo;
 
-    return (
+    return level === 'NO CLASS' ? (
         <ClassWrapper>
+            <ClassInfoText style={{ fontWeight: 'bold' }}>NO CLASS</ClassInfoText>
+            <ClassInfoText>ROOM UNAVAILABLE</ClassInfoText>
+        </ClassWrapper>
+    ) : (
+        <ClassWrapper as={'a'} href={`#${title.replaceAll(' ', '_')}`}>
             <ClassInfoText>{level}</ClassInfoText>
+            <ClassInfoText style={{ fontWeight: 'bold' }}>{title}</ClassInfoText>
             <ClassInfoText>{instructors}</ClassInfoText>
         </ClassWrapper>
     );
@@ -68,9 +74,11 @@ function CellContent({ classInfo }: CellProps) {
 // ─── Styled Components ────────────────────────────────────────────────────────
 
 const TableWrapper = styled.div`
-    max-width: 80rem;
+    max-width: 82rem;
     overflow-x: auto;
     width: 90%;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 1rem;
 `;
 
 const StyledTable = styled.table`
@@ -83,7 +91,7 @@ const HeaderCell = styled.th`
     font-family: ${Fonts.chivo};
     font-size: 1.5rem;
     font-weight: 500;
-    min-width: 12rem;
+    min-width: 16rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     text-align: left;
@@ -126,6 +134,7 @@ const ClassWrapper = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: center;
+    text-decoration: none;
 `;
 
 const ClassInfoText = styled.p`

@@ -4,7 +4,7 @@ import styled from 'styled-components';
 import { NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import ScheduleTable from 'components/ScheduleTableGeneral';
+import ScheduleTable from 'components/schedule/ScheduleTableGeneral';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -78,6 +78,7 @@ const SUNDAY_DAY_SCHEDULE = [
     { time: '1:30 pm - 2:45 pm', description: 'Class Block' },
     { time: '3:00 pm - 4:15 pm', description: 'Class Block' },
     { time: '4:30 pm - 5:45 pm', description: 'Class Block' },
+    { time: '5:45 pm - 6:00 pm', description: 'The Wrap-Up' },
 ];
 
 const SUNDAY_EVENING_SCHEDULE = [{ time: '8:30 pm - ??:?? am', description: 'Club Juke' }];

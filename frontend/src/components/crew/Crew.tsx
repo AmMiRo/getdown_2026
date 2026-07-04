@@ -39,21 +39,21 @@ function Profile(props: ProfileProps) {
 const ProfileGroupWrapper = styled.div`
     align-items: center;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-around;
     margin-top: 1rem;
     max-width: 46rem;
-    width: 100%;
+    width: 90%;
 `;
 
 const ProfileWrapper = styled.div`
     align-items: center;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    margin-top: 2rem;
-    width: 16rem;
+    justify-content: space-around;
+    margin: 2rem 1rem;
+    width: 12rem;
 `;
 
 const ProfileImg = styled.img`
@@ -65,6 +65,7 @@ const ProfileName = styled.p`
     font-family: ${Fonts.chivo};
     font-size: 1.25rem;
     text-transform: uppercase;
+    text-align: center;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
