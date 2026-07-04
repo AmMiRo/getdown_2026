@@ -22,7 +22,7 @@ function Workshops() {
 
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>Git Gud Workshops</PageHeading>
 
             <InfoText>{WORKSHOPS_DESCRIPTION_TEXT_1}</InfoText>
 
@@ -34,10 +34,6 @@ function Workshops() {
                 onToggle={() => setAccordionIsOpen(!accordionIsOpen)}
                 body={CLASS_LEVELS_INFO.body}
             />
-
-            <Heading color={Colors.pink}>Auditions</Heading>
-
-            <InfoText>{AUDITIONS_INFO_TEXT}</InfoText>
 
             <Heading color={Colors.pink}>Class Schedules</Heading>
 
@@ -98,16 +94,11 @@ const ContentText = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const HEADING_TEXT = 'WORKSHOPS';
-
 const WORKSHOPS_DESCRIPTION_TEXT_1 =
     'At The Get Down, every class is designed to get you ready for the party. Expect a curriculum built around creativity, musicality, and the kind of partnered connection and collaboration that makes dancing the Blues so special.';
 
 const WORKSHOPS_DESCRIPTION_TEXT_2 =
     'Come to the Git Gud workshops ready to learn, connect, and dance straight into the party.';
-
-const AUDITIONS_INFO_TEXT =
-    'Placement into Level 1 and Level 2 classes requires an in-person audition on Saturday morning. Auditions will consist of dancing with instructors, who will use that time to determine class placements. Auditions will begin at 10:00 AM, and we ask that everyone planning to audition arrive on time so that everyone can participate. Final placements will be relative to the overall range of dancers in attendance.';
 
 const CLASS_LEVELS_INFO: AccordionInfo = {
     title: 'Class Level Descriptions',
