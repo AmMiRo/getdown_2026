@@ -15,7 +15,7 @@ function Housing() {
             <VenueHeading color={Colors.orange}>{DISCORD_TITLE_TEXT}</VenueHeading>
 
             <DiscordButton
-                as="a"
+                as={'a'}
                 href={DISCORD_URL}
                 target="_blank"
                 rel="noopener noreferrer"
