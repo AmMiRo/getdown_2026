@@ -13,18 +13,26 @@ function Competitions() {
             <RegistrationCTA />
 
             {COMPS.map((comp: Comp, index) => (
-                <Competition key={index} name={comp.name} description={comp.description} />
+                <Competition
+                    key={index}
+                    name={comp.name}
+                    prelims={comp.prelims}
+                    finals={comp.finals}
+                    description={comp.description}
+                />
             ))}
         </PageWrapper>
     );
 }
 
 function Competition(props: Comp) {
-    const { name, description } = props;
+    const { name, prelims, finals, description } = props;
 
     return (
         <CompWrapper>
             <CompName color={Colors.orange}>{name}</CompName>
+            <InfoText>Prelims: {prelims}</InfoText>
+            <InfoText>Finals: {finals}</InfoText>
             {description}
         </CompWrapper>
     );
@@ -45,6 +53,14 @@ const CompWrapper = styled.div`
 const CompName = styled(NeonText)`
     font-family: ${Fonts.yellowtail};
     font-size: 6rem;
+    text-align: center;
+`;
+
+const InfoText = styled.p`
+    color: ${Colors.white};
+    font-family: ${Fonts.chivo};
+    font-size: 2rem;
+    margin-top: 1rem;
     text-align: center;
 `;
 
