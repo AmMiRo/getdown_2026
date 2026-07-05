@@ -12,6 +12,9 @@ function Parties() {
         <PageWrapper>
             <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
 
+            <InfoText>All parties are BYOB</InfoText>
+            <InfoText>IDs will be checked at the door</InfoText>
+
             {PARTIES.map((party: PartyData, index) => (
                 <Party
                     key={index}

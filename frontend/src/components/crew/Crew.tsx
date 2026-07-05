@@ -41,7 +41,7 @@ const ProfileGroupWrapper = styled.div`
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: center;
     margin-top: 1rem;
     max-width: 46rem;
     width: 90%;

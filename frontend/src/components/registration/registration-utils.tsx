@@ -54,7 +54,6 @@ const BulletTextWrapper = styled.div`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const FINANCIAL_AID_FORM_URL = 'https://forms.gle/dqrzU54xabh9PP1z9';
 const VOLUNTEER_APPLICATION_FORM_URL = 'https://forms.gle/EsgdTzmuTeXAUmHMA';
 
 const BULLET_POINT: ReactNode = <BulletText style={{ marginRight: '1rem' }}>●</BulletText>;
@@ -102,9 +101,8 @@ const VOLUNTEERING: SpecialtyPassInfo = {
             <ContentText>
                 The Get Down is made possible by the passion and energy of our community, and we
                 would love to have you be a part of making it happen. Volunteer opportunities will
-                be available for this event, and all volunteer positions will be compensated. We are
-                working on putting together the details, so stay tuned for more information on how
-                you can get involved!
+                be available for this event, and event passes will be discounted based on volunteer
+                contributions.
             </ContentText>
         </Content>
     ),
@@ -115,19 +113,14 @@ const FINANCIAL_AID: SpecialtyPassInfo = {
     body: (
         <Content>
             <ContentHeading
-                as="a"
-                href={FINANCIAL_AID_FORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
                 color={Colors.pink}
                 style={{
-                    alignItems: 'center',
-                    display: 'flex',
-                    justifyContent: 'center',
                     marginBottom: '2rem',
+                    textAlign: 'center',
+                    textDecoration: 'underline',
                 }}
             >
-                APPLY HERE
+                FINANCIAL AID APPLICATIONS ARE CLOSED
             </ContentHeading>
 
             <ContentHeading color={Colors.pink}>Financial Aid & Accessibility</ContentHeading>
@@ -195,16 +188,6 @@ const FINANCIAL_AID: SpecialtyPassInfo = {
                 deadline for Financial Aid is Tuesday, June 30th
             </ContentText>
 
-            <ContentHeading
-                as="a"
-                href={FINANCIAL_AID_FORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                color={Colors.pink}
-                style={{ alignItems: 'center', display: 'flex', justifyContent: 'center' }}
-            >
-                APPLY HERE
-            </ContentHeading>
             <ContentText style={{ textAlign: 'center' }}>
                 If attending The Get Down feels just out of reach financially, we encourage you to
                 apply. We'd love to have you there.
