@@ -78,7 +78,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: '',
         location: 'Main Ballroom',
-        time: 'Saturday 10:00 am - 11:15 am',
+        time: 'Saturday 10:00am - 11:15am',
         title: 'Class Level 1 & 2 Auditions',
         instructors: ['Krystal', 'Adam', 'Jenny', 'Tim', 'Gwen', 'Amos'],
         description:
@@ -87,7 +87,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Main Ballroom',
-        time: 'Saturday 11:15 am - 12:30 pm',
+        time: 'Saturday 11:15am - 12:30pm',
         title: 'The Official Get Down Line Dance!',
         instructors: ['Cyle'],
         description:
@@ -96,7 +96,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Main Ballroom',
-        time: 'Saturday 2:00 pm - 3:15 pm',
+        time: 'Saturday 2:00pm - 3:15pm',
         title: 'Make Some Noise: Jam Circles and Community',
         instructors: ['Krystal', 'Adam', 'Connie', 'Cyle'],
         description:
@@ -105,7 +105,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 1',
         location: 'Boulder Tango Studio',
-        time: 'Saturday 2:00 pm - 3:15 pm',
+        time: 'Saturday 2:00pm - 3:15pm',
         title: 'Hit the Breaks',
         instructors: ['Gwen', 'Amos'],
         description:
@@ -114,7 +114,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 2',
         location: 'North Hall',
-        time: 'Saturday 2:00 pm - 3:15 pm',
+        time: 'Saturday 2:00pm - 3:15pm',
         title: 'Expect the UNexpected',
         instructors: ['Jenny', 'Tim'],
         description:
@@ -123,7 +123,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 1',
         location: 'Main Ballroom',
-        time: 'Saturday 3:30 pm - 4:45 pm',
+        time: 'Saturday 3:30pm - 4:45pm',
         title: 'The Secret Sauce',
         instructors: ['Gwen', 'Tim'],
         description:
@@ -132,7 +132,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Sodal Hall',
-        time: 'Saturday 3:30 pm - 4:45 pm',
+        time: 'Saturday 3:30pm - 4:45pm',
         title: 'Roots of the Groove: Afrofusion Meets Blues',
         instructors: ['Connie', 'Amos'],
         description:
@@ -141,7 +141,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Boulder Tango Studio',
-        time: 'Saturday 3:30 pm - 4:45 pm',
+        time: 'Saturday 3:30pm - 4:45pm',
         title: 'Dive Bar Dancing',
         instructors: ['Jenny', 'Jae'],
         description:
@@ -150,7 +150,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 2',
         location: 'North Hall',
-        time: 'Saturday 3:30 pm - 4:45 pm',
+        time: 'Saturday 3:30pm - 4:45pm',
         title: "Them's the Rules",
         instructors: ['Krystal', 'Adam'],
         description:
@@ -159,7 +159,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Main Ballroom',
-        time: 'Sunday 1:30 pm - 2:45 pm',
+        time: 'Sunday 1:30pm - 2:45pm',
         title: 'Dance to Impress',
         instructors: ['Jenny', 'Tim'],
         description:
@@ -168,7 +168,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 1',
         location: 'Sodal Hall',
-        time: 'Sunday 1:30 pm - 2:45 pm',
+        time: 'Sunday 1:30pm - 2:45pm',
         title: 'Dangerous Fingers',
         instructors: ['Gwen', 'Amos'],
         description:
@@ -177,7 +177,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 2',
         location: 'North Hall',
-        time: 'Sunday 1:30 pm - 2:45 pm',
+        time: 'Sunday 1:30pm - 2:45pm',
         title: 'Flash & Trash',
         instructors: ['Krystal', 'Adam'],
         description:
@@ -186,7 +186,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 1',
         location: 'Main Ballroom',
-        time: 'Sunday 3:00 pm - 4:15 pm',
+        time: 'Sunday 3:00pm - 4:15pm',
         title: 'Push It Real Good',
         instructors: ['Krystal', 'Adam'],
         description:
@@ -195,7 +195,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Sodal Hall',
-        time: 'Sunday 3:00 pm - 4:15 pm',
+        time: 'Sunday 3:00pm - 4:15pm',
         title: 'Dancing at a Blues Festival',
         instructors: ['Jenny', 'Jae'],
         description:
@@ -204,7 +204,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Boulder Tango Studio',
-        time: 'Sunday 3:00 pm - 4:15 pm',
+        time: 'Sunday 3:00pm - 4:15pm',
         title: 'Together Alone: Dancing Solo With Others',
         instructors: ['Tim'],
         description:
@@ -213,7 +213,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 2',
         location: 'North Hall',
-        time: 'Sunday 3:00 pm - 4:15 pm',
+        time: 'Sunday 3:00pm - 4:15pm',
         title: 'Coolness Up Close',
         instructors: ['Gwen', 'Amos'],
         description:
@@ -222,7 +222,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'All Levels',
         location: 'Main Ballroom',
-        time: 'Sunday 4:30 pm - 5:45 pm',
+        time: 'Sunday 4:30pm - 5:45pm',
         title: 'The Fast and the Furious',
         instructors: ['Gwen', 'Amos'],
         description:
@@ -231,7 +231,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 1',
         location: 'Boulder Tango Studio',
-        time: 'Sunday 4:30 pm - 5:45 pm',
+        time: 'Sunday 4:30pm - 5:45pm',
         title: 'Breaking the 4th Wall',
         instructors: ['Krystal', 'Adam'],
         description:
@@ -240,7 +240,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: 'Level 2',
         location: 'North Hall',
-        time: 'Sunday 4:30 pm - 5:45 pm',
+        time: 'Sunday 4:30pm - 5:45pm',
         title: 'Throw Down with Frame',
         instructors: ['Jenny', 'Tim'],
         description:
@@ -249,7 +249,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
     {
         level: '',
         location: 'Main Ballroom',
-        time: 'Sunday 5:45 pm - 6:00 pm',
+        time: 'Sunday 5:45pm - 6:00pm',
         title: 'The Wrap-Up',
         instructors: ['Krystal', 'Adam', 'Jenny', 'Tim', 'Jae', 'Gwen', 'Amos'],
         description:
@@ -259,7 +259,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
 
 export const SATURDAY_CLASSES: ScheduleRow[] = [
     {
-        time: '10:00 am - 11:15 am',
+        time: '10:00am - 11:15am',
         ballroom: {
             level: '',
             instructors: '',
@@ -282,7 +282,7 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '11:15 am - 12:30 pm',
+        time: '11:15am - 12:30pm',
         ballroom: {
             level: 'All Levels',
             instructors: 'Cyle',
@@ -305,7 +305,7 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '2:00 pm - 3:15 pm',
+        time: '2:00pm - 3:15pm',
         ballroom: {
             level: 'All Levels',
             instructors: 'Krystal, Adam, Connie, & Cyle',
@@ -328,7 +328,7 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '3:30 pm - 4:45 pm',
+        time: '3:30pm - 4:45pm',
         ballroom: {
             level: 'Level 1',
             instructors: 'Gwen & Tim',
@@ -354,7 +354,7 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
 
 export const SUNDAY_CLASSES: ScheduleRow[] = [
     {
-        time: '1:30 pm - 2:45 pm',
+        time: '1:30pm - 2:45pm',
         ballroom: {
             level: 'All Levels',
             instructors: 'Jenny & Tim',
@@ -377,7 +377,7 @@ export const SUNDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '3:00 pm - 4:15 pm',
+        time: '3:00pm - 4:15pm',
         ballroom: {
             level: 'Level 1',
             instructors: 'Krystal & Adam',
@@ -400,7 +400,7 @@ export const SUNDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '4:30 pm - 5:45 pm',
+        time: '4:30pm - 5:45pm',
         ballroom: {
             level: 'All Levels',
             instructors: 'Gwen & Amos',
@@ -423,7 +423,7 @@ export const SUNDAY_CLASSES: ScheduleRow[] = [
         },
     },
     {
-        time: '5:45 pm - 6:00 pm',
+        time: '5:45pm - 6:00pm',
         ballroom: {
             level: '',
             instructors: 'Krystal, Adam, Jenny, Tim, Jae, Gwen, & Amos',

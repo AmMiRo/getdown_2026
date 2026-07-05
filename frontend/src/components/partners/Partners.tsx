@@ -102,7 +102,7 @@ const PartnerThumbWrapper = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    margin: 2.4rem 1rem;
+    margin: 2.4rem 1.2rem;
     text-decoration: none;
     width: 16rem;
 `;

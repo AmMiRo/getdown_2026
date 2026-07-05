@@ -6,18 +6,10 @@ import Fonts from 'global/fonts';
 import highlighterLeft from 'assets/images/highlighter_left.png';
 import highlighterRight from 'assets/images/highlighter_right.png';
 import { NeonButton } from 'components/Button';
+import { handleDownload } from 'global/utils';
 import theGetDownICS from 'assets/documents/the_get_down.ics';
 
 function CalendarLinks() {
-    const handleDownload = (fileUrl: string, fileName: string) => {
-        const link = document.createElement('a');
-        link.href = fileUrl;
-        link.download = fileName;
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
-    };
-
     return (
         <CalendarLinksSection>
             <TagLinesWrapperTop>
