@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { PageWrapper, PageHeading } from 'global/Styles';
+import { PageWrapper } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import { type PartnerData, PARTNERS_LIST } from './partner-data';
@@ -16,7 +16,7 @@ export interface PartnerThumbProps {
 function Partners() {
     return (
         <StyledPageWrapper>
-            <PageHeading color={Colors.navy}>Partners</PageHeading>
+            <Heading>Partners</Heading>
 
             <PartnerThumbsWrapper>
                 {PARTNERS_LIST.map((partner: PartnerData, index) => (
@@ -24,7 +24,7 @@ function Partners() {
                 ))}
             </PartnerThumbsWrapper>
 
-            <PageHeading color={Colors.navy}>Partner Details</PageHeading>
+            <Heading>Partner Details</Heading>
 
             <PartnersDetailsWrapper>
                 {PARTNERS_LIST.map((partner: PartnerData, index) => (
@@ -49,7 +49,6 @@ function PartnerThumb(props: PartnerThumbProps) {
     return (
         <PartnerThumbWrapper as={'a'} href={`#${name.replaceAll(' ', '_')}`}>
             <PartnerThumbLogo src={img} alt={`${name} logo`} />
-            <PartnerThumbName>{name}</PartnerThumbName>
         </PartnerThumbWrapper>
     );
 }
@@ -76,13 +75,23 @@ const StyledPageWrapper = styled(PageWrapper)`
     background-color: ${Colors.white};
 `;
 
+const Heading = styled.h1`
+    color: ${Colors.navy};
+    font-family: ${Fonts.chivo};
+    font-size: 4rem;
+    font-weight: 400;
+    text-align: center;
+    text-wrap: wrap;
+    width: 90%;
+`;
+
 const PartnerThumbsWrapper = styled.div`
     align-items: flex-start;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    margin-bottom: 7rem;
+    margin-bottom: 10rem;
     margin-top: 1rem;
     max-width: 50rem;
     width: 90%;
@@ -100,15 +109,6 @@ const PartnerThumbWrapper = styled.div`
 
 const PartnerThumbLogo = styled.img`
     width: 100%;
-`;
-
-const PartnerThumbName = styled.p`
-    color: ${Colors.navy};
-    font-family: ${Fonts.chivo};
-    font-size: 1.25rem;
-    margin-top: 0.5rem;
-    text-transform: uppercase;
-    text-align: center;
 `;
 
 const PartnersDetailsWrapper = styled.div`
