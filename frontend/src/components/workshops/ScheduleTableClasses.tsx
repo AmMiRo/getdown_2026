@@ -23,7 +23,9 @@ function ClassScheduleTable(props: TableProps) {
             <StyledTable>
                 <thead>
                     <tr>
-                        <HeaderCell scope="col">Time</HeaderCell>
+                        <HeaderCell style={{ minWidth: '14rem' }} scope="col">
+                            Time
+                        </HeaderCell>
                         <HeaderCell scope="col">Main Ballroom</HeaderCell>
                         <HeaderCell scope="col">Sodal Hall</HeaderCell>
                         <HeaderCell scope="col">Boulder Tango Studio</HeaderCell>
