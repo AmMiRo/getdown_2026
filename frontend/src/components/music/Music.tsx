@@ -20,6 +20,7 @@ function Music() {
                     <Musician
                         key={index}
                         name={musician.name}
+                        url={musician.url}
                         img={musician.img}
                         altText={musician.altText}
                         bio={musician.bio}
@@ -39,11 +40,19 @@ function Music() {
 }
 
 function Musician(props: MusicianProfile) {
-    const { name, img, altText, bio } = props;
+    const { name, url, img, altText, bio } = props;
 
     return (
         <MusicianWrapper>
-            <MusicianName color={Colors.pink}>{name}</MusicianName>
+            <MusicianName
+                as={'a'}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                color={Colors.pink}
+            >
+                {name}
+            </MusicianName>
             <MusicianImg src={img} alt={altText} />
             <MusicianBio>{bio}</MusicianBio>
         </MusicianWrapper>

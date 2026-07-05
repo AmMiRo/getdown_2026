@@ -9,7 +9,7 @@ import Workshops from 'components/workshops';
 import Competitions from 'components/competitions';
 import Schedule from 'components/schedule';
 import Venues from 'components/venues';
-import Sponsors from 'components/sponsors';
+import Partners from 'components/partners';
 import Organization from 'components/organization';
 import Crew from 'components/crew';
 import Policies from 'components/policies';
@@ -37,7 +37,7 @@ function App() {
                 <Route path="/schedule" element={<Schedule />} />
                 <Route path="/venues" element={<Venues />} />
                 <Route path="/housing" element={<Housing />} />
-                <Route path="/sponsors" element={<Sponsors />} />
+                <Route path="/partners" element={<Partners />} />
                 <Route path="/about/org" element={<Organization />} />
                 <Route path="/about/crew" element={<Crew />} />
                 <Route path="/about/policies" element={<Policies />} />

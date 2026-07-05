@@ -99,7 +99,12 @@ const THURSDAY: DaySection = {
 
             <ContentSubHeading>
                 Pre-game at{' '}
-                <ContentSubHeading as="a" href={SSB_FB_EVENT_URL}>
+                <ContentSubHeading
+                    as="a"
+                    href={SSB_FB_EVENT_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     Shimmy Shakin' Blues
                 </ContentSubHeading>{' '}
                 - Denver's monthly live music blues dance!
@@ -204,7 +209,12 @@ const MONDAY: DaySection = {
 
             <ContentSubHeading>
                 After-party at{' '}
-                <ContentSubHeading as="a" href={TRIPLESTEP_LINKTREE_URL}>
+                <ContentSubHeading
+                    as="a"
+                    href={TRIPLESTEP_LINKTREE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     Mojo Monday
                 </ContentSubHeading>
             </ContentSubHeading>

@@ -16,15 +16,8 @@ export interface DropdownLink {
 export const NAV_LINKS: NavLink[] = [
     { label: 'Home', path: '/' },
     { label: 'Register', path: '/register' },
+    { label: 'Schedule', path: '/schedule' },
     { label: 'MHB Farewell', path: '/milehighbluesfarewell' },
-    { label: 'Merch', path: '/merch' },
-    {
-        label: 'Talent',
-        dropdown: [
-            { label: 'Instructors', path: '/talent/instructors' },
-            { label: 'Music', path: '/talent/music' },
-        ],
-    },
     {
         label: 'Dancing',
         dropdown: [
@@ -33,10 +26,17 @@ export const NAV_LINKS: NavLink[] = [
             { label: 'Comps', path: '/dancing/comps' },
         ],
     },
-    { label: 'Schedule', path: '/schedule' },
+    {
+        label: 'Talent',
+        dropdown: [
+            { label: 'Instructors', path: '/talent/instructors' },
+            { label: 'Music', path: '/talent/music' },
+        ],
+    },
     { label: 'Venues', path: '/venues' },
+    { label: 'Partners', path: '/partners' },
+    { label: 'Merch', path: '/merch' },
     { label: 'Housing', path: '/housing' },
-    // { label: 'Sponsors', path: '/sponsors' },
     {
         label: 'About',
         dropdown: [

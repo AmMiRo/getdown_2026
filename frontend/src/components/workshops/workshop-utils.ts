@@ -97,7 +97,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
         level: 'All Levels',
         location: 'Main Ballroom',
         time: 'Saturday 2:00 pm - 3:15 pm',
-        title: 'Jam Circles',
+        title: 'Make Some Noise: Jam Circles and Community',
         instructors: ['Krystal', 'Adam', 'Connie', 'Cyle'],
         description:
             "Jam Circles have a magic to them. They root us deeply in an atmosphere of celebrations and collaboration. They're a long-standing part of black dance culture, and they're one of the best ways to celebrate our own and others' dancing all together. Come Jam with us!!!",
@@ -309,7 +309,7 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
         ballroom: {
             level: 'All Levels',
             instructors: 'Krystal, Adam, Connie, & Cyle',
-            title: 'Jam Circles',
+            title: 'Make Some Noise: Jam Circles and Community',
         },
         sodalHall: {
             level: 'NO CLASS',
