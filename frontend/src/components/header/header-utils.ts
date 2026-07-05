@@ -34,7 +34,7 @@ export const NAV_LINKS: NavLink[] = [
         ],
     },
     { label: 'Venues', path: '/venues' },
-    // { label: 'Sponsors', path: '/sponsors' },
+    { label: 'Partners', path: '/partners' },
     { label: 'Merch', path: '/merch' },
     { label: 'Housing', path: '/housing' },
     {
