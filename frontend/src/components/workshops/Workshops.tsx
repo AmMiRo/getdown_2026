@@ -1,12 +1,16 @@
 import { type ReactNode, useState } from 'react';
 import styled from 'styled-components';
+import { Download } from 'lucide-react';
 import AccordionItem from 'components/AccordionItem';
 import ClassScheduleTable from './ScheduleTableClasses';
 import ClassDescriptions from './ClassDescriptions';
+import { NeonButton } from 'components/Button';
 import { SATURDAY_CLASSES, SUNDAY_CLASSES } from './workshop-utils';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
+import { handleDownload } from 'global/utils';
+import workshopScheduleImg from 'assets/images/downloadables/downloadable_workshop_schedule.jpg';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -36,6 +40,18 @@ function Workshops() {
             />
 
             <Heading color={Colors.pink}>Class Schedules</Heading>
+
+            <NeonButton
+                style={{ margin: '3rem' }}
+                onClick={() => handleDownload(workshopScheduleImg, `Workshop_Schedule.jpg`)}
+                backgroundColor={Colors.navy}
+                textColor={Colors.white}
+                height={50}
+                width={300}
+            >
+                Workshop Schedule
+                <Download style={{ marginLeft: '1rem', height: '2rem' }} />
+            </NeonButton>
 
             <DayText color={Colors.orange}>SATURDAY</DayText>
 
@@ -72,6 +88,7 @@ const DayText = styled(NeonText)`
     font-family: ${Fonts.chivo};
     font-size: 2.4rem;
     margin: 3rem 0;
+    text-align: center;
 `;
 
 const Content = styled.div`

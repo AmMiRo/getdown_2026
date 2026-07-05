@@ -1,16 +1,12 @@
 import styled from 'styled-components';
+import { type GeneralScheduleRow } from './schedule-content';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
-export interface ScheduleRow {
-    time: string;
-    description: string;
-}
-
 interface Props {
-    rows: ScheduleRow[];
+    rows: GeneralScheduleRow[];
 }
 
 // ─── Components ──────────────────────────────────────────────────────────────
@@ -20,7 +16,7 @@ function ScheduleTable({ rows }: Props) {
         <TableWrapper>
             <StyledTable>
                 <tbody>
-                    {rows.map((row) => (
+                    {rows.map((row: GeneralScheduleRow) => (
                         <TableRow key={row.time}>
                             <TimeCell>{row.time}</TimeCell>
                             <DescriptionCell>{row.description}</DescriptionCell>
@@ -60,20 +56,21 @@ const TableRow = styled.tr`
 const TimeCell = styled.td`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.8rem;
-    font-weight: 400;
-    letter-spacing: 0.05em;
-    padding: 1rem;
+    font-size: 1.4rem;
+    font-weight: 200;
+    // letter-spacing: 0.05em;
+    padding-top: 1rem;
     white-space: nowrap;
     vertical-align: top;
+    line-height: 2.2rem;
 `;
 
 const DescriptionCell = styled.td`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
-    font-size: 1.8rem;
+    font-size: 1.4rem;
     font-weight: 300;
-    line-height: 1.6;
+    line-height: 1.6rem;
     padding: 1rem;
 `;
 
