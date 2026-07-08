@@ -70,7 +70,7 @@ function ProfileModal({ profile, onClose }: ProfileModalProps) {
     }, [onClose]);
 
     return (
-        <Overlay>
+        <Overlay onClick={(e) => e.stopPropagation()} onTouchStart={(e) => e.stopPropagation()}>
             <ModalContent ref={modalRef}>
                 <CloseButton onClick={onClose} size={30} />
 
