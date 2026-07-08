@@ -136,7 +136,7 @@ export const CLASS_DESCRIPTIONS: ClassDescription[] = [
         title: 'Roots of the Groove: Afrofusion Meets Blues',
         instructors: ['Connie', 'Amos'],
         description:
-            'Join Connie Love and Amos as they explore the powerful intersection of Afrofusion and blues dancing. Connie brings deep expertise in Afrofusion, and in this class she will guide you through understanding the groove of Afrobeat music, the grounded and earthy movement qualities that define Afrofusion, and how incorporating that timing and musicality can deepen and enrich your blues dancing. Come ready to feel the music from the ground up!',
+            'Join Connie Love and Amos as they explore the powerful intersection of Afrofusion and Blues dancing. Connie brings deep expertise in Afrofusion, and in this class she will guide you through understanding the groove of Afrobeat(s) music, the grounded and earthy movement qualities that define Afrofusion, and how incorporating that timing and musicality can deepen and enrich your Blues dancing. Come ready to feel the music from the ground up!',
     },
     {
         level: 'All Levels',
