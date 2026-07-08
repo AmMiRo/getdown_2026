@@ -336,14 +336,15 @@ export const SATURDAY_CLASSES: ScheduleRow[] = [
         },
         sodalHall: {
             level: 'All Levels',
-            instructors: 'Connie & Amos',
-            title: 'Roots of the Groove: Afrofusion Meets Blues',
-        },
-        bts: {
-            level: 'All Levels',
             instructors: 'Jenny & Jae',
             title: 'Dive Bar Dancing',
         },
+        bts: {
+            level: 'All Levels',
+            instructors: 'Connie & Amos',
+            title: 'Roots of the Groove: Afrofusion Meets Blues',
+        },
+
         northHall: {
             level: 'Level 2',
             instructors: 'Krystal & Adam',

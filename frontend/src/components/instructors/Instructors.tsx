@@ -1,14 +1,9 @@
 import styled from 'styled-components';
-import { type InstructorProfile, INSTRUCTOR_PROFILES } from './instructors-utils';
+import { INSTRUCTOR_PROFILES } from './instructors-utils';
 import { PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
-import Fonts from 'global/fonts';
 
-// ─── Types ───────────────────────────────────────────────────────────────────
-
-interface ProfileProps {
-    profile: InstructorProfile;
-}
+import Profile, { type ProfileData } from 'components/Profile';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
@@ -18,22 +13,11 @@ function Instructors() {
             <PageHeading color={Colors.pink}>{INSTRUCTOR_HEADING_TEXT}</PageHeading>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
-                {INSTRUCTOR_PROFILES.map((profile: InstructorProfile, index) => (
-                    <Profile key={index} profile={profile} />
+                {INSTRUCTOR_PROFILES.map((profile: ProfileData, index) => (
+                    <Profile key={index} profile={profile} isModalProfile={true} />
                 ))}
             </ProfileGroupWrapper>
         </PageWrapper>
-    );
-}
-
-function Profile(props: ProfileProps) {
-    const { profile } = props;
-
-    return (
-        <ProfileWrapper>
-            <ProfileImg src={profile.profileImg} alt={`Picture of ${profile.name}`} />
-            <ProfileName>{profile.name}</ProfileName>
-        </ProfileWrapper>
     );
 }
 
@@ -45,29 +29,9 @@ const ProfileGroupWrapper = styled.div`
     flex-wrap: wrap;
     justify-content: space-around;
     margin-top: 3rem;
-    max-width: 46rem;
+    max-width: 50rem;
     padding: 0 1rem;
     width: 100%;
-`;
-
-const ProfileWrapper = styled.div`
-    align-items: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    margin: 2rem 0rem;
-    width: 14rem;
-`;
-
-const ProfileImg = styled.img`
-    width: 100%;
-`;
-
-const ProfileName = styled.p`
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 1rem;
-    text-transform: uppercase;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────

@@ -4,34 +4,34 @@ import freemanBaconProfile from 'assets/images/profiles/Freeman_Bacon.png';
 import elliStreiferProfile from 'assets/images/profiles/Elli_Streifer.png';
 import emoryRoehrkasseProfile from 'assets/images/profiles/Emory_Roehrkasse.png';
 
-// ─── Types ───────────────────────────────────────────────────────────────────
-
-export interface CrewProfile {
-    name: string;
-    profileImg: string;
-}
+import { type ProfileData } from 'components/Profile';
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-export const ORGANIZER_PROFILES: CrewProfile[] = [
+export const ORGANIZER_PROFILES: ProfileData[] = [
     {
         name: 'Kat Rose',
         profileImg: katRoseProfile,
+        bio: '',
     },
     {
         name: 'Amos Rose',
         profileImg: amosRoseProfile,
+        bio: '',
     },
     {
         name: 'Freeman Bacon',
         profileImg: freemanBaconProfile,
+        bio: '',
     },
     {
         name: 'Elli Streifer',
         profileImg: elliStreiferProfile,
+        bio: '',
     },
     {
         name: 'Emory Roehrkasse',
         profileImg: emoryRoehrkasseProfile,
+        bio: '',
     },
 ];

@@ -7,6 +7,11 @@ import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
+
+export interface AccordionData {
+    title: string;
+    body: ReactNode;
+}
 interface AccordionItemProps {
     title: string;
     isOpen: boolean;
