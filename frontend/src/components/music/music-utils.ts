@@ -8,6 +8,8 @@ import jeffSegalProfile from 'assets/images/profiles/Jeff_Segal.png';
 import mirandaProfile from 'assets/images/profiles/Miranda.png';
 import chrisWolfesmithProfile from 'assets/images/profiles/Chris_Wolfesmith.png';
 
+import { type ProfileData } from 'components/Profile';
+
 // ─── Types ───────────────────────────────────────────────────────────────────
 
 export interface MusicianProfile {
@@ -16,11 +18,6 @@ export interface MusicianProfile {
     img: string;
     altText: string;
     bio: string;
-}
-
-export interface DJProfile {
-    name: string;
-    profileImg: string;
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
@@ -42,11 +39,24 @@ export const MUSICIAN_PROFILES: MusicianProfile[] = [
     },
 ];
 
-export const DJ_PROFILES: DJProfile[] = [
-    { name: 'Vartan Khachaturov', profileImg: vartanKhachaturovProfile },
-    { name: 'Ross "2 Drinks" Blythe', profileImg: rossBlytheProfile },
-    { name: 'Marlee', profileImg: marleeProfile },
-    { name: 'Jeff Segal', profileImg: jeffSegalProfile },
-    { name: 'Miranda', profileImg: mirandaProfile },
-    { name: 'Chris Wolfesmith', profileImg: chrisWolfesmithProfile },
+const vartanKhachaturovBio =
+    'Vartan has been dancing, DJing, teaching, and organizing long enough to have endured second and third burnouts. as a DJ, he is the undisputed king of the slow jam and the relaxed babymaker, offering hot takes and pure vibes.';
+const rossBlytheBio =
+    "Ross Blythe (Santa Fe) thinks music is great, and that you should dance to it. Often, he'll be dancing in his seat while selecting the next song. Slide some bourbon over and chat with him about what's playing!";
+const marleeBio =
+    "Marlee Litzinger started dancing at a young age, studying ballet, tap, jazz, and modern before getting hooked on blues dancing in 2014. Since joining the social dance community, she has been teaching, DJing, and organizing blues throughout California. As a DJ, you can find her jamming out to all things groovy (especially if there's some brass).";
+const jeffSegalBio =
+    'Jeff Segal has been DJing for dancers for 20 years. He is driven by a deep love of the diverse sounds of blues music and the joy of a full and hopping dance floor. He enjoys keeping people dancing into the wee hours of the morning, and sharing his love of blues artists of all stripes. ';
+const mirandaBio =
+    "Get ready for a magical journey through styles, rhythms, and energy. Miranda has a knack for finding the feeling of the room and plays to it as if it was tailored for each dancer, and she can't wait to do the same for you. ";
+const chrisWolfesmithBio =
+    "Chris has been around music and dancing of one kind or another in one form or another his entire life and loves nothing more than sharing his passion for it with others. No matter when, no matter where, and no matter what he's playing, you'll want to be there with your dance shoes on. He really can't wait for this weekend and is excited to be part of the The Get Down team this year.";
+
+export const DJ_PROFILES: ProfileData[] = [
+    { name: 'Vartan Khachaturov', profileImg: vartanKhachaturovProfile, bio: vartanKhachaturovBio },
+    { name: 'Ross "2 Drinks" Blythe', profileImg: rossBlytheProfile, bio: rossBlytheBio },
+    { name: 'Marlee', profileImg: marleeProfile, bio: marleeBio },
+    { name: 'Jeff Segal', profileImg: jeffSegalProfile, bio: jeffSegalBio },
+    { name: 'Miranda', profileImg: mirandaProfile, bio: mirandaBio },
+    { name: 'Chris Wolfesmith', profileImg: chrisWolfesmithProfile, bio: chrisWolfesmithBio },
 ];

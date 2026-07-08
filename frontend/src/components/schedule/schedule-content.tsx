@@ -1,18 +1,13 @@
-import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import styled from 'styled-components';
 import { NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
+import { type AccordionData } from 'components/AccordionItem';
 import { DISCORD_URL } from 'global/constants';
 import ScheduleTable from 'components/schedule/ScheduleTableGeneral';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
-
-export interface AccordionContent {
-    title: string;
-    body: ReactNode;
-}
 
 export interface GeneralScheduleRow {
     time: string;
@@ -124,7 +119,7 @@ const SSB_FB_EVENT_URL = 'https://www.facebook.com/p/Shimmy-Shakin-Blues-1000878
 
 const TRIPLESTEP_LINKTREE_URL = 'https://linktr.ee/the.triplestep';
 
-const THURSDAY: AccordionContent = {
+const THURSDAY: AccordionData = {
     title: 'THURSDAY 7/23',
     body: (
         <Content>
@@ -153,7 +148,7 @@ const THURSDAY: AccordionContent = {
     ),
 };
 
-const FIRDAY: AccordionContent = {
+const FIRDAY: AccordionData = {
     title: 'FRIDAY 7/24',
     body: (
         <Content>
@@ -174,7 +169,7 @@ const FIRDAY: AccordionContent = {
     ),
 };
 
-const SATURDAY: AccordionContent = {
+const SATURDAY: AccordionData = {
     title: 'SATURDAY 7/25',
     body: (
         <Content>
@@ -214,7 +209,7 @@ const SATURDAY: AccordionContent = {
     ),
 };
 
-const SUNDAY: AccordionContent = {
+const SUNDAY: AccordionData = {
     title: 'SUNDAY 7/26',
     body: (
         <Content>
@@ -243,7 +238,7 @@ const SUNDAY: AccordionContent = {
     ),
 };
 
-const MONDAY: AccordionContent = {
+const MONDAY: AccordionData = {
     title: 'MONDAY 7/27',
     body: (
         <Content>
@@ -275,7 +270,7 @@ const MONDAY: AccordionContent = {
 
 export const DAYSECTIONS = [THURSDAY, FIRDAY, SATURDAY, SUNDAY, MONDAY];
 
-export const OPEN_FLOOR_SCHEDULE: AccordionContent = {
+export const OPEN_FLOOR_SCHEDULE: AccordionData = {
     title: 'OPEN FLOOR',
     body: (
         <Content>

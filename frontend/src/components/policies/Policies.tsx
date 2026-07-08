@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import AccordionItem from 'components/AccordionItem';
+import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 import { PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
-import { type Policy, POLICIES_AND_RELEASES } from './policies-utils';
+import { POLICIES_AND_RELEASES } from './policies-content';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
@@ -19,7 +19,7 @@ function Policies() {
                 {HEADING_TEXT}
             </PageHeading>
 
-            {POLICIES_AND_RELEASES.map((policy: Policy, index) => (
+            {POLICIES_AND_RELEASES.map((policy: AccordionData, index) => (
                 <AccordionItem
                     key={index}
                     title={policy.title}

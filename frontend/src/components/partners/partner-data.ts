@@ -3,6 +3,7 @@ import freedleLogo from 'assets/images/partners/freedle_&_associates_logo.png';
 import platteRiverLogo from 'assets/images/partners/platte_river_mortgage_logo.png';
 import swivellsLogo from 'assets/images/partners/swivells_logo.png';
 import juniperGoodsLogo from 'assets/images/partners/juniper_goods _logo.png';
+import devonRowlandPhotographyLogo from 'assets/images/partners/devon_rowland_photography.png';
 import bbqLogo from 'assets/images/partners/big_belly_brothers_bbq_logo.png';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
@@ -45,9 +46,9 @@ export const PARTNERS_LIST: PartnerData[] = [
     },
     {
         name: 'Swivells Dance Shoes',
-        url: 'https://swivells.com/en-us',
+        url: 'https://swivells.com/en?bg_ref=1LN3Cgq6a9',
         img: swivellsLogo,
-        description_1: 'Swing dancing shoes for the city.',
+        description_1: 'Swivells, ultra-comfortable swing dance shoes.',
         description_2:
             'Visit our Try-on Shoe Stand at The Get Down on Saturday 7/25 from 10am-2pm.',
         description_3: 'Use code THEGETDOWN15 to get $15 off.',
@@ -59,6 +60,15 @@ export const PARTNERS_LIST: PartnerData[] = [
         description_1: 'A boutique of small, slow, considered things.',
         description_2:
             'Grab a complimentary cup of coffee and visit our pop-up boutique at The Get Down on Saturday 7/25 from 10am-2pm.',
+    },
+    {
+        name: 'Devon Rowland Photography',
+        url: 'https://devonrowland.com/',
+        img: devonRowlandPhotographyLogo,
+        description_1:
+            'Devon has been dancing and photographing dance events across the country for more than a decade.',
+        description_2:
+            "They'll be snapping photos all throughout the weekend, and will have hi-res copies available for sale for all attendees!",
     },
     {
         name: 'Big Belly Brothers BBQ',

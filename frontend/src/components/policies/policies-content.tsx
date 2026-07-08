@@ -1,15 +1,8 @@
-import type { ReactNode } from 'react';
 import styled from 'styled-components';
 import { NeonText } from 'global/Styles';
+import { type AccordionData } from 'components/AccordionItem';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-
-// ─── Types ───────────────────────────────────────────────────────────────────
-
-export interface Policy {
-    title: string;
-    body: ReactNode;
-}
 
 // ─── Styled Components ────────────────────────────────────────────────────────
 
@@ -33,7 +26,7 @@ const ContentText = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const CODE_OF_CONDUCT: Policy = {
+const CODE_OF_CONDUCT: AccordionData = {
     title: 'CODE OF CONDUCT',
     body: (
         <Content>
@@ -95,7 +88,7 @@ const CODE_OF_CONDUCT: Policy = {
     ),
 };
 
-const GENERAL_RELEASES: Policy = {
+const GENERAL_RELEASES: AccordionData = {
     title: 'GENERAL RELEASES',
     body: (
         <Content>
@@ -171,7 +164,7 @@ const GENERAL_RELEASES: Policy = {
     ),
 };
 
-const ILLNESS_AND_SAFETY: Policy = {
+const ILLNESS_AND_SAFETY: AccordionData = {
     title: 'ILLNESS SAFETY POLICY',
     body: (
         <Content>
@@ -211,7 +204,7 @@ const ILLNESS_AND_SAFETY: Policy = {
     ),
 };
 
-const SCENT: Policy = {
+const SCENT: AccordionData = {
     title: 'SCENT POLICY',
     body: (
         <Content>
@@ -225,7 +218,7 @@ const SCENT: Policy = {
     ),
 };
 
-const REFUNDS: Policy = {
+const REFUNDS: AccordionData = {
     title: 'REFUND POLICY',
     body: (
         <Content>
@@ -250,7 +243,7 @@ const REFUNDS: Policy = {
     ),
 };
 
-export const POLICIES_AND_RELEASES: Policy[] = [
+export const POLICIES_AND_RELEASES: AccordionData[] = [
     GENERAL_RELEASES,
     CODE_OF_CONDUCT,
     ILLNESS_AND_SAFETY,
