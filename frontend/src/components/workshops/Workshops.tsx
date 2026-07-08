@@ -1,7 +1,7 @@
-import { type ReactNode, useState } from 'react';
+import { useState } from 'react';
 import styled from 'styled-components';
 import { Download } from 'lucide-react';
-import AccordionItem from 'components/AccordionItem';
+import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 import ClassScheduleTable from './ScheduleTableClasses';
 import ClassDescriptions from './ClassDescriptions';
 import { NeonButton } from 'components/Button';
@@ -10,14 +10,7 @@ import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import { handleDownload } from 'global/utils';
-import workshopScheduleImg from 'assets/images/downloadables/downloadable_workshop_schedule.jpg';
-
-// ─── Types ───────────────────────────────────────────────────────────────────
-
-export interface AccordionInfo {
-    title: string;
-    body: ReactNode;
-}
+import workshopScheduleImg from 'assets/images/downloadables/downloadable_workshop_schedule.png';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
@@ -117,7 +110,7 @@ const WORKSHOPS_DESCRIPTION_TEXT_1 =
 const WORKSHOPS_DESCRIPTION_TEXT_2 =
     'Come to the Git Gud workshops ready to learn, connect, and dance straight into the party.';
 
-const CLASS_LEVELS_INFO: AccordionInfo = {
+const CLASS_LEVELS_INFO: AccordionData = {
     title: 'Class Level Descriptions',
     body: (
         <Content>

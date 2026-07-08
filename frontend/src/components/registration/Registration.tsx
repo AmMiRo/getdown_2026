@@ -3,15 +3,9 @@ import styled, { css } from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import {
-    type Pass,
-    type PassList,
-    type SpecialtyPassInfo,
-    SPECIALTY_PASSES,
-    ALL_PASSES_LISTS,
-} from './registration-utils';
+import { type Pass, type PassList, SPECIALTY_PASSES, ALL_PASSES_LISTS } from './registration-utils';
 import RegistrationCTA from 'components/RegisterCTA';
-import AccordionItem from 'components/AccordionItem';
+import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
@@ -38,7 +32,7 @@ function Registration() {
             <Heading color={Colors.pink}>{HEADING_TEXT}</Heading>
 
             <AccordionsWrapper>
-                {SPECIALTY_PASSES.map((specialtyPassInfo: SpecialtyPassInfo, index) => (
+                {SPECIALTY_PASSES.map((specialtyPassInfo: AccordionData, index) => (
                     <AccordionItem
                         key={index}
                         title={specialtyPassInfo.title}
@@ -197,7 +191,7 @@ const PassTypeContent = styled.div`
     flex-direction: column;
 `;
 
-const PassTopContentText = styled(NeonText)<{ $isDiscontinued: boolean }>`
+const PassTopContentText = styled(NeonText)<{ $isDiscontinued?: boolean }>`
     font-family: ${Fonts.chivo};
     font-size: 1.8rem;
     line-height: 2rem;
@@ -209,7 +203,7 @@ const PassTopContentText = styled(NeonText)<{ $isDiscontinued: boolean }>`
         `}
 `;
 
-const PassDescription = styled.p<{ $isDiscontinued: boolean }>`
+const PassDescription = styled.p<{ $isDiscontinued?: boolean }>`
     color: ${Colors.white};
     font-family: ${Fonts.chivo};
     font-size: 1.6rem;

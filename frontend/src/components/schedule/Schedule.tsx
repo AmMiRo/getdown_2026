@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import styled from 'styled-components';
 import { Download } from 'lucide-react';
-import AccordionItem from 'components/AccordionItem';
+import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 import { NeonButton } from 'components/Button';
-import { type AccordionContent, DAYSECTIONS, OPEN_FLOOR_SCHEDULE } from './schedule-content';
+import { DAYSECTIONS, OPEN_FLOOR_SCHEDULE } from './schedule-content';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import { handleDownload } from 'global/utils';
-import workshopScheduleImg from 'assets/images/downloadables/downloadable_workshop_schedule.jpg';
+import workshopScheduleImg from 'assets/images/downloadables/downloadable_workshop_schedule.png';
 import weekendScheduleImg from 'assets/images/downloadables/downloadable_weekend_schedule.jpg';
 
 // ─── Components ──────────────────────────────────────────────────────────────
@@ -54,7 +54,7 @@ function Schedule() {
 
             <AccordionSeparator />
 
-            {DAYSECTIONS.map((day: AccordionContent, index) => (
+            {DAYSECTIONS.map((day: AccordionData, index) => (
                 <AccordionItem
                     key={index}
                     title={day.title}

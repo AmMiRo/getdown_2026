@@ -2,12 +2,10 @@ import styled from 'styled-components';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import {
-    type MusicianProfile,
-    MUSICIAN_PROFILES,
-    type DJProfile,
-    DJ_PROFILES,
-} from './music-utils';
+import Profile, { type ProfileData } from 'components/Profile';
+import { type MusicianProfile, MUSICIAN_PROFILES, DJ_PROFILES } from './music-utils';
+
+// ─── Components ──────────────────────────────────────────────────────────────
 
 function Music() {
     return (
@@ -31,8 +29,8 @@ function Music() {
             <TitleText color={Colors.orange}>{DJS_TEXT}</TitleText>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
-                {DJ_PROFILES.map((profile: DJProfile, index) => (
-                    <DJ key={index} name={profile.name} profileImg={profile.profileImg} />
+                {DJ_PROFILES.map((profile: ProfileData, index) => (
+                    <Profile key={index} profile={profile} isModalProfile={true} />
                 ))}
             </ProfileGroupWrapper>
         </PageWrapper>
@@ -56,17 +54,6 @@ function Musician(props: MusicianProfile) {
             <MusicianImg src={img} alt={altText} />
             <MusicianBio>{bio}</MusicianBio>
         </MusicianWrapper>
-    );
-}
-
-function DJ(props: DJProfile) {
-    const { name, profileImg } = props;
-
-    return (
-        <ProfileWrapper>
-            <ProfileName>{name}</ProfileName>
-            <ProfileImg src={profileImg} alt={`Picture of ${name}`} />
-        </ProfileWrapper>
     );
 }
 
@@ -124,29 +111,9 @@ const ProfileGroupWrapper = styled.div`
     flex-wrap: wrap;
     justify-content: space-around;
     margin-top: 3rem;
-    max-width: 46rem;
+    max-width: 50rem;
     padding: 0 1rem;
     width: 100%;
-`;
-
-const ProfileWrapper = styled.div`
-    align-items: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    margin: 2rem 0rem;
-    width: 14rem;
-`;
-
-const ProfileImg = styled.img`
-    width: 100%;
-`;
-
-const ProfileName = styled.p`
-    color: ${Colors.white};
-    font-family: ${Fonts.chivo};
-    font-size: 1rem;
-    text-transform: uppercase;
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
