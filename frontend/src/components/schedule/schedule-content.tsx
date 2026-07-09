@@ -57,7 +57,7 @@ const ContentTextLink = styled(Link)`
 const FRIDAY_EVENING_SCHEDULE: GeneralScheduleRow[] = [
     { time: '7:30 - 8pm', description: 'Intro Lesson with Joe and Katrina' },
     { time: '8pm - 2am', description: 'Mile High Blues Farewell Party' },
-    { time: '8pm', description: 'Welcome Party with DJ Vartan' },
+    { time: '8pm', description: 'Welcome Party' },
     { time: '9pm', description: 'Rex Peoples & XFactr 1st set' },
     { time: '10pm', description: 'Instructor Demo' },
     { time: '10:15pm', description: 'Rex Peoples & XFactr 2nd set' },
