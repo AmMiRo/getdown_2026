@@ -23,8 +23,7 @@ function Parties() {
                     time={party.time}
                     location={party.location}
                     music={party.music}
-                    description={party.description}
-                    additionalDescription={party.additionalDescription}
+                    descriptions={party.descriptions}
                     dress={party.dress}
                 />
             ))}
@@ -33,7 +32,7 @@ function Parties() {
 }
 
 function Party(props: PartyData) {
-    const { day, theme, time, location, music, description, additionalDescription, dress } = props;
+    const { day, theme, time, location, music, descriptions, dress } = props;
 
     return (
         <>
@@ -44,8 +43,9 @@ function Party(props: PartyData) {
             <InfoTextLink to={'/talent/music'} style={{ marginBottom: '2.4rem' }}>
                 {music}
             </InfoTextLink>
-            <InfoText>{description}</InfoText>
-            {additionalDescription && <InfoText>{additionalDescription}</InfoText>}
+            {descriptions.map((description: string, index) => (
+                <InfoText key={index}>{description}</InfoText>
+            ))}
             {dress && (
                 <>
                     <InfoText>{FIT_INSPO_TEXT_1}</InfoText>
