@@ -16,8 +16,8 @@ function ScheduleTable({ rows }: Props) {
         <TableWrapper>
             <StyledTable>
                 <tbody>
-                    {rows.map((row: GeneralScheduleRow) => (
-                        <TableRow key={row.time}>
+                    {rows.map((row: GeneralScheduleRow, index) => (
+                        <TableRow key={index}>
                             <TimeCell>{row.time}</TimeCell>
                             <DescriptionCell>{row.description}</DescriptionCell>
                         </TableRow>
