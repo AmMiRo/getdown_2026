@@ -27,7 +27,7 @@ const adamWilkersonBio =
 const jennySowdenBio =
     "Jenny Sowden (she/they) is a multi award winning, full-time, international dance instructor based in NYC where she's the founder of Brooklyn Swings (Swing & Blues dance school). She's trained and taught dance for over 30 years, with training in 34 styles of movement. Find Jenny DJing, Leading, Following, Organizing, with a whiskey or at JennySowden.com";
 
-const timOneilBio =
+const timOneillBio =
     "Tim O'Neill started dancing in 1997 and couldn't stop! He has studied and taught Blues, Lindy, Ballroom, and Argentine Tango and has written two academic theses for a Masters in Sociology on social dynamics and body language observed in dance venues. Since 2009 he has trained and taught at the biggest Blues Dance events in the world and has over a dozen Blues competition titles to his name. Tim believes the best way to dance is to have fun, and learning dance enhances that ability. When taking Tim's classes expect to laugh, have fun, be entertained, and learn—a lot. And be sure to ask him to dance!";
 
 const JaeWilsonBio =
@@ -62,9 +62,9 @@ export const INSTRUCTOR_PROFILES: InstructorProfile[] = [
         bio: jennySowdenBio,
     },
     {
-        name: "Tim O'Neil",
+        name: "Tim O'Neill",
         profileImg: timOneilProfile,
-        bio: timOneilBio,
+        bio: timOneillBio,
     },
     {
         name: 'Jae Wilson',
