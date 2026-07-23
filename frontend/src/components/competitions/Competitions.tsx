@@ -8,7 +8,10 @@ import { type Comp, COMPS } from './competitions-utils';
 function Competitions() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>COMPETITIONS</PageHeading>
+            <InfoText style={{ maxWidth: '40rem', marginTop: '2rem' }}>
+                Registration for both competitions closes Saturday 7/25 at 2 pm.
+            </InfoText>
 
             <RegistrationCTA />
 
@@ -63,9 +66,5 @@ const InfoText = styled.p`
     margin-top: 1rem;
     text-align: center;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'COMPETITIONS';
 
 export default Competitions;
