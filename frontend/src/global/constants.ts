@@ -1,6 +1,6 @@
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-export const DISCORD_URL = 'https://discord.gg/dj2Qg7pe6';
+export const DISCORD_URL = 'https://discord.gg/T8XUjyPQyy';
 
 export const TICKET_TAILOR_REGISTRATION_URL =
     'https://www.tickettailor.com/events/thetriplestep/2102975';
