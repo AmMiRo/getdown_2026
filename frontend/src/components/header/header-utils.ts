@@ -40,7 +40,6 @@ export const NAV_LINKS: NavLink[] = [
     {
         label: 'About',
         dropdown: [
-            // { label: 'Org', path: '/about/org' },
             { label: 'Crew', path: '/about/crew' },
             { label: 'Policies', path: '/about/policies' },
             { label: 'FAQ', path: '/about/faq' },

@@ -10,10 +10,10 @@ import sizeChartJacket from 'assets/images/merch/size_chart_jacket.jpg';
 function Merch() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>MERCH</PageHeading>
 
-            <MerchInfoText color={Colors.pink}>{MERCH_INFO_TEXT_1}</MerchInfoText>
-            <MerchInfoSubtext>{MERCH_INFO_TEXT_2}</MerchInfoSubtext>
+            <MerchInfoText color={Colors.pink}>MERCH ORDERS HAVE CLOSED</MerchInfoText>
+            <MerchInfoSubtext>A limited inventory will be available at the event.</MerchInfoSubtext>
 
             <MerchListWrapper>
                 {MERCH_LIST.map((merchItem: MerchItemData, index) => (
@@ -34,11 +34,16 @@ function Merch() {
                 color={Colors.orange}
                 style={{ height: 'auto', marginTop: '5rem' }}
             >
-                {SIZE_CHART_TITLE}
+                SIZING CHART FOR BOMBER JACKETS
             </MerchTitleText>
-            <MerchSubTitle style={{ marginTop: '2rem' }}>{SIZE_CHART_SUBTITLE_1}</MerchSubTitle>
-            <MerchSubTitle>{SIZE_CHART_SUBTITLE_2}</MerchSubTitle>
-            <SizeChartImg src={sizeChartJacket} alt={SIZE_CHART_ALT_TEXT} />
+            <MerchSubTitle style={{ marginTop: '2rem' }}>
+                THERE IS NO DIFFERENCE IN FIT OR STYLE BETWEEN "MEN" AND "WOMEN" SIZES
+            </MerchSubTitle>
+            <MerchSubTitle>(SIZE REFERENCE PROVIDED BY MANUFACTURER)</MerchSubTitle>
+            <SizeChartImg
+                src={sizeChartJacket}
+                alt={'Image of a sizing chart for the bomber jackets'}
+            />
         </PageWrapper>
     );
 }
@@ -151,22 +156,5 @@ const SizeChartImg = styled.img`
     max-width: 100%;
     padding: 1rem;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'MERCH';
-
-const MERCH_INFO_TEXT_1 = 'MERCH ORDERS HAVE CLOSED';
-
-const MERCH_INFO_TEXT_2 = 'A limited inventory will be available at the event.';
-
-const SIZE_CHART_TITLE = 'SIZING CHART FOR BOMBER JACKETS';
-
-const SIZE_CHART_SUBTITLE_1 =
-    'THERE IS NO DIFFERENCE IN FIT OR STYLE BETWEEN "MEN" AND "WOMEN" sizes';
-
-const SIZE_CHART_SUBTITLE_2 = '(SIZE REFERENCE PROVIDED BY MANUFACTURER)';
-
-const SIZE_CHART_ALT_TEXT = 'Image of a sizing chart for the bomber jackets';
 
 export default Merch;

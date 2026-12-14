@@ -5,7 +5,7 @@ import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 import ClassScheduleTable from './ScheduleTableClasses';
 import ClassDescriptions from './ClassDescriptions';
 import { NeonButton } from 'components/Button';
-import { SATURDAY_CLASSES, SUNDAY_CLASSES } from './workshop-utils';
+import { SATURDAY_CLASSES, SUNDAY_CLASSES } from './workshop-content';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
@@ -21,9 +21,16 @@ function Workshops() {
         <PageWrapper>
             <PageHeading color={Colors.pink}>Git Gud Workshops</PageHeading>
 
-            <InfoText>{WORKSHOPS_DESCRIPTION_TEXT_1}</InfoText>
+            <InfoText>
+                At The Get Down, every class is designed to get you ready for the party. Expect a
+                curriculum built around creativity, musicality, and the kind of partnered connection
+                and collaboration that makes dancing the Blues so special.
+            </InfoText>
 
-            <InfoText style={{ marginTop: '0' }}>{WORKSHOPS_DESCRIPTION_TEXT_2}</InfoText>
+            <InfoText style={{ marginTop: '0' }}>
+                Come to the Git Gud workshops ready to learn, connect, and dance straight into the
+                party.
+            </InfoText>
 
             <AccordionItem
                 title={CLASS_LEVELS_INFO.title}
@@ -103,12 +110,6 @@ const ContentText = styled.p`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-
-const WORKSHOPS_DESCRIPTION_TEXT_1 =
-    'At The Get Down, every class is designed to get you ready for the party. Expect a curriculum built around creativity, musicality, and the kind of partnered connection and collaboration that makes dancing the Blues so special.';
-
-const WORKSHOPS_DESCRIPTION_TEXT_2 =
-    'Come to the Git Gud workshops ready to learn, connect, and dance straight into the party.';
 
 const CLASS_LEVELS_INFO: AccordionData = {
     title: 'Class Level Descriptions',

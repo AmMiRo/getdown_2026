@@ -9,11 +9,14 @@ import MailChimpForm from './MailchimpEmbeddedForm';
 function RemindersForm() {
     return (
         <RemindersWrapper id="get-reminders-section">
-            <RemindersHeader color={Colors.navy}>{HEADING_TEXT}</RemindersHeader>
+            <RemindersHeader color={Colors.navy}>GET REMINDERS</RemindersHeader>
 
             <ReminderSubHeadingWrapper>
-                <RemindersSubheader>{SUBHEADING_TEXT_1}</RemindersSubheader>
-                <RemindersSubheader>{SUBHEADING_TEXT_2}</RemindersSubheader>
+                <RemindersSubheader>
+                    JUST FOR THE BIG STUFF LIKE THE FLASH SALE, REGISTRATION DEADLINES, AND
+                    KNOW-BEFORE-YOU GO COMMS
+                </RemindersSubheader>
+                <RemindersSubheader>(1-3 COMMS PER MONTH)</RemindersSubheader>
             </ReminderSubHeadingWrapper>
 
             <EmbeddedFormWrapper>
@@ -67,14 +70,5 @@ const EmbeddedFormWrapper = styled.div`
     max-width: 60rem;
     width: 100%;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'GET REMINDERS';
-
-const SUBHEADING_TEXT_1 =
-    'JUST FOR THE BIG STUFF LIKE THE FLASH SALE, REGISTRATION DEADLINES, AND KNOW-BEFORE-YOU GO COMMS';
-
-const SUBHEADING_TEXT_2 = '(1-3 COMMS PER MONTH)';
 
 export default RemindersForm;

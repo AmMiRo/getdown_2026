@@ -10,9 +10,9 @@ import { NeonButton } from 'components/Button';
 function ConnectTemp() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>CONNECT</PageHeading>
 
-            <ContextText color={Colors.orange}>{SOCIALS_TEXT}</ContextText>
+            <ContextText color={Colors.orange}>Find us on:</ContextText>
             <SocialLinksWrapper>
                 {SOCIAL_ICONS.map((link: SocialIcon, index) => (
                     <SocialsLink
@@ -52,7 +52,7 @@ function ConnectTemp() {
                 Reporting Form
             </ContactButton>
 
-            <ContextText color={Colors.orange}>{MESSAGE_US_TEXT}</ContextText>
+            <ContextText color={Colors.orange}>Hit us up at:</ContextText>
             <PlainText>{EMAIL}</PlainText>
         </PageWrapper>
     );
@@ -105,12 +105,6 @@ const ContactButton = styled(NeonButton)`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'CONNECT';
-
-const SOCIALS_TEXT = 'Find us on:';
-
-const MESSAGE_US_TEXT = 'Hit us up at:';
 
 const EMAIL = 'thetriplestep@gmail.com';
 

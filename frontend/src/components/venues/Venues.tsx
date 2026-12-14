@@ -19,7 +19,7 @@ interface VenueDetails {
 function Venues() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>THE VENUES</PageHeading>
             {VENUES.map((venue: VenueDetails, index) => (
                 <Venue
                     key={index}
@@ -84,8 +84,6 @@ const InfoText = styled.p`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'VENUES';
 
 const AVALON_BALLROOM_URL = 'https://boulderdance.org/';
 

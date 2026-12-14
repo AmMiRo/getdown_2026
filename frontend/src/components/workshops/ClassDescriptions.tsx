@@ -3,7 +3,7 @@ import {
     type ClassDescription,
     CLASS_DESCRIPTIONS,
     INSTRUCTOR_PROFILES_BY_NAME,
-} from './workshop-utils';
+} from './workshop-content';
 import { NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
