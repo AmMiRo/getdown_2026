@@ -12,15 +12,15 @@ import tgdLogo from 'assets/images/TGD_logo_full.png';
 function EventOverview() {
     return (
         <EventOverviewSectionWrapper>
-            <TriplestepPresentsText>{TRIPLE_STEP_PRESENTS_TEXT}</TriplestepPresentsText>
+            <TriplestepPresentsText>THE TRIPLESTEP PRESENTS</TriplestepPresentsText>
 
-            <TGDLogoImg src={tgdLogo} alt={TGD_LOGO_ALT_TEXT} />
+            <TGDLogoImg src={tgdLogo} alt={'The Get Down'} />
 
-            <EventDesctiptionText>{EVENT_DESCRIPTION_TEXT}</EventDesctiptionText>
+            <EventDesctiptionText>BLUES DANCE PARTY WEEKEND</EventDesctiptionText>
 
-            <WhenAndWhereText>{WHEN_AND_WHERE_TEXT}</WhenAndWhereText>
+            <WhenAndWhereText>JULY 24-26 | BOULDER, CO</WhenAndWhereText>
 
-            <VenueText>{VENUE_TEXT}</VenueText>
+            <VenueText>THE AVALON BALLROOM</VenueText>
 
             <SocialsLinksWrapper>
                 {SOCIAL_ICONS.map((linkData: SocialIcon) => (
@@ -111,17 +111,5 @@ const LogoImg = styled.img`
     height: 4rem;
     margin: 0;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const TRIPLE_STEP_PRESENTS_TEXT = 'THE TRIPLESTEP PRESENTS';
-
-const TGD_LOGO_ALT_TEXT = 'The Get Down';
-
-const EVENT_DESCRIPTION_TEXT = 'BLUES DANCE PARTY WEEKEND';
-
-const WHEN_AND_WHERE_TEXT = 'JULY 24-26 | BOULDER, CO';
-
-const VENUE_TEXT = 'THE AVALON BALLROOM';
 
 export default EventOverview;

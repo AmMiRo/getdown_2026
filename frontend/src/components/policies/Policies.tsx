@@ -16,7 +16,7 @@ function Policies() {
     return (
         <PageWrapper>
             <PageHeading style={{ marginBottom: '3rem' }} color={Colors.pink}>
-                {HEADING_TEXT}
+                POLICIES
             </PageHeading>
 
             {POLICIES_AND_RELEASES.map((policy: AccordionData, index) => (
@@ -31,9 +31,5 @@ function Policies() {
         </PageWrapper>
     );
 }
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'POLICIES';
 
 export default Policies;

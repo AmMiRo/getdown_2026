@@ -2,7 +2,7 @@ import styled from 'styled-components';
 import { PageWrapper } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { type PartnerData, PARTNERS_LIST } from './partner-data';
+import { type PartnerData, PARTNERS_LIST } from './partner-content';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 

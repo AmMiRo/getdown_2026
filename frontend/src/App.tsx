@@ -10,7 +10,6 @@ import Competitions from 'components/competitions';
 import Schedule from 'components/schedule';
 import Venues from 'components/venues';
 import Partners from 'components/partners';
-import Organization from 'components/organization';
 import Crew from 'components/crew';
 import Policies from 'components/policies';
 import FAQ from 'components/faq';
@@ -38,7 +37,6 @@ function App() {
                 <Route path="/venues" element={<Venues />} />
                 <Route path="/housing" element={<Housing />} />
                 <Route path="/partners" element={<Partners />} />
-                <Route path="/about/org" element={<Organization />} />
                 <Route path="/about/crew" element={<Crew />} />
                 <Route path="/about/policies" element={<Policies />} />
                 <Route path="/about/faq" element={<FAQ />} />

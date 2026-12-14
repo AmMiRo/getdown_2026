@@ -10,7 +10,7 @@ import Profile, { type ProfileData } from 'components/Profile';
 function Instructors() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{INSTRUCTOR_HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>INSTRUCTORS</PageHeading>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
                 {INSTRUCTOR_PROFILES.map((profile: ProfileData, index) => (
@@ -33,9 +33,5 @@ const ProfileGroupWrapper = styled.div`
     padding: 0 1rem;
     width: 100%;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const INSTRUCTOR_HEADING_TEXT = 'INSTRUCTORS';
 
 export default Instructors;

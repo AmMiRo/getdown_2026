@@ -3,7 +3,12 @@ import styled, { css } from 'styled-components';
 import { NeonText, PageWrapper, PageHeading } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { type Pass, type PassList, SPECIALTY_PASSES, ALL_PASSES_LISTS } from './registration-utils';
+import {
+    type Pass,
+    type PassList,
+    SPECIALTY_PASSES,
+    ALL_PASSES_LISTS,
+} from './registration-content';
 import RegistrationCTA from 'components/RegisterCTA';
 import AccordionItem, { type AccordionData } from 'components/AccordionItem';
 

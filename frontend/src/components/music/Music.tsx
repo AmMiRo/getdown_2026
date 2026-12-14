@@ -3,16 +3,16 @@ import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 import Profile, { type ProfileData } from 'components/Profile';
-import { type MusicianProfile, MUSICIAN_PROFILES, DJ_PROFILES } from './music-utils';
+import { type MusicianProfile, MUSICIAN_PROFILES, DJ_PROFILES } from './music-content';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
 function Music() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>MUSIC</PageHeading>
 
-            <TitleText color={Colors.orange}>{LIVE_MUSIC_TEXT}</TitleText>
+            <TitleText color={Colors.orange}>LIVE MUSIC</TitleText>
             <MusicianListWrapper>
                 {MUSICIAN_PROFILES.map((musician: MusicianProfile, index) => (
                     <Musician
@@ -26,7 +26,7 @@ function Music() {
                 ))}
             </MusicianListWrapper>
 
-            <TitleText color={Colors.orange}>{DJS_TEXT}</TitleText>
+            <TitleText color={Colors.orange}>DJs</TitleText>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
                 {DJ_PROFILES.map((profile: ProfileData, index) => (
@@ -115,13 +115,5 @@ const ProfileGroupWrapper = styled.div`
     padding: 0 1rem;
     width: 100%;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'MUSIC';
-
-const LIVE_MUSIC_TEXT = 'LIVE MUSIC';
-
-const DJS_TEXT = 'DJs';
 
 export default Music;

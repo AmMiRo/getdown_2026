@@ -20,22 +20,36 @@ function MHBLanding() {
             <EventOverview />
 
             <ContentWrapper>
-                <AnnouncementText>{ANNOUNCEMENT_TEXT}</AnnouncementText>
+                <AnnouncementText>
+                    During the Friday night party of The Get Down, it is our honor to host the
+                </AnnouncementText>
                 <AnnouncementText style={{ fontWeight: '600', margin: '0' }}>
-                    {MHB_PARTY_TEXT}
+                    MILE HIGH BLUES FAREWELL PARTY.
                 </AnnouncementText>
 
-                <WhiteInfoText style={{ marginTop: '2rem' }}>{INFO_TEXT_1}</WhiteInfoText>
-                <WhiteInfoText style={{ marginTop: '2rem' }}>{INFO_TEXT_2}</WhiteInfoText>
+                <WhiteInfoText style={{ marginTop: '2rem' }}>
+                    Mile High Blues has been the premier Blues dancing event in Colorado for over 15
+                    years, and we are so grateful to celebrate the stories and legacies with them at
+                    the close of this chapter.
+                </WhiteInfoText>
+                <WhiteInfoText style={{ marginTop: '2rem' }}>
+                    A message from our friends at Mile High Blues, and more details regarding the
+                    Farewell!
+                </WhiteInfoText>
 
                 <MHBWindowWrapper>
-                    <MHBBannerImg src={mhbEventBanner} alt={MHB_BANNER_ALT_TEXT} />
+                    <MHBBannerImg
+                        src={mhbEventBanner}
+                        alt={
+                            'A banner image with musicians playing and people dancing with text that reads: "Mile High Blues Farewell Party July 24, 2026 At The Get Down'
+                        }
+                    />
 
                     <MHBWindowContentWrapper>
-                        <BlackInfoText>{INFO_TEXT_3}</BlackInfoText>
+                        <BlackInfoText>Hey there, Blues dancers!</BlackInfoText>
 
                         <BlackInfoText>
-                            {INFO_TEXT_4}
+                            I want to invite you to dance with me one last time at my{' '}
                             <BlackInfoText
                                 style={{ margin: '0' }}
                                 as={'a'}
@@ -43,12 +57,12 @@ function MHBLanding() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                {PARTY_LINK_TEXT}
+                                Farewell Party.
                             </BlackInfoText>
                         </BlackInfoText>
 
                         <BlackInfoText>
-                            {INFO_TEXT_5}
+                            On Friday, July 24, join me at{' '}
                             <BlackInfoText
                                 style={{ margin: '0' }}
                                 as={'a'}
@@ -56,12 +70,14 @@ function MHBLanding() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                {MHB_PARTY_NAME_TEXT}
+                                Mile High Blues Farewell Party: Celebrating Stories and Legacy at
+                                The Get Down
                             </BlackInfoText>
-                            {INFO_TEXT_6}
+                            . My friends at the new Blues weekender in town: The Get Down invited us
+                            to celebrate with them.
                         </BlackInfoText>
 
-                        <BlackInfoText>{INFO_TEXT_7}</BlackInfoText>
+                        <BlackInfoText>Make sure you:</BlackInfoText>
                         <BulletPoint
                             body={
                                 <BulletText>
@@ -72,16 +88,17 @@ function MHBLanding() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        {GET_YOUR_TICKETS_TEXT}
+                                        Get your tickets
                                     </BulletText>
-                                    {BULLET_TEXT_1}
+                                    {' - '}you can purchase the Farewell party as an individual
+                                    ticket, or as part of the full Get Down weekend
                                 </BulletText>
                             }
                         />
                         <BulletPoint
                             body={
                                 <BulletText>
-                                    {BULLET_TEXT_2}
+                                    Hit going on the{' '}
                                     <BulletText
                                         style={{ margin: '0' }}
                                         as={'a'}
@@ -89,15 +106,15 @@ function MHBLanding() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        {FB_EVENT_TEXT}
-                                    </BulletText>
-                                    {BULLET_TEXT_3}
+                                        FB Event
+                                    </BulletText>{' '}
+                                    and invite your friends!
                                 </BulletText>
                             }
                         />
 
                         <BlackInfoText style={{ fontWeight: '600', marginBottom: '4rem' }}>
-                            {INFO_TEXT_8}
+                            Let's make this Farewell a night to remember!
                         </BlackInfoText>
                     </MHBWindowContentWrapper>
                 </MHBWindowWrapper>
@@ -192,50 +209,5 @@ const BulletText = styled(BlackInfoText)`
     margin-top: 1rem;
     width: auto;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const ANNOUNCEMENT_TEXT =
-    'During the Friday night party of The Get Down, it is our honor to host the';
-
-const MHB_PARTY_TEXT = 'MILE HIGH BLUES FAREWELL PARTY.';
-
-const INFO_TEXT_1 =
-    'Mile High Blues has been the premier Blues dancing event in Colorado for over 15 years, and we are so grateful to celebrate the stories and legacies with them at the close of this chapter.';
-
-const INFO_TEXT_2 =
-    'A message from our friends at Mile High Blues, and more details regarding the Farewell!';
-
-const MHB_BANNER_ALT_TEXT =
-    'A banner image with musicians playing and people dancing with text that reads: "Mile High Blues Farewell Party July 24, 2026 At The Get Down';
-
-const INFO_TEXT_3 = 'Hey there, Blues dancers!';
-
-const INFO_TEXT_4 = 'I want to invite you to dance with me one last time at my ';
-
-const PARTY_LINK_TEXT = 'Farewell Party.';
-
-const INFO_TEXT_5 = 'On Friday, July 24, join me at ';
-
-const MHB_PARTY_NAME_TEXT =
-    'Mile High Blues Farewell Party: Celebrating Stories and Legacy at The Get Down';
-
-const INFO_TEXT_6 =
-    '. My friends at the new Blues weekender in town: The Get Down invited us to celebrate with them.';
-
-const INFO_TEXT_7 = 'Make sure you:';
-
-const GET_YOUR_TICKETS_TEXT = 'Get your tickets';
-
-const BULLET_TEXT_1 =
-    ' - you can purchase the Farewell party as an individual ticket, or as part of the full Get Down weekend';
-
-const BULLET_TEXT_2 = 'Hit going on the ';
-
-const FB_EVENT_TEXT = 'FB Event';
-
-const BULLET_TEXT_3 = ' and invite your friends!';
-
-const INFO_TEXT_8 = "Let's make this Farewell a night to remember!";
 
 export default MHBLanding;

@@ -24,7 +24,7 @@ function Schedule() {
 
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{SCHEDULE_TITLE_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>THE SCHEDULE</PageHeading>
 
             <SubHeadingText color={Colors.orange}>Download Schedules:</SubHeadingText>
 
@@ -101,9 +101,5 @@ const DownloadButton = styled(NeonButton)`
 const AccordionSeparator = styled.div`
     height: 3rem;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const SCHEDULE_TITLE_TEXT = 'THE SCHEDULE';
 
 export default Schedule;

@@ -1,14 +1,12 @@
 import styled from 'styled-components';
-import { FAQS } from './faq-utils';
-import { PageHeading, PageSubHeading, PageWrapper, NeonText } from 'global/Styles';
+import { PageHeading, PageWrapper, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 
 function FAQ() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{SCHEDULE_TITLE_TEXT}</PageHeading>
-            <PageSubHeading>{SCHEDULE_SUBTITLE_TEXT}</PageSubHeading>
+            <PageHeading color={Colors.pink}>THE FAQ's</PageHeading>
             <FAQsWrapper>
                 {FAQS.map((qAndA: string[], index) => (
                     <QAndAWrapper key={index}>
@@ -66,8 +64,14 @@ const AnswerText = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const SCHEDULE_TITLE_TEXT = "THE FAQ's";
-
-const SCHEDULE_SUBTITLE_TEXT = '(SO FAR...)';
+const FAQS: string[][] = [
+    ['Will there be comps?', 'YES - a strictly and a mix-n-match.'],
+    ['Will we be dressing up?', "ALSO YES - keep your eyes open for each night's theme."],
+    [
+        'What about housing/lodging?',
+        'We will have a room block with a hotel near The Avalon Ballroom. Check the "HOUSING" page for more details.',
+    ],
+    ['Why are you throwing this event?', 'We love the blues, and we wanna party with you!'],
+];
 
 export default FAQ;
