@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { type ScheduleRow, type ClassInfo } from './workshop-utils';
+import { type ScheduleRow, type ClassInfo } from './workshop-content';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
 

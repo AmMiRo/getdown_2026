@@ -1,3 +1,3 @@
-import ConnectTemp from './ConnectTemp';
+import Connect from './Connect';
 
-export default ConnectTemp;
+export default Connect;

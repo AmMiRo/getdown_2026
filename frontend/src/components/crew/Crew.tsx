@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { ORGANIZER_PROFILES } from './crew-utils';
+import { ORGANIZER_PROFILES } from './crew-content';
 import { PageWrapper, PageHeading, PageSubHeading } from 'global/Styles';
 import Profile, { type ProfileData } from 'components/Profile';
 import Colors from 'global/colors';
@@ -7,8 +7,8 @@ import Colors from 'global/colors';
 function Crew() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{CREW_HEADING_TEXT}</PageHeading>
-            <PageSubHeading>{CREW_SUBHEADING_TEXT}</PageSubHeading>
+            <PageHeading color={Colors.pink}>THE CREW</PageHeading>
+            <PageSubHeading>(SO FAR...)</PageSubHeading>
 
             <ProfileGroupWrapper style={{ marginBottom: '4rem' }}>
                 {ORGANIZER_PROFILES.map((profile: ProfileData, index) => (
@@ -31,11 +31,5 @@ const ProfileGroupWrapper = styled.div`
     max-width: 50rem;
     width: 90%;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const CREW_HEADING_TEXT = 'THE CREW';
-
-const CREW_SUBHEADING_TEXT = '(SO FAR...)';
 
 export default Crew;

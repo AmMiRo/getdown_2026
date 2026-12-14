@@ -13,14 +13,14 @@ function CalendarLinks() {
     return (
         <CalendarLinksSection>
             <TagLinesWrapperTop>
-                <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_1}</TagLineText>
+                <TagLineText color={Colors.orange}>WE LOVE THE</TagLineText>
                 <TagLineText style={{ fontSize: '4rem' }} color={Colors.orange}>
-                    {TAG_LINE_TEXT_2}
+                    BLUES
                 </TagLineText>
             </TagLinesWrapperTop>
             <TagLinesWrapperBottom>
-                <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_3}</TagLineText>
-                <TagLineText color={Colors.orange}>{TAG_LINE_TEXT_4}</TagLineText>
+                <TagLineText color={Colors.orange}>AND WE WANT TO</TagLineText>
+                <TagLineText color={Colors.orange}>PARTY WITH YOU</TagLineText>
             </TagLinesWrapperBottom>
 
             <NeonButton
@@ -30,7 +30,7 @@ function CalendarLinks() {
                 height={50}
                 width={250}
             >
-                {CAL_LINK_BUTTON_TEXT}
+                ADD TO CALENDAR
             </NeonButton>
 
             <RecordSectionDivider />
@@ -73,17 +73,5 @@ const TagLineText = styled(NeonText)`
     font-weight: 500;
     margin-top: 0.5rem;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const TAG_LINE_TEXT_1 = 'WE LOVE THE';
-
-const TAG_LINE_TEXT_2 = 'BLUES';
-
-const TAG_LINE_TEXT_3 = 'AND WE WANT TO';
-
-const TAG_LINE_TEXT_4 = 'PARTY WITH YOU';
-
-const CAL_LINK_BUTTON_TEXT = 'ADD TO CALENDAR';
 
 export default CalendarLinks;

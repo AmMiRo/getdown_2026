@@ -3,14 +3,14 @@ import { Link } from 'react-router-dom';
 import { PageWrapper, PageHeading, NeonText } from 'global/Styles';
 import Colors from 'global/colors';
 import Fonts from 'global/fonts';
-import { type PartyData, PARTIES } from './parties-utils';
+import { type PartyData, PARTIES } from './parties-content';
 
 // ─── Components ──────────────────────────────────────────────────────────────
 
 function Parties() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>PARTIES</PageHeading>
 
             <InfoText>All parties are BYOB</InfoText>
             <InfoText>IDs will be checked at the door</InfoText>
@@ -48,9 +48,9 @@ function Party(props: PartyData) {
             ))}
             {dress && (
                 <>
-                    <InfoText>{FIT_INSPO_TEXT_1}</InfoText>
+                    <InfoText>Looking for outfit inspo?</InfoText>
                     <InfoText style={{ marginTop: '0' }}>
-                        {FIT_INSPO_TEXT_2}
+                        {'Check out our '}
 
                         <InfoText
                             style={{ marginTop: '0' }}
@@ -59,7 +59,7 @@ function Party(props: PartyData) {
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            {INSTA_TEXT}
+                            Instagram!
                         </InfoText>
                     </InfoText>
                 </>
@@ -105,14 +105,6 @@ const InfoTextLink = styled(Link)`
 `;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-
-const HEADING_TEXT = 'PARTIES';
-
-const FIT_INSPO_TEXT_1 = 'Looking for outfit inspo?';
-
-const FIT_INSPO_TEXT_2 = 'Check out our ';
-
-const INSTA_TEXT = 'Instagram!';
 
 const INSTA_INSPO_URL = 'https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTA5MDczMDQxNzUwNzYx';
 

@@ -10,9 +10,11 @@ import { NeonButton } from 'components/Button';
 function Housing() {
     return (
         <PageWrapper>
-            <PageHeading color={Colors.pink}>{HEADING_TEXT}</PageHeading>
+            <PageHeading color={Colors.pink}>HOUSING</PageHeading>
 
-            <VenueHeading color={Colors.orange}>{DISCORD_TITLE_TEXT}</VenueHeading>
+            <VenueHeading color={Colors.orange}>
+                COORDINATE WITH OUR COMMUNITY ON OUR DISCORD
+            </VenueHeading>
 
             <DiscordButton
                 as={'a'}
@@ -24,13 +26,13 @@ function Housing() {
                 height={70}
                 width={350}
             >
-                {JOIN_DISCORD_TEXT}
+                JOIN DISCORD
             </DiscordButton>
 
-            <VenueHeading color={Colors.orange}>{HOTEL_BLOCK_TEXT}</VenueHeading>
+            <VenueHeading color={Colors.orange}>HYATT PLACE BOULDER</VenueHeading>
 
-            <InfoText>{BLOCK_CLOSED_TEXT}</InfoText>
-            <InfoText>{BOOKING_OPEN_TEXT}</InfoText>
+            <InfoText>The block pricing deadline has passed.</InfoText>
+            <InfoText>Rooms may still be booked at standard rates.</InfoText>
 
             <NeonInfoText
                 color={Colors.pink}
@@ -39,7 +41,7 @@ function Housing() {
                 target="_blank"
                 rel="noopener noreferrer"
             >
-                {BOOK_HERE_TEXT}
+                BOOK HERE
             </NeonInfoText>
 
             <InfoText
@@ -49,7 +51,7 @@ function Housing() {
                 target="_blank"
                 rel="noopener noreferrer"
             >
-                {HOTEL_ADDRESS}
+                2280 Junction Pl., Boulder, CO 80301
             </InfoText>
         </PageWrapper>
     );
@@ -90,24 +92,8 @@ const InfoText = styled.p`
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-const HEADING_TEXT = 'Housing';
-
-const DISCORD_TITLE_TEXT = 'COORDINATE WITH OUR COMMUNITY ON OUR DISCORD';
-
-const JOIN_DISCORD_TEXT = 'JOIN DISCORD';
-
-const HOTEL_BLOCK_TEXT = 'HYATT PLACE BOULDER';
-
-const BLOCK_CLOSED_TEXT = 'The block pricing deadline has passed.';
-
-const BOOKING_OPEN_TEXT = 'Rooms may still be booked at standard rates.';
-
-const BOOK_HERE_TEXT = 'BOOK HERE';
-
 const HOTEL_BOOKING_URL =
     'https://www.hyatt.com/hyatt-place/en-US/denzb-hyatt-place-boulder-pearl-street';
-
-const HOTEL_ADDRESS = '2280 Junction Pl., Boulder, CO 80301';
 
 const HOTEL_MAP_URL = 'https://maps.app.goo.gl/w6ZXWv8UWNy3LsHT6';
 

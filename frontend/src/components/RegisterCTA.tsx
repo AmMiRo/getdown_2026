@@ -17,7 +17,7 @@ function RegistrationCTA() {
             height={70}
             width={350}
         >
-            {REGISTER_NOW_TEXT}
+            REGISTER NOW
         </CTAButton>
     );
 }
@@ -28,9 +28,5 @@ const CTAButton = styled(NeonButton)`
     border-radius: 3.5rem;
     font-size: 3.5rem;
 `;
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const REGISTER_NOW_TEXT = 'REGISTER NOW';
 
 export default RegistrationCTA;
